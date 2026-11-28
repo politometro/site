@@ -2747,8 +2747,8 @@
         "verifiedAt": "2026-11-09T10:06:53.903686Z",
         "resolvedTitle": "The Lives of Others",
         "resolvedAuthor": "Florian Henckel von Donnersmarck",
-        "sourceDescription": "Das Leben der Anderen (em inglês, The Lives of Others Brasil: A Vida dos Outros / Portugal: As Vidas dos Outros) é um filme alemão lançado em 2006 escrito e dirigido por Florian Henckel von Donnersmarck e premiado com o Oscar de melhor filme estrangeiro. No Brasil, a Europa Filmes anunciou o lançamento do filme em blu-ray na Versátil Home Vídeo para 2021.",
-        "editorialDescription": "Drama sobre vigilância estatal, delação e consciência individual na Alemanha de Leste."
+        "editorialDescription": "Drama sobre vigilância estatal, delação e consciência individual na Alemanha de Leste.",
+        "sourceDescription": "Das Leben der Anderen (em inglês, The Lives of Others Brasil: A Vida dos Outros / Portugal: As Vidas dos Outros) é um filme alemão lançado em 2006 escrito e dirigido por Florian Henckel von Donnersmarck e premiado com o Oscar de melhor filme estrangeiro. No Brasil, a Europa Filmes anunciou o lançamento do filme em blu-ray na Versátil Home Vídeo para 2021."
       }
     },
     {
@@ -3079,7 +3079,7 @@
       "category": "Podcast",
       "title": "Francisco Louçã: já há espaço para alternativas na economia?",
       "authorOrMeta": "Perguntar Não Ofende",
-      "description": "Análise sobre a falha da promessa de equilíbrio após a crise de 2008, que reconcentrou a riqueza e gerou novos protagonistas económicos.",
+      "description": "Análise sobre a crise que reverteu a crença de equilíbrio dos mercados, concentrando riqueza e alterando os protagonistas económicos.",
       "imageUrl": "/covers/podcast_francisco_lou____j__h__espa_o_para_alternativas_na_e_0216a811_b5f91607c58f.jpg",
       "link": "https://omny.fm/shows/perguntar-n-o-ofende/francisco-lou-j-h-espa-o-para-alternativas-na-economia",
       "externalId": "b296481f-f140-42b0-99bf-b50d0159a118",
@@ -3110,7 +3110,7 @@
         "resolvedAuthor": "Perguntar Não Ofende",
         "sourcePublishedAt": "2026-11-26T05:15:00Z",
         "sourceDescription": "Durante décadas, a economia dominante prometeu que os mercados encontrariam o equilíbrio e que as grandes crises pertenciam ao passado. Depois veio 2008, a riqueza voltou a concentrar-se e o poder económico ganhou novos protagonistas.",
-        "editorialDescription": "Análise sobre a falha da promessa de equilíbrio após a crise de 2008, que reconcentrou a riqueza e gerou novos protagonistas económicos.",
+        "editorialDescription": "Análise sobre a crise que reverteu a crença de equilíbrio dos mercados, concentrando riqueza e alterando os protagonistas económicos.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "92ff0c814e355e968664e1d6d798d024b7fed1b67a6ef3d73f3521d0163c418f",
         "editorialDescriptionProvider": "groq"
@@ -3203,11 +3203,11 @@
         "resolvedTitle": "PS e PSD precisam de entendimento para a legislatura chegar ao fim",
         "resolvedAuthor": "Expresso da Meia-Noite",
         "sourcePublishedAt": "2026-11-28T07:00:00Z",
-        "sourceDescription": "",
+        "sourceDescription": "Análise sobre a necessidade de acordo entre PS e PSD para concluir a legislatura, discutida no Expresso da Meia‑Noite em 28/11/2026.",
         "editorialDescription": "Análise sobre a necessidade de acordo entre PS e PSD para concluir a legislatura, discutida no Expresso da Meia‑Noite em 28/11/2026.",
         "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "9e363e07f42a0a5e50afe429c00a0b5892357635be8ce742f47afd85155bd897",
-        "editorialDescriptionProvider": "groq"
+        "editorialSourceHash": "6a8146fc30928acb973d315a130bec8355bc56661fe466edcf5febcdc95609cb",
+        "editorialDescriptionProvider": "kept"
       }
     },
     {
@@ -3246,11 +3246,11 @@
         "resolvedTitle": "Montenegro ganhou este round? É o mestre do bluff?",
         "resolvedAuthor": "Fora do Baralho",
         "sourcePublishedAt": "2026-11-27T19:10:00Z",
-        "sourceDescription": "",
+        "sourceDescription": "Análise sobre o episódio do podcast Fora do Baralho que discute estratégias de bluff em jogos de cartas.",
         "editorialDescription": "Análise sobre o episódio do podcast Fora do Baralho que discute estratégias de bluff em jogos de cartas.",
         "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "419a6bcf8a9b022e5905ea42aff4d129cb2813a69889bd74aff4635428e993b1",
-        "editorialDescriptionProvider": "groq"
+        "editorialSourceHash": "7d9581f6f1fbf009858a4fdeec12ed65b2835bd5efd6f72cbb4a251906b39396",
+        "editorialDescriptionProvider": "kept"
       }
     },
     {
@@ -3301,6 +3301,51 @@
         "resolvedAuthor": "observador.pt",
         "sourcePublishedAt": "2026-11-28T12:32:00Z",
         "sourceDescription": "É a opinião de Ricardo Carvalho (PSD). Já Pedro Correia (Chega) defende VOX no Governo para controlar imigração, enquanto Jamila Madeira (PS) alerta para o retrocesso civilizacional."
+      }
+    },
+    {
+      "id": "rss_highlight_11d6106524c53d61",
+      "type": "highlight",
+      "category": "Destaque",
+      "title": "A nabice constitucional",
+      "authorOrMeta": "observador.pt",
+      "description": "Além de violar a “lei-travão”, a proposta do Chega viola, ainda, a reserva do Governo quanto à iniciativa legislativa relativa a alterações à própria Lei do Orçamento. Nem deve ser sujeita a votação.",
+      "imageUrl": "/covers/highlight_a_nabice_constitucional_4c5b85e4_468e6e102b20.jpg",
+      "link": "https://observador.pt/opiniao/a-nabice-constitucional/",
+      "externalId": "article:url:11d6106524c53d6106c83a1c",
+      "priority": 4,
+      "sourcePublishedAt": "2026-11-28T16:26:54Z",
+      "expiryDate": "2026-12-28T16:26:54Z",
+      "createdAt": "2026-11-28T22:19:27.057440Z",
+      "status": "queue",
+      "sourceHint": "trusted-rss",
+      "_discovery": {
+        "kind": "rss-highlight",
+        "feedUrl": "https://observador.pt/feed/",
+        "guid": "https://observador.pt/opiniao/a-nabice-constitucional/",
+        "imageUrl": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A467%3A467%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2016%2F03%2F07221435%2Ftiago_duarte_467x467_acf_cropped.jpg",
+        "categories": [
+          "Tribunal Constitucional",
+          "Tribunal",
+          "Justiça",
+          "Partido Chega",
+          "Política",
+          "Governo",
+          "Parlamento"
+        ]
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "news-rss:observador.pt",
+        "entityId": "article:url:11d6106524c53d6106c83a1c",
+        "score": 1.0,
+        "coverHash": "3f5e1c764f69d60c17972b5f9b881957e763be846da72e59f01f9b26bbacc27b",
+        "verifiedAt": "2026-11-28T22:19:28.149376Z",
+        "resolvedTitle": "A nabice constitucional",
+        "resolvedAuthor": "observador.pt",
+        "sourcePublishedAt": "2026-11-28T16:26:54Z",
+        "sourceDescription": "Além de violar a “lei-travão”, a proposta do Chega viola, ainda, a reserva do Governo quanto à iniciativa legislativa relativa a alterações à própria Lei do Orçamento. Nem deve ser sujeita a votação."
       }
     }
   ],
@@ -6292,7 +6337,7 @@
       "movie": 4,
       "nostalgia": 4,
       "investigation": 0,
-      "highlight": 1
+      "highlight": 2
     },
     "missingSlots": [],
     "fallbackRequired": false
