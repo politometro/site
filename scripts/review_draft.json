@@ -8,7 +8,14 @@
   "post_sha256": "7afd87120ed9a37bb85d9b805a610e82070cda8f30d95ef3d10cfdfa75f95832",
   "caption_sha256": "d69446390d658b047ab401e2206e7a96b70ad79bebeab072ad2fa763eb3a920d",
   "approval": {
-    "approved": false
+    "approved": true,
+    "draft_id": "draft_bb7134cd5b2fef908c1c",
+    "content_hash": "bb7134cd5b2fef908c1c553646af65a5a14ee2e838d27c0b4407c354fe69c92d",
+    "approved_at": "2026-11-28T22:20:11.816257+00:00",
+    "approved_by_id": "602275316156727296",
+    "approved_by_name": "MaNmAxImO",
+    "scheduled_for": "2026-11-29T10:00:00+00:00",
+    "scheduled_timezone": "Europe/Lisbon"
   },
   "q1": {
     "id": "ai_book_52d84426e78a4e64",
