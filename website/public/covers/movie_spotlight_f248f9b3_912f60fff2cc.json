@@ -1,0 +1,21 @@
+{
+  "cacheVersion": 2,
+  "canonicalLink": "https://www.imdb.com/title/tt1895587/",
+  "coverHash": "3502e41c5396e95dc2e9a9226870253e01cf0ac74ee2dda457a438eabf359025",
+  "coverSourceMime": "image/jpeg",
+  "coverSourceUrl": "https://m.media-amazon.com/images/M/MV5BMjIyOTM5OTIzNV5BMl5BanBnXkFtZTgwMDkzODE2NjE@._V1_.jpg",
+  "entityId": "imdb:tt1895587",
+  "expiryDate": null,
+  "height": 2400,
+  "isbn": "",
+  "resolvedAuthor": "Thomas McCarthy",
+  "resolvedTitle": "Spotlight",
+  "score": 0.9833,
+  "source": "wikidata+imdb",
+  "sourcePublishedAt": "",
+  "title": "Spotlight",
+  "titleNormalized": "spotlight",
+  "type": "movie",
+  "verifiedAt": "2026-11-29T13:35:55.634009Z",
+  "width": 1623
+}

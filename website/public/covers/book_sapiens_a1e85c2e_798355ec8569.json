@@ -1,0 +1,21 @@
+{
+  "cacheVersion": 2,
+  "canonicalLink": "https://openlibrary.org/works/OL17075811W/Sapiens",
+  "coverHash": "15b0329caa1be86e67e841f3ff470150c3229e3923516bdc4d503897e7230f85",
+  "coverSourceMime": "image/jpeg",
+  "coverSourceUrl": "https://ia802809.us.archive.org/view_archive.php?archive=%2F18%2Fitems%2Fl_covers_0008%2Fl_covers_0008_63.zip&file=0008634250-L.jpg",
+  "entityId": "openlibrary:/works/OL17075811W",
+  "expiryDate": null,
+  "height": 500,
+  "isbn": "",
+  "resolvedAuthor": "Yuval Noah Harari",
+  "resolvedTitle": "Sapiens",
+  "score": 1.0,
+  "source": "openlibrary",
+  "sourcePublishedAt": "",
+  "title": "Sapiens",
+  "titleNormalized": "sapiens",
+  "type": "book",
+  "verifiedAt": "2026-11-29T13:35:53.910660Z",
+  "width": 326
+}
