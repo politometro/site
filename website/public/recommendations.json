@@ -3022,7 +3022,7 @@
       "category": "Podcast",
       "title": "Francisco Louçã: já há espaço para alternativas na economia?",
       "authorOrMeta": "Perguntar Não Ofende",
-      "description": "Análise sobre os temas e questões de francisco louçã: já há espaço para alternativas na economia.",
+      "description": "Análise sobre como a promessa de mercados autorregulados foi desfeita, gerando reconcentração de riqueza e novos protagonistas económicos.",
       "imageUrl": "/covers/podcast_francisco_lou____j__h__espa_o_para_alternativas_na_e_0216a811_b5f91607c58f.jpg",
       "link": "https://omny.fm/shows/perguntar-n-o-ofende/francisco-lou-j-h-espa-o-para-alternativas-na-economia",
       "externalId": "b296481f-f140-42b0-99bf-b50d0159a118",
@@ -3053,10 +3053,10 @@
         "resolvedAuthor": "Perguntar Não Ofende",
         "sourcePublishedAt": "2026-11-26T05:15:00Z",
         "sourceDescription": "Durante décadas, a economia dominante prometeu que os mercados encontrariam o equilíbrio e que as grandes crises pertenciam ao passado. Depois veio 2008, a riqueza voltou a concentrar-se e o poder económico ganhou novos protagonistas.",
-        "editorialDescription": "Análise sobre os temas e questões de francisco louçã: já há espaço para alternativas na economia.",
+        "editorialDescription": "Análise sobre como a promessa de mercados autorregulados foi desfeita, gerando reconcentração de riqueza e novos protagonistas económicos.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "92ff0c814e355e968664e1d6d798d024b7fed1b67a6ef3d73f3521d0163c418f",
-        "editorialDescriptionProvider": "extractive"
+        "editorialDescriptionProvider": "groq"
       }
     },
     {
@@ -3266,7 +3266,7 @@
       "category": "Podcast",
       "title": "Ana Gabriela Cabilhas e Sofia Pereira: PS e PSD disputam quem usa mais a muleta",
       "authorOrMeta": "Isto É Gozar Com Quem Trabalha",
-      "description": "Análise sobre a troca de acusações entre Ana Gabriela Cabilhas e Sofia Pereira sobre quem está mais próximo do Chega, no segundo bloco.",
+      "description": "Análise sobre a troca de acusações entre a deputada do PSD e a deputada da Juventude Socialista sobre quem está “enroladinho” com o Chega.",
       "imageUrl": "/covers/podcast_ana_gabriela_cabilhas_e_sofia_pereira__ps_e_psd_disp_b0efe24c_26998bf29bb2.jpg",
       "link": "https://omny.fm/shows/isto-e-gozar-com-quem-trabalha/ana-gabriela-cabilhas-e-sofia-pereira-ps-e-psd-disputam-quem-usa-mais-a-muleta",
       "externalId": "4b5e406c-90bf-493c-a111-b511017ec930",
@@ -3297,7 +3297,7 @@
         "resolvedAuthor": "Isto É Gozar Com Quem Trabalha",
         "sourcePublishedAt": "2026-11-29T23:29:06Z",
         "sourceDescription": "No segundo bloco do programa de Ricardo Araújo Pereira, a deputada do PSD Ana Gabriela Cabilhas e a deputada e secretária-geral da Juventude Socialista, Sofia Pereira, trocaram acusações sobre quem anda “enroladinho” com o Chega.",
-        "editorialDescription": "Análise sobre a troca de acusações entre Ana Gabriela Cabilhas e Sofia Pereira sobre quem está mais próximo do Chega, no segundo bloco.",
+        "editorialDescription": "Análise sobre a troca de acusações entre a deputada do PSD e a deputada da Juventude Socialista sobre quem está “enroladinho” com o Chega.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "5728a3dbc3126b4765cf1dc379cb7320c156318595f404760527fc87154d6504",
         "editorialDescriptionProvider": "groq"
