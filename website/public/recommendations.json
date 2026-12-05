@@ -2719,8 +2719,8 @@
         "verifiedAt": "2026-11-09T10:06:55.347546Z",
         "resolvedTitle": "Good night, and good luck.",
         "resolvedAuthor": "George Clooney",
-        "sourceDescription": "Good Night, and Good Luck. (br/pt: Boa Noite e Boa Sorte) é um filme estadunidense, britânico, francês e japonês de 2005, do gênero drama, dirigido por George Clooney e com roteiro escrito por Clooney e Grant Heslov. O título original do filme é uma referência à frase com a qual o verdadeiro Edward R. Murrow encerrava todos os seus programas.",
-        "editorialDescription": "Drama sobre jornalismo, liberdade de imprensa e o macartismo na televisão americana."
+        "editorialDescription": "Drama sobre jornalismo, liberdade de imprensa e o macartismo na televisão americana.",
+        "sourceDescription": "Good Night, and Good Luck. (br/pt: Boa Noite e Boa Sorte) é um filme estadunidense, britânico, francês e japonês de 2005, do gênero drama, dirigido por George Clooney e com roteiro escrito por Clooney e Grant Heslov. O título original do filme é uma referência à frase com a qual o verdadeiro Edward R. Murrow encerrava todos os seus programas."
       }
     },
     {
@@ -3022,7 +3022,7 @@
       "category": "Podcast",
       "title": "Francisco Louçã: já há espaço para alternativas na economia?",
       "authorOrMeta": "Perguntar Não Ofende",
-      "description": "Análise sobre a quebra do equilíbrio de mercado após a crise de 2008, que reconcentrou a riqueza e trouxe novos protagonistas económicos.",
+      "description": "Análise sobre a crise de 2008 que provocou a concentração de riqueza e a ascensão de novos protagonistas económicos.",
       "imageUrl": "/covers/podcast_francisco_lou____j__h__espa_o_para_alternativas_na_e_0216a811_b5f91607c58f.jpg",
       "link": "https://omny.fm/shows/perguntar-n-o-ofende/francisco-lou-j-h-espa-o-para-alternativas-na-economia",
       "externalId": "b296481f-f140-42b0-99bf-b50d0159a118",
@@ -3053,7 +3053,7 @@
         "resolvedAuthor": "Perguntar Não Ofende",
         "sourcePublishedAt": "2026-11-26T05:15:00Z",
         "sourceDescription": "Durante décadas, a economia dominante prometeu que os mercados encontrariam o equilíbrio e que as grandes crises pertenciam ao passado. Depois veio 2008, a riqueza voltou a concentrar-se e o poder económico ganhou novos protagonistas.",
-        "editorialDescription": "Análise sobre a quebra do equilíbrio de mercado após a crise de 2008, que reconcentrou a riqueza e trouxe novos protagonistas económicos.",
+        "editorialDescription": "Análise sobre a crise de 2008 que provocou a concentração de riqueza e a ascensão de novos protagonistas económicos.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "92ff0c814e355e968664e1d6d798d024b7fed1b67a6ef3d73f3521d0163c418f",
         "editorialDescriptionProvider": "groq"
@@ -3173,7 +3173,7 @@
       "category": "Podcast",
       "title": "Ana Gabriela Cabilhas e Sofia Pereira: PS e PSD disputam quem usa mais a muleta",
       "authorOrMeta": "Isto É Gozar Com Quem Trabalha",
-      "description": "Análise sobre o segundo bloco onde Ana Gabriela Cabilhas e Sofia Pereira trocam acusações sobre quem está mais “enroladinho” com o Chega.",
+      "description": "No segundo bloco do programa de Ricardo Araújo Pereira, a deputada do PSD Ana Gabriela Cabilhas e a deputada e secretária-geral da Juventude Socialista, Sofia Pereira, trocaram acusações sobre quem anda “enroladinho” com o Chega.",
       "imageUrl": "/covers/podcast_ana_gabriela_cabilhas_e_sofia_pereira__ps_e_psd_disp_b0efe24c_26998bf29bb2.jpg",
       "link": "https://omny.fm/shows/isto-e-gozar-com-quem-trabalha/ana-gabriela-cabilhas-e-sofia-pereira-ps-e-psd-disputam-quem-usa-mais-a-muleta",
       "externalId": "4b5e406c-90bf-493c-a111-b511017ec930",
@@ -3203,11 +3203,7 @@
         "resolvedTitle": "Ana Gabriela Cabilhas e Sofia Pereira: PS e PSD disputam quem usa mais a muleta",
         "resolvedAuthor": "Isto É Gozar Com Quem Trabalha",
         "sourcePublishedAt": "2026-11-29T23:29:06Z",
-        "sourceDescription": "No segundo bloco do programa de Ricardo Araújo Pereira, a deputada do PSD Ana Gabriela Cabilhas e a deputada e secretária-geral da Juventude Socialista, Sofia Pereira, trocaram acusações sobre quem anda “enroladinho” com o Chega.",
-        "editorialDescription": "Análise sobre o segundo bloco onde Ana Gabriela Cabilhas e Sofia Pereira trocam acusações sobre quem está mais “enroladinho” com o Chega.",
-        "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "5728a3dbc3126b4765cf1dc379cb7320c156318595f404760527fc87154d6504",
-        "editorialDescriptionProvider": "groq"
+        "sourceDescription": "No segundo bloco do programa de Ricardo Araújo Pereira, a deputada do PSD Ana Gabriela Cabilhas e a deputada e secretária-geral da Juventude Socialista, Sofia Pereira, trocaram acusações sobre quem anda “enroladinho” com o Chega."
       }
     },
     {
@@ -3342,7 +3338,7 @@
       "type": "highlight",
       "category": "Destaque",
       "title": "\"Não sabemos o que pensa o PR sobre posição do Governo\"",
-      "authorOrMeta": "observador.pt",
+      "authorOrMeta": "Judite França, Ricardo Conceição, Judite França, Ricardo Conceição",
       "description": "Rui Gomes da Silva diz que o Presidente não podia comentar a atitude do Governo. Duarte Pacheco considera natural a atitude de Luís Montenegro. E Vitalino Canas destaca que o PS atuou de boa fé.",
       "imageUrl": "/covers/highlight__n_o_sabemos_o_que_pensa_o_pr_sobre_posi__o_do_gov_c69a6e37_a821c25173c9.jpg",
       "link": "https://observador.pt/programas/explicador/nao-sabemos-o-que-pensa-o-pr-sobre-posicao-do-governo/",
@@ -3375,13 +3371,13 @@
       "resolutionStatus": "verified",
       "verification": {
         "status": "verified",
-        "source": "news-rss:observador.pt",
+        "source": "news:observador.pt",
         "entityId": "article:url:18b963aa96060d38f952cf22",
         "score": 1.0,
         "coverHash": "69c715f18493dcc1891421583943a6c5757852d8ee50bc571632df21649d17ae",
         "verifiedAt": "2026-12-04T21:01:35.789441Z",
         "resolvedTitle": "\"Não sabemos o que pensa o PR sobre posição do Governo\"",
-        "resolvedAuthor": "observador.pt",
+        "resolvedAuthor": "Judite França, Ricardo Conceição, Judite França, Ricardo Conceição",
         "sourcePublishedAt": "2026-12-04T19:04:49Z",
         "sourceDescription": "Rui Gomes da Silva diz que o Presidente não podia comentar a atitude do Governo. Duarte Pacheco considera natural a atitude de Luís Montenegro. E Vitalino Canas destaca que o PS atuou de boa fé."
       }
@@ -3426,8 +3422,8 @@
         "sourceDescription": "A guerra na Ucrânia aumenta os receios de um alargamento do conflito à Europa. Está o continente preparado para enfrentar uma escalada militar com a Rússia? Ricardo Costa e Bernardo Ferrão moderam o debate com o major-general Arnaut Moreira, especialista em Geopolítica, Bruno Cardoso Reis, comentador da SIC e especialista em Estudos de Guerra, Defesa e…",
         "editorialDescription": "Análise sobre a guerra na Ucrânia aumenta os receios de um alargamento do conflito à Europa.",
         "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "5945e6cafaf236868d316eab98094e9dd748662e77a4a2d6d98f33c4f61e92ed",
-        "editorialDescriptionProvider": "extractive"
+        "editorialSourceHash": "f6a6d469c1af1b450bb49d02ac5ab7bca4eb19551f233fb686a8d08e2501d51f",
+        "editorialDescriptionProvider": "kept"
       }
     }
   ],
