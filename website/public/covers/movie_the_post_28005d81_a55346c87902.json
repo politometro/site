@@ -1,0 +1,21 @@
+{
+  "cacheVersion": 2,
+  "canonicalLink": "https://www.imdb.com/title/tt6294822/",
+  "coverHash": "a8bf34f2c49672fc94dd5539cde38d6e7df7b038ea8d237dd8d3a58eface0b24",
+  "coverSourceMime": "image/jpeg",
+  "coverSourceUrl": "https://m.media-amazon.com/images/M/MV5BMjQyMjEwOTIwNV5BMl5BanBnXkFtZTgwOTkzNTMxNDM@._V1_.jpg",
+  "entityId": "imdb:tt6294822",
+  "expiryDate": null,
+  "height": 2048,
+  "isbn": "",
+  "resolvedAuthor": "Steven Spielberg",
+  "resolvedTitle": "The Post",
+  "score": 1.0,
+  "source": "wikidata+imdb",
+  "sourcePublishedAt": "",
+  "title": "The Post",
+  "titleNormalized": "the post",
+  "type": "movie",
+  "verifiedAt": "2026-12-06T13:45:09.285738Z",
+  "width": 1382
+}

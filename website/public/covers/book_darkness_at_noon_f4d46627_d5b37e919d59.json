@@ -1,0 +1,21 @@
+{
+  "cacheVersion": 2,
+  "canonicalLink": "https://openlibrary.org/works/OL43065435W/Darkness_at_Noon",
+  "coverHash": "53dc3317ca82b28ef13fbfd1c0459bdf5715a07337f364c4b4adbd94126ad392",
+  "coverSourceMime": "image/jpeg",
+  "coverSourceUrl": "https://covers.openlibrary.org/b/id/15351354-L.jpg",
+  "entityId": "openlibrary:/works/OL43065435W",
+  "expiryDate": null,
+  "height": 500,
+  "isbn": "",
+  "resolvedAuthor": "Arthur Koestler",
+  "resolvedTitle": "Darkness at Noon",
+  "score": 1.0,
+  "source": "openlibrary",
+  "sourcePublishedAt": "",
+  "title": "Darkness at Noon",
+  "titleNormalized": "darkness at noon",
+  "type": "book",
+  "verifiedAt": "2026-12-06T13:45:07.734401Z",
+  "width": 314
+}
