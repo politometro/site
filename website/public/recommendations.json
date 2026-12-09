@@ -2921,7 +2921,7 @@
       "category": "Podcast",
       "title": "Francisco Louçã: já há espaço para alternativas na economia?",
       "authorOrMeta": "Perguntar Não Ofende",
-      "description": "Análise sobre os temas e questões de francisco louçã: já há espaço para alternativas na economia.",
+      "description": "Análise sobre a crise que provocou a concentração de riqueza e a ascensão de novos protagonistas económicos.",
       "imageUrl": "/covers/podcast_francisco_lou____j__h__espa_o_para_alternativas_na_e_0216a811_b5f91607c58f.jpg",
       "link": "https://omny.fm/shows/perguntar-n-o-ofende/francisco-lou-j-h-espa-o-para-alternativas-na-economia",
       "externalId": "b296481f-f140-42b0-99bf-b50d0159a118",
@@ -2952,10 +2952,10 @@
         "resolvedAuthor": "Perguntar Não Ofende",
         "sourcePublishedAt": "2026-11-26T05:15:00Z",
         "sourceDescription": "Durante décadas, a economia dominante prometeu que os mercados encontrariam o equilíbrio e que as grandes crises pertenciam ao passado. Depois veio 2008, a riqueza voltou a concentrar-se e o poder económico ganhou novos protagonistas.",
-        "editorialDescription": "Análise sobre os temas e questões de francisco louçã: já há espaço para alternativas na economia.",
+        "editorialDescription": "Análise sobre a crise que provocou a concentração de riqueza e a ascensão de novos protagonistas económicos.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "92ff0c814e355e968664e1d6d798d024b7fed1b67a6ef3d73f3521d0163c418f",
-        "editorialDescriptionProvider": "extractive"
+        "editorialDescriptionProvider": "groq"
       }
     },
     {
@@ -3372,11 +3372,11 @@
         "resolvedTitle": "Miss Odivelas + GTA VI + Touradas na RTP - Conteúdo do Batáguas T03 Ep14",
         "resolvedAuthor": "Conteúdo do Batáguas",
         "sourcePublishedAt": "2026-12-07T19:00:37Z",
-        "sourceDescription": "OPTIMISTA CÉPTICO (NOVAS DATAS) https://kilt.pt/eventos/optimista-ceptico-diogo-bataguas PRIMEIRO SET (RODRIGO CORREIA) https://kilt.pt/eventos/primeiro-set SEGUIR https://www.instagram.com/diogobataguas https://www.twitter.com/diogobataguas https://www.tiktok.com/bataguas",
+        "sourceDescription": "Análise sobre a divulgação de novos eventos, como Optimista Cético e Primeiro Set de Rodrigo Correia, e os links das redes sociais.",
         "editorialDescription": "Análise sobre a divulgação de novos eventos, como Optimista Cético e Primeiro Set de Rodrigo Correia, e os links das redes sociais.",
         "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "2f69bf142afb16abbe4fc4bb0bfc1451e0b2e2cc4089fb2f709f7a5fea280da0",
-        "editorialDescriptionProvider": "groq"
+        "editorialSourceHash": "e7ded74b95bd9140eb5bd30cb9a921b34fb3e1fc0cdad5af1d7db4efda9722fa",
+        "editorialDescriptionProvider": "kept"
       }
     }
   ],
