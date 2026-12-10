@@ -3067,47 +3067,6 @@
       }
     },
     {
-      "id": "rss_highlight_c3efb35731125f47",
-      "type": "highlight",
-      "category": "Destaque",
-      "title": "O fracasso moral de Pedro Sánchez",
-      "authorOrMeta": "Bruno Vieira Amaral",
-      "description": "Costa, com os olhos noutros prémios, falhou politicamente ao país. Sanchéz juntou-lhe o fracasso moral. O legado que deixa é o de um país mais dividido, mais amargo e, palavra dele, mais triste.",
-      "imageUrl": "/covers/highlight_o_fracasso_moral_de_pedro_s_nchez_98172006_c9f6fe765344.jpg",
-      "link": "https://observador.pt/opiniao/o-fracasso-moral-de-pedro-sanchez/",
-      "externalId": "article:url:c3efb35731125f47d6e49c46",
-      "priority": 4,
-      "sourcePublishedAt": "2026-12-03T00:23:18Z",
-      "expiryDate": "2027-01-02T00:23:18Z",
-      "createdAt": "2026-12-03T04:01:40.215592Z",
-      "status": "queue",
-      "sourceHint": "trusted-rss",
-      "_discovery": {
-        "kind": "rss-highlight",
-        "feedUrl": "https://observador.pt/feed/",
-        "guid": "https://observador.pt/opiniao/o-fracasso-moral-de-pedro-sanchez/",
-        "imageUrl": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A816%3A816%3Anowe%3A58%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2016%2F04%2F13144432%2Fbruno-vieira-amaral.jpg",
-        "categories": [
-          "Espanha",
-          "Europa",
-          "Mundo"
-        ]
-      },
-      "resolutionStatus": "verified",
-      "verification": {
-        "status": "verified",
-        "source": "news:observador.pt",
-        "entityId": "article:url:c3efb35731125f47d6e49c46",
-        "score": 1.0,
-        "coverHash": "d0d49859833214a14561c30b632a5a6d1447fdbd7f64ccffc13335209a695f28",
-        "verifiedAt": "2026-12-03T04:01:41.668749Z",
-        "resolvedTitle": "O fracasso moral de Pedro Sánchez",
-        "resolvedAuthor": "Bruno Vieira Amaral",
-        "sourcePublishedAt": "2026-12-03T00:23:18Z",
-        "sourceDescription": "Costa, com os olhos noutros prémios, falhou politicamente ao país. Sanchéz juntou-lhe o fracasso moral. O legado que deixa é o de um país mais dividido, mais amargo e, palavra dele, mais triste."
-      }
-    },
-    {
       "id": "rss_highlight_85311b445b1e869c",
       "type": "highlight",
       "category": "Destaque",
@@ -3378,6 +3337,99 @@
         "editorialSourceHash": "e7ded74b95bd9140eb5bd30cb9a921b34fb3e1fc0cdad5af1d7db4efda9722fa",
         "editorialDescriptionProvider": "kept"
       }
+    },
+    {
+      "id": "rss_highlight_bc1d880f558c209b",
+      "type": "highlight",
+      "category": "Destaque",
+      "title": "Impasse do IVA Zero: O Conflito Entre Parlamento e Governo",
+      "authorOrMeta": "observador.pt",
+      "description": "Deputados António Rodrigues (PSD), Nuno Simões de Melo (Chega) e presidente do PS, Francisco César discutem impasse orçamental do IVA zero e divergência entre executivo e Assembleia da República.",
+      "imageUrl": "/covers/highlight_impasse_do_iva_zero__o_conflito_entre_parlamento_e_3c1471a8_556d1547bc40.jpg",
+      "link": "https://observador.pt/programas/explicador/impasse-do-iva-zero-o-conflito-entre-parlamento-e-governo/",
+      "externalId": "article:url:bc1d880f558c209b30be4472",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-10T19:03:26Z",
+      "expiryDate": "2027-01-09T19:03:26Z",
+      "createdAt": "2026-12-10T19:55:49.551724Z",
+      "status": "queue",
+      "sourceHint": "trusted-rss",
+      "_discovery": {
+        "kind": "rss-highlight",
+        "feedUrl": "https://observador.pt/feed/",
+        "guid": "https://observador.pt/programas/explicador/impasse-do-iva-zero-o-conflito-entre-parlamento-e-governo/",
+        "imageUrl": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2019/09/24112758/770-podcast-explicador.png",
+        "categories": [
+          "Rádio Observador",
+          "Observador",
+          "IVA",
+          "Impostos",
+          "Economia",
+          "PSD",
+          "Política",
+          "PS",
+          "Parlamento",
+          "Presidente da República",
+          "Partido Chega",
+          "Orçamento do Estado",
+          "António José Seguro",
+          "Primeiro-Ministro",
+          "Luís Montenegro"
+        ]
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "news-rss:observador.pt",
+        "entityId": "article:url:bc1d880f558c209b30be4472",
+        "score": 1.0,
+        "coverHash": "69c715f18493dcc1891421583943a6c5757852d8ee50bc571632df21649d17ae",
+        "verifiedAt": "2026-12-10T19:55:49.968206Z",
+        "resolvedTitle": "Impasse do IVA Zero: O Conflito Entre Parlamento e Governo",
+        "resolvedAuthor": "observador.pt",
+        "sourcePublishedAt": "2026-12-10T19:03:26Z",
+        "sourceDescription": "Deputados António Rodrigues (PSD), Nuno Simões de Melo (Chega) e presidente do PS, Francisco César discutem impasse orçamental do IVA zero e divergência entre executivo e Assembleia da República."
+      }
+    },
+    {
+      "id": "rss_highlight_9337cf91ef84d264",
+      "type": "highlight",
+      "category": "Destaque",
+      "title": "Apostas online. Cada vez mais jovens a jogar, cada vez mais casos de dependência",
+      "authorOrMeta": "www.rtp.pt",
+      "description": "O jogo online facilitou o acesso às apostas e potenciou os riscos. Apesar das consequências, a publicidade está nas ruas, na televisão, nas redes sociais e até no desporto. Este é o tema da Grande Reportagem \"Alto Risco\", para ver esta quinta-feira, a partir das 21h00, na RTP1.",
+      "imageUrl": "/covers/highlight_apostas_online__cada_vez_mais_jovens_a_jogar__cada_d07ff224_033ba606f159.jpg",
+      "link": "https://www.rtp.pt/noticias/pais/apostas-online-cada-vez-mais-jovens-a-jogar-cada-vez-mais-casos-de-dependencia_n1784662",
+      "externalId": "article:url:9337cf91ef84d26450616a7d",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-10T19:18:01Z",
+      "expiryDate": "2027-01-09T19:18:01Z",
+      "createdAt": "2026-12-10T19:55:49.227632Z",
+      "status": "queue",
+      "sourceHint": "trusted-rss",
+      "_discovery": {
+        "kind": "rss-highlight",
+        "feedUrl": "https://www.rtp.pt/noticias/rss",
+        "guid": "https://www.rtp.pt/noticias/pais/apostas-online-cada-vez-mais-jovens-a-jogar-cada-vez-mais-casos-de-dependencia_n1784662",
+        "imageUrl": "https://cdn-images.rtp.pt/icm/noticias/images/6d/6d1582d2aec5ce5072ac276dc26e9022.jpg?w=350&q=50&auto=format",
+        "categories": [
+          "País"
+        ]
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "news-rss:www.rtp.pt",
+        "entityId": "article:url:9337cf91ef84d26450616a7d",
+        "score": 1.0,
+        "coverHash": "42ea60a065726589e92046b0efb4cd6dbae8f6114d99f5792b3dbaa6525c8d40",
+        "verifiedAt": "2026-12-10T19:55:51.961693Z",
+        "resolvedTitle": "Apostas online. Cada vez mais jovens a jogar, cada vez mais casos de dependência",
+        "resolvedAuthor": "www.rtp.pt",
+        "sourcePublishedAt": "2026-12-10T19:18:01Z",
+        "sourceDescription": "O jogo online facilitou o acesso às apostas e potenciou os riscos. Apesar das consequências, a publicidade está nas ruas, na televisão, nas redes sociais e até no desporto. Este é o tema da Grande Reportagem \"Alto Risco\", para ver esta quinta-feira, a partir das 21h00, na RTP1."
+      },
+      "editorialTitle": "Apostas online. Cada vez mais jovens a jogar, cada vez mais"
     }
   ],
   "history": [
@@ -6682,7 +6734,7 @@
       "movie": 4,
       "nostalgia": 4,
       "investigation": 0,
-      "highlight": 3
+      "highlight": 4
     },
     "missingSlots": [],
     "fallbackRequired": false
