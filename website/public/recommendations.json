@@ -3153,49 +3153,6 @@
       }
     },
     {
-      "id": "rss_podcast_ccc3fb4af1cf3617",
-      "type": "podcast",
-      "category": "Podcast",
-      "title": "Comentário de TV e rádio promove simplificação? — Ouvintes",
-      "authorOrMeta": "Fora do Baralho",
-      "description": "Análise sobre a publicação do episódio em 06/12/2026, parte do podcast Fora do Baralho.",
-      "imageUrl": "/covers/podcast_coment_rio_de_tv_e_r_dio_promove_simplifica__o____ou_30747e1e_ccc3fb4af1cf.jpg",
-      "link": "https://omny.fm/shows/fora-do-baralho/coment-rio-de-tv-e-r-dio-promove-simplifica-o-ouvintes",
-      "externalId": "890f75eb-b13c-4212-bc2e-b51600d74f05",
-      "sourceSeriesId": "1597496780",
-      "sourceSeriesTitle": "Fora do Baralho",
-      "priority": 4,
-      "sourcePublishedAt": "2026-12-06T06:00:00Z",
-      "expiryDate": "2026-12-16T06:00:00Z",
-      "createdAt": "2026-12-06T13:44:30.566295Z",
-      "status": "queue",
-      "sourceHint": "podcast-rss",
-      "_discovery": {
-        "kind": "rss",
-        "feedUrl": "https://www.omnycontent.com/d/playlist/b04d3ae5-22c4-41b6-b20a-aa54000ba759/3a990b77-dc2e-4da3-bbda-ade8010d59b4/d7eefb28-832c-4a1f-bf41-ade8010f756f/podcast.rss",
-        "guid": "890f75eb-b13c-4212-bc2e-b51600d74f05",
-        "imageUrl": "https://www.omnycontent.com/d/playlist/b04d3ae5-22c4-41b6-b20a-aa54000ba759/3a990b77-dc2e-4da3-bbda-ade8010d59b4/d7eefb28-832c-4a1f-bf41-ade8010f756f/image.jpg?t=1784887028&size=Large",
-        "show": "Fora do Baralho"
-      },
-      "resolutionStatus": "verified",
-      "verification": {
-        "status": "verified",
-        "source": "podcast-rss",
-        "entityId": "890f75eb-b13c-4212-bc2e-b51600d74f05",
-        "score": 1.0,
-        "coverHash": "a074a909d4e82d307f82d800f201815ce01d5c0f70c6d574d909ff661a19e2d6",
-        "verifiedAt": "2026-12-06T13:44:31.966488Z",
-        "resolvedTitle": "Comentário de TV e rádio promove simplificação? — Ouvintes",
-        "resolvedAuthor": "Fora do Baralho",
-        "sourcePublishedAt": "2026-12-06T06:00:00Z",
-        "sourceDescription": "Análise sobre a publicação do episódio em 06/12/2026, parte do podcast Fora do Baralho.",
-        "editorialDescription": "Análise sobre a publicação do episódio em 06/12/2026, parte do podcast Fora do Baralho.",
-        "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "ea5a102dcb6345f7755d39f8f0da54d249a3ac59926ecb204ea4515530d71d92",
-        "editorialDescriptionProvider": "kept"
-      }
-    },
-    {
       "id": "ai_book_eded27d817d04cac",
       "type": "book",
       "category": "Livro",
@@ -3343,7 +3300,7 @@
       "type": "highlight",
       "category": "Destaque",
       "title": "Impasse do IVA Zero: O Conflito Entre Parlamento e Governo",
-      "authorOrMeta": "observador.pt",
+      "authorOrMeta": "Judite França, Ricardo Conceição, Judite França, Ricardo Conceição",
       "description": "Deputados António Rodrigues (PSD), Nuno Simões de Melo (Chega) e presidente do PS, Francisco César discutem impasse orçamental do IVA zero e divergência entre executivo e Assembleia da República.",
       "imageUrl": "/covers/highlight_impasse_do_iva_zero__o_conflito_entre_parlamento_e_3c1471a8_556d1547bc40.jpg",
       "link": "https://observador.pt/programas/explicador/impasse-do-iva-zero-o-conflito-entre-parlamento-e-governo/",
@@ -3380,13 +3337,13 @@
       "resolutionStatus": "verified",
       "verification": {
         "status": "verified",
-        "source": "news-rss:observador.pt",
+        "source": "news:observador.pt",
         "entityId": "article:url:bc1d880f558c209b30be4472",
         "score": 1.0,
         "coverHash": "69c715f18493dcc1891421583943a6c5757852d8ee50bc571632df21649d17ae",
         "verifiedAt": "2026-12-10T19:55:49.968206Z",
         "resolvedTitle": "Impasse do IVA Zero: O Conflito Entre Parlamento e Governo",
-        "resolvedAuthor": "observador.pt",
+        "resolvedAuthor": "Judite França, Ricardo Conceição, Judite França, Ricardo Conceição",
         "sourcePublishedAt": "2026-12-10T19:03:26Z",
         "sourceDescription": "Deputados António Rodrigues (PSD), Nuno Simões de Melo (Chega) e presidente do PS, Francisco César discutem impasse orçamental do IVA zero e divergência entre executivo e Assembleia da República."
       }
@@ -3405,7 +3362,7 @@
       "sourcePublishedAt": "2026-12-10T19:18:01Z",
       "expiryDate": "2027-01-09T19:18:01Z",
       "createdAt": "2026-12-10T19:55:49.227632Z",
-      "status": "queue",
+      "status": "invalid",
       "sourceHint": "trusted-rss",
       "_discovery": {
         "kind": "rss-highlight",
@@ -3416,7 +3373,7 @@
           "País"
         ]
       },
-      "resolutionStatus": "verified",
+      "resolutionStatus": "rejected",
       "verification": {
         "status": "verified",
         "source": "news-rss:www.rtp.pt",
@@ -3429,7 +3386,51 @@
         "sourcePublishedAt": "2026-12-10T19:18:01Z",
         "sourceDescription": "O jogo online facilitou o acesso às apostas e potenciou os riscos. Apesar das consequências, a publicidade está nas ruas, na televisão, nas redes sociais e até no desporto. Este é o tema da Grande Reportagem \"Alto Risco\", para ver esta quinta-feira, a partir das 21h00, na RTP1."
       },
-      "editorialTitle": "Apostas online. Cada vez mais jovens a jogar, cada vez mais"
+      "editorialTitle": "Apostas online. Cada vez mais jovens a jogar, cada vez mais",
+      "validationError": "NEWS_NOT_ALLOWED [Apostas online. Cada vez mais jovens a jogar, cada vez mais casos de dependência]: Notícias correntes não são elegíveis para Destaque."
+    },
+    {
+      "id": "rss_podcast_e1cfdf7bcadfe551",
+      "type": "podcast",
+      "category": "Podcast",
+      "title": "A venda da TAP, a “jogatana” do PSD e o clã Lobo Antunes",
+      "authorOrMeta": "Fora do Baralho",
+      "description": "Análise sobre a discussão da venda da TAP e da “jogatona” do PSD, com referência ao clã Lobo Antunes, no episódio publicado a 11/12/2026.",
+      "imageUrl": "/covers/podcast_a_venda_da_tap__a__jogatana__do_psd_e_o_cl__lobo_ant_a2e89392_e1cfdf7bcadf.jpg",
+      "link": "https://omny.fm/shows/fora-do-baralho/a-venda-da-tap-a-jogatana-do-psd-e-o-cl-lobo-antunes",
+      "externalId": "101c5d82-3b6a-4b8e-9576-b51d00f25865",
+      "sourceSeriesId": "1597496780",
+      "sourceSeriesTitle": "Fora do Baralho",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-11T20:00:00Z",
+      "expiryDate": "2026-12-21T20:00:00Z",
+      "createdAt": "2026-12-11T21:06:43.744749Z",
+      "status": "queue",
+      "sourceHint": "podcast-rss",
+      "_discovery": {
+        "kind": "rss",
+        "feedUrl": "https://www.omnycontent.com/d/playlist/b04d3ae5-22c4-41b6-b20a-aa54000ba759/3a990b77-dc2e-4da3-bbda-ade8010d59b4/d7eefb28-832c-4a1f-bf41-ade8010f756f/podcast.rss",
+        "guid": "101c5d82-3b6a-4b8e-9576-b51d00f25865",
+        "imageUrl": "https://www.omnycontent.com/d/playlist/b04d3ae5-22c4-41b6-b20a-aa54000ba759/3a990b77-dc2e-4da3-bbda-ade8010d59b4/d7eefb28-832c-4a1f-bf41-ade8010f756f/image.jpg?t=1784887028&size=Large",
+        "show": "Fora do Baralho"
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "podcast-rss",
+        "entityId": "101c5d82-3b6a-4b8e-9576-b51d00f25865",
+        "score": 1.0,
+        "coverHash": "a074a909d4e82d307f82d800f201815ce01d5c0f70c6d574d909ff661a19e2d6",
+        "verifiedAt": "2026-12-11T21:06:48.392006Z",
+        "resolvedTitle": "A venda da TAP, a “jogatana” do PSD e o clã Lobo Antunes",
+        "resolvedAuthor": "Fora do Baralho",
+        "sourcePublishedAt": "2026-12-11T20:00:00Z",
+        "sourceDescription": "",
+        "editorialDescription": "Análise sobre a discussão da venda da TAP e da “jogatona” do PSD, com referência ao clã Lobo Antunes, no episódio publicado a 11/12/2026.",
+        "editorialDescriptionVersion": 1,
+        "editorialSourceHash": "b8f864504179e45e9ef47c81e82d5345db69402256f8744a4de756c934714b2a",
+        "editorialDescriptionProvider": "groq"
+      }
     }
   ],
   "history": [
@@ -6734,7 +6735,7 @@
       "movie": 4,
       "nostalgia": 4,
       "investigation": 0,
-      "highlight": 4
+      "highlight": 3
     },
     "missingSlots": [],
     "fallbackRequired": false
