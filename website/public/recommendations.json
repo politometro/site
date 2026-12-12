@@ -2722,10 +2722,10 @@
       "priority": 3,
       "expiryDate": null,
       "createdAt": "2026-11-15T12:04:19.776751Z",
-      "status": "queue",
+      "status": "invalid",
       "sourceHint": "ai-catalogue-candidate",
       "externalId": "openlibrary:/works/OL43043884W",
-      "resolutionStatus": "verified",
+      "resolutionStatus": "rejected",
       "verification": {
         "status": "verified",
         "source": "openlibrary",
@@ -2736,7 +2736,8 @@
         "resolvedTitle": "The Trial",
         "resolvedAuthor": "Franz Kafka",
         "sourceDescription": "Romance sobre burocracia, culpa e um sistema judicial opaco que esmaga o indivíduo."
-      }
+      },
+      "validationError": "NETWORK_ERROR: Falha de rede ao obter https://openlibrary.org/search.json?title=The+Trial&author=Franz+Kafka&limit=20: HTTPSConnectionPool(host='openlibrary.org', port=443): Max retries exceeded with url: /search.json?title=The+Trial&author=Franz+Kafka&limit=20 (Caused by ConnectTimeoutError(<HTTPSConnection(host='openlibrary.org', port=443) at 0x73ed06365e20>, 'Connection to openlibrary.org timed out. (connect timeout=5)'))"
     },
     {
       "id": "ai_movie_37402843a1cc43ea",
@@ -2826,10 +2827,10 @@
       "priority": 3,
       "expiryDate": null,
       "createdAt": "2026-11-22T12:43:40.088568Z",
-      "status": "queue",
+      "status": "invalid",
       "sourceHint": "ai-catalogue-candidate",
       "externalId": "openlibrary:/works/OL2670501W",
-      "resolutionStatus": "verified",
+      "resolutionStatus": "rejected",
       "verification": {
         "status": "verified",
         "source": "openlibrary",
@@ -2840,7 +2841,8 @@
         "resolvedTitle": "The End of History and the Last Man",
         "resolvedAuthor": "Francis Fukuyama",
         "sourceDescription": "Tese sobre a democracia liberal como horizonte político após a Guerra Fria."
-      }
+      },
+      "validationError": "NETWORK_ERROR: Falha de rede ao obter https://openlibrary.org/search.json?title=The+End+of+History+and+the+Last+Man&author=Francis+Fukuyama&limit=20: HTTPSConnectionPool(host='openlibrary.org', port=443): Max retries exceeded with url: /search.json?title=The+End+of+History+and+the+Last+Man&author=Francis+Fukuyama&limit=20 (Caused by ConnectTimeoutError(<HTTPSConnection(host='openlibrary.org', port=443) at 0x73ed06366a80>, 'Connection to openlibrary.org timed out. (connect timeout=5)'))"
     },
     {
       "id": "ai_movie_cb04bd73dedf4126",
@@ -2921,7 +2923,7 @@
       "category": "Podcast",
       "title": "Francisco Louçã: já há espaço para alternativas na economia?",
       "authorOrMeta": "Perguntar Não Ofende",
-      "description": "Análise sobre a crise que provocou a concentração de riqueza e a ascensão de novos protagonistas económicos.",
+      "description": "Análise sobre a quebra da promessa de equilíbrio dos mercados após a crise, que reconcentrou a riqueza e trouxe protagonistas económicos.",
       "imageUrl": "/covers/podcast_francisco_lou____j__h__espa_o_para_alternativas_na_e_0216a811_b5f91607c58f.jpg",
       "link": "https://omny.fm/shows/perguntar-n-o-ofende/francisco-lou-j-h-espa-o-para-alternativas-na-economia",
       "externalId": "b296481f-f140-42b0-99bf-b50d0159a118",
@@ -2952,7 +2954,7 @@
         "resolvedAuthor": "Perguntar Não Ofende",
         "sourcePublishedAt": "2026-11-26T05:15:00Z",
         "sourceDescription": "Durante décadas, a economia dominante prometeu que os mercados encontrariam o equilíbrio e que as grandes crises pertenciam ao passado. Depois veio 2008, a riqueza voltou a concentrar-se e o poder económico ganhou novos protagonistas.",
-        "editorialDescription": "Análise sobre a crise que provocou a concentração de riqueza e a ascensão de novos protagonistas económicos.",
+        "editorialDescription": "Análise sobre a quebra da promessa de equilíbrio dos mercados após a crise, que reconcentrou a riqueza e trouxe protagonistas económicos.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "92ff0c814e355e968664e1d6d798d024b7fed1b67a6ef3d73f3521d0163c418f",
         "editorialDescriptionProvider": "groq"
@@ -3021,10 +3023,10 @@
       "priority": 3,
       "expiryDate": null,
       "createdAt": "2026-11-29T13:35:53.279609Z",
-      "status": "queue",
+      "status": "invalid",
       "sourceHint": "ai-catalogue-candidate",
       "externalId": "openlibrary:/works/OL17075811W",
-      "resolutionStatus": "verified",
+      "resolutionStatus": "rejected",
       "verification": {
         "status": "verified",
         "source": "openlibrary",
@@ -3035,7 +3037,8 @@
         "resolvedTitle": "Sapiens",
         "resolvedAuthor": "Yuval Noah Harari",
         "sourceDescription": "História da humanidade e das ficções partilhadas que sustentam Estados, economias e religiões."
-      }
+      },
+      "validationError": "NETWORK_ERROR: Falha de rede ao obter https://openlibrary.org/search.json?title=Sapiens&author=Yuval+Noah+Harari&limit=20: HTTPSConnectionPool(host='openlibrary.org', port=443): Max retries exceeded with url: /search.json?title=Sapiens&author=Yuval+Noah+Harari&limit=20 (Caused by ConnectTimeoutError(<HTTPSConnection(host='openlibrary.org', port=443) at 0x73ed06366720>, 'Connection to openlibrary.org timed out. (connect timeout=5)'))"
     },
     {
       "id": "ai_movie_3fac3708914f4472",
@@ -3164,10 +3167,10 @@
       "priority": 3,
       "expiryDate": null,
       "createdAt": "2026-12-06T13:44:58.038231Z",
-      "status": "queue",
+      "status": "invalid",
       "sourceHint": "ai-catalogue-candidate",
       "externalId": "openlibrary:/works/OL43065435W",
-      "resolutionStatus": "verified",
+      "resolutionStatus": "rejected",
       "verification": {
         "status": "verified",
         "source": "openlibrary",
@@ -3178,7 +3181,8 @@
         "resolvedTitle": "Darkness at Noon",
         "resolvedAuthor": "Arthur Koestler",
         "sourceDescription": "Romance sobre revolução, expurgos e a lógica do poder totalitário a devorar os seus."
-      }
+      },
+      "validationError": "NETWORK_ERROR: Falha de rede ao obter https://openlibrary.org/search.json?title=Darkness+at+Noon&author=Arthur+Koestler&limit=20: HTTPSConnectionPool(host='openlibrary.org', port=443): Max retries exceeded with url: /search.json?title=Darkness+at+Noon&author=Arthur+Koestler&limit=20 (Caused by ConnectTimeoutError(<HTTPSConnection(host='openlibrary.org', port=443) at 0x73ed063673e0>, 'Connection to openlibrary.org timed out. (connect timeout=5)'))"
     },
     {
       "id": "ai_movie_b96eaef06e614bdd",
@@ -3207,49 +3211,6 @@
         "resolvedAuthor": "Steven Spielberg",
         "sourceDescription": "The Post é um filme estadunidense de 2017 dos gêneros drama biográfico e suspense, dirigido por Steven Spielberg e estrelado por Meryl Streep, Tom Hanks, Sarah Paulson, Bob Odenkirk, Tracy Letts, Bradley Whitford, Bruce Greenwood e Matthew Rhys. A trilha sonora foi composta por John Williams, em sua 28ª colaboração com Spielberg.",
         "editorialDescription": "Drama sobre liberdade de imprensa e a publicação dos Papéis do Pentágono."
-      }
-    },
-    {
-      "id": "rss_podcast_9307ab9d8f959fc2",
-      "type": "podcast",
-      "category": "Podcast",
-      "title": "Governo e Montenegro abriram um \"precedente gravíssimo\"",
-      "authorOrMeta": "O Princípio da Incerteza",
-      "description": "Análise sobre o episódio do podcast O Princípio da Incerteza, que aborda a discussão de um tema relevante.",
-      "imageUrl": "/covers/podcast_governo_e_montenegro_abriram_um__precedente_grav_ssi_d5f6a767_9307ab9d8f95.jpg",
-      "link": "https://omny.fm/shows/o-principio-da-incerteza/governo-e-montenegro-abriram-um-precedente-grav-ssimo",
-      "externalId": "f4cb178e-4ba6-4e1f-b6a2-b5190094fcff",
-      "sourceSeriesId": "1747493813",
-      "sourceSeriesTitle": "O Princípio da Incerteza",
-      "priority": 4,
-      "sourcePublishedAt": "2026-12-07T09:06:31Z",
-      "expiryDate": "2026-12-17T09:06:31Z",
-      "createdAt": "2026-12-07T15:47:11.463526Z",
-      "status": "queue",
-      "sourceHint": "podcast-rss",
-      "_discovery": {
-        "kind": "rss",
-        "feedUrl": "https://www.omnycontent.com/d/playlist/a5afba10-ff2d-4550-adff-add50110b76b/0c332b87-d9a7-4c87-91d9-b17700ac6495/ec76c17d-c60a-4aa5-8dde-b17700ac64c8/podcast.rss",
-        "guid": "f4cb178e-4ba6-4e1f-b6a2-b5190094fcff",
-        "imageUrl": "https://www.omnycontent.com/d/playlist/a5afba10-ff2d-4550-adff-add50110b76b/0c332b87-d9a7-4c87-91d9-b17700ac6495/ec76c17d-c60a-4aa5-8dde-b17700ac64c8/image.jpg?t=1793796255&size=Large",
-        "show": "O Princípio da Incerteza"
-      },
-      "resolutionStatus": "verified",
-      "verification": {
-        "status": "verified",
-        "source": "podcast-rss",
-        "entityId": "f4cb178e-4ba6-4e1f-b6a2-b5190094fcff",
-        "score": 1.0,
-        "coverHash": "2eb982e7424f0bfd1eae00b4b8f0d8f06a08f61febe8ee80ea39d816692fa8df",
-        "verifiedAt": "2026-12-07T15:47:16.023688Z",
-        "resolvedTitle": "Governo e Montenegro abriram um \"precedente gravíssimo\"",
-        "resolvedAuthor": "O Princípio da Incerteza",
-        "sourcePublishedAt": "2026-12-07T09:06:31Z",
-        "sourceDescription": "Análise sobre o episódio do podcast O Princípio da Incerteza, que aborda a discussão de um tema relevante.",
-        "editorialDescription": "Análise sobre o episódio do podcast O Princípio da Incerteza, que aborda a discussão de um tema relevante.",
-        "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "0154ad9d4a69800050e832f30bb37b38d4782ddcb97cc9c5f2a012c86d7455d2",
-        "editorialDescriptionProvider": "kept"
       }
     },
     {
@@ -3425,10 +3386,54 @@
         "resolvedTitle": "A venda da TAP, a “jogatana” do PSD e o clã Lobo Antunes",
         "resolvedAuthor": "Fora do Baralho",
         "sourcePublishedAt": "2026-12-11T20:00:00Z",
-        "sourceDescription": "",
+        "sourceDescription": "Análise sobre a discussão da venda da TAP e da “jogatona” do PSD, com referência ao clã Lobo Antunes, no episódio publicado a 11/12/2026.",
         "editorialDescription": "Análise sobre a discussão da venda da TAP e da “jogatona” do PSD, com referência ao clã Lobo Antunes, no episódio publicado a 11/12/2026.",
         "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "b8f864504179e45e9ef47c81e82d5345db69402256f8744a4de756c934714b2a",
+        "editorialSourceHash": "c7ffe1c5775768a3b9ff1cfa10d06fd9825e0e18664c1d2506106c6849c8baff",
+        "editorialDescriptionProvider": "kept"
+      }
+    },
+    {
+      "id": "rss_podcast_aecbc42b259bb627",
+      "type": "podcast",
+      "category": "Podcast",
+      "title": "Um Governo sem maioria, uma oposição sem rumo e um Presidente à procura de soluções?",
+      "editorialTitle": "Um Governo sem maioria, uma oposição sem rumo e um Presidente à procura",
+      "authorOrMeta": "Expresso da Meia-Noite",
+      "description": "Análise sobre a tensão entre governo e oposições, a reforma da Educação, o pacto para a Saúde e se há consenso num parlamento dividido.",
+      "imageUrl": "/covers/podcast_um_governo_sem_maioria__uma_oposi__o_sem_rumo_e_um_p_f1e012a3_aecbc42b259b.jpg",
+      "link": "https://omny.fm/shows/expresso-expresso-da-meia-noite/um-governo-sem-maioria-uma-oposi-o-sem-rumo-e-um-presidente-procura-de-solu-es",
+      "externalId": "eb1b4d8b-7171-4fac-98b8-b51d01895ecf",
+      "sourceSeriesId": "1441662761",
+      "sourceSeriesTitle": "Expresso da Meia-Noite",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-12T06:00:00Z",
+      "expiryDate": "2026-12-22T06:00:00Z",
+      "createdAt": "2026-12-12T19:54:42.561444Z",
+      "status": "queue",
+      "sourceHint": "podcast-rss",
+      "_discovery": {
+        "kind": "rss",
+        "feedUrl": "https://www.omnycontent.com/d/playlist/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/b8c478d4-5e31-4e6d-9792-ad8e0107088b/5b3d16e1-d137-458f-a63d-ad8e01070899/podcast.rss",
+        "guid": "eb1b4d8b-7171-4fac-98b8-b51d01895ecf",
+        "imageUrl": "https://www.omnycontent.com/d/playlist/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/b8c478d4-5e31-4e6d-9792-ad8e0107088b/5b3d16e1-d137-458f-a63d-ad8e01070899/image.jpg?t=1673895095&size=Large",
+        "show": "Expresso da Meia-Noite"
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "podcast-rss",
+        "entityId": "eb1b4d8b-7171-4fac-98b8-b51d01895ecf",
+        "score": 1.0,
+        "coverHash": "d25f07b2ebaefd00f24309297ead43b57094731cf09fcc7da24ac2e4d14c5166",
+        "verifiedAt": "2026-12-12T19:54:49.071838Z",
+        "resolvedTitle": "Um Governo sem maioria, uma oposição sem rumo e um Presidente à procura de soluções?",
+        "resolvedAuthor": "Expresso da Meia-Noite",
+        "sourcePublishedAt": "2026-12-12T06:00:00Z",
+        "sourceDescription": "Numa semana de tensão entre o Governo e as oposições, Luís Montenegro procura recuperar a iniciativa política com uma reforma estrutural da Educação, enquanto o Presidente da República, António José Seguro, apresenta um pacto para a Saúde. Mas haverá condições para construir consensos num Parlamento cada vez mais dividido?",
+        "editorialDescription": "Análise sobre a tensão entre governo e oposições, a reforma da Educação, o pacto para a Saúde e se há consenso num parlamento dividido.",
+        "editorialDescriptionVersion": 1,
+        "editorialSourceHash": "991b6fd10e17591da6b4eda2fbf3dd71a44f6df3f304e742c7bd0fd91f15b6f4",
         "editorialDescriptionProvider": "groq"
       }
     }
@@ -6730,14 +6735,16 @@
   "readiness": {
     "postType": "sunday_standard",
     "strictCounts": {
-      "book": 4,
+      "book": 0,
       "podcast": 3,
       "movie": 4,
       "nostalgia": 4,
       "investigation": 0,
       "highlight": 3
     },
-    "missingSlots": [],
-    "fallbackRequired": false
+    "missingSlots": [
+      "q1/book"
+    ],
+    "fallbackRequired": true
   }
 }
