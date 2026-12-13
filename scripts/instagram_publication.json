@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "state": "publishing",
+  "state": "confirmed",
   "draft_id": "draft_f449c3a5b233c2ddbeec",
   "content_hash": "f449c3a5b233c2ddbeec5e0750b13fbf2efbd71623cf0584021c79ebb4e51c30",
   "creation_id": "18227291434349156",
@@ -10,9 +10,15 @@
   "graph_api_version": "v25.0",
   "image_url": "https://raw.githubusercontent.com/politometro/site/3ab4f79dfa75bd4cf0c5c8d866c46802bcdb1055/website/public/current_post.jpg",
   "story_creation_id": "18227291455349156",
-  "story_state": "prepared",
+  "story_state": "confirmed",
   "story_prepared_at": "2026-12-13T10:02:28.199095+00:00",
   "story_image_url": "https://raw.githubusercontent.com/politometro/site/3ab4f79dfa75bd4cf0c5c8d866c46802bcdb1055/website/public/current_story.jpg",
   "publishing_started_at": "2026-12-13T10:02:30.360265+00:00",
-  "publish_attempts": 1
+  "publish_attempts": 1,
+  "last_publish_request_at": "2026-12-13T10:02:32.785096+00:00",
+  "post_id": "17938655079144585",
+  "published_at": "2026-12-13T10:02:37.648835+00:00",
+  "confirmation_source": "media_publish_response",
+  "story_post_id": "18119514806172723",
+  "story_published_at": "2026-12-13T10:02:40.886289+00:00"
 }
