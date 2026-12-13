@@ -1,0 +1,21 @@
+{
+  "cacheVersion": 2,
+  "canonicalLink": "https://www.imdb.com/title/tt6266538/",
+  "coverHash": "684a66874a03fdb2e74d6ba8167c2d6646252da545cec1b99cf358822180bc79",
+  "coverSourceMime": "image/jpeg",
+  "coverSourceUrl": "https://m.media-amazon.com/images/M/MV5BMTY1NjM0MzgxMV5BMl5BanBnXkFtZTgwNDc4NTY0NjM@._V1_.jpg",
+  "entityId": "imdb:tt6266538",
+  "expiryDate": null,
+  "height": 2048,
+  "isbn": "",
+  "resolvedAuthor": "Adam McKay",
+  "resolvedTitle": "Vice",
+  "score": 1.0,
+  "source": "wikidata+imdb",
+  "sourcePublishedAt": "",
+  "title": "Vice",
+  "titleNormalized": "vice",
+  "type": "movie",
+  "verifiedAt": "2026-12-13T19:17:54.404759Z",
+  "width": 1312
+}

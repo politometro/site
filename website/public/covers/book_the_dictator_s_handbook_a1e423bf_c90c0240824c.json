@@ -1,0 +1,21 @@
+{
+  "cacheVersion": 2,
+  "canonicalLink": "https://openlibrary.org/works/OL15980652W/The_dictator's_handbook",
+  "coverHash": "425e8ac67b96e8de57b6ec7b9b8329c1af6ac6631eeff6bd3e5bcdcc9a5aec7a",
+  "coverSourceMime": "image/jpeg",
+  "coverSourceUrl": "https://ia802809.us.archive.org/view_archive.php?archive=%2F18%2Fitems%2Fl_covers_0008%2Fl_covers_0008_11.zip&file=0008114194-L.jpg",
+  "entityId": "openlibrary:/works/OL15980652W",
+  "expiryDate": null,
+  "height": 499,
+  "isbn": "",
+  "resolvedAuthor": "Bruce Bueno de Mesquita, Alastair Smith",
+  "resolvedTitle": "The dictator's handbook",
+  "score": 1.0,
+  "source": "openlibrary",
+  "sourcePublishedAt": "",
+  "title": "The dictator's handbook",
+  "titleNormalized": "the dictator s handbook",
+  "type": "book",
+  "verifiedAt": "2026-12-13T19:17:51.463489Z",
+  "width": 333
+}
