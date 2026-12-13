@@ -2722,17 +2722,17 @@
       "priority": 3,
       "expiryDate": null,
       "createdAt": "2026-11-15T12:04:19.776751Z",
-      "status": "invalid",
+      "status": "queue",
       "sourceHint": "ai-catalogue-candidate",
       "externalId": "openlibrary:/works/OL43043884W",
-      "resolutionStatus": "rejected",
+      "resolutionStatus": "verified",
       "verification": {
         "status": "verified",
         "source": "openlibrary",
         "entityId": "openlibrary:/works/OL43043884W",
         "score": 1.0,
         "coverHash": "912413e628e7ed5574dd66d68678a2da46be1751c788a1f578f80e8be85b6122",
-        "verifiedAt": "2026-11-15T12:04:20.307267Z",
+        "verifiedAt": "2026-12-13T06:10:26.122446Z",
         "resolvedTitle": "The Trial",
         "resolvedAuthor": "Franz Kafka",
         "sourceDescription": "Romance sobre burocracia, culpa e um sistema judicial opaco que esmaga o indivíduo."
@@ -2764,8 +2764,8 @@
         "verifiedAt": "2026-11-15T12:04:22.416182Z",
         "resolvedTitle": "Lincoln",
         "resolvedAuthor": "Steven Spielberg",
-        "sourceDescription": "Lincoln é um filme de drama-épico e histórico norte-americano de 2012, dirigido por Steven Spielberg e estrelado por Daniel Day-Lewis como o presidente dos Estados Unidos, Abraham Lincoln, e Sally Field como Mary Todd Lincoln.",
-        "editorialDescription": "Drama sobre liderança política e a luta pela abolição da escravatura nos Estados Unidos."
+        "editorialDescription": "Drama sobre liderança política e a luta pela abolição da escravatura nos Estados Unidos.",
+        "sourceDescription": "Lincoln é um filme de drama-épico e histórico norte-americano de 2012, dirigido por Steven Spielberg e estrelado por Daniel Day-Lewis como o presidente dos Estados Unidos, Abraham Lincoln, e Sally Field como Mary Todd Lincoln."
       }
     },
     {
@@ -2827,17 +2827,17 @@
       "priority": 3,
       "expiryDate": null,
       "createdAt": "2026-11-22T12:43:40.088568Z",
-      "status": "invalid",
+      "status": "queue",
       "sourceHint": "ai-catalogue-candidate",
       "externalId": "openlibrary:/works/OL2670501W",
-      "resolutionStatus": "rejected",
+      "resolutionStatus": "verified",
       "verification": {
         "status": "verified",
         "source": "openlibrary",
         "entityId": "openlibrary:/works/OL2670501W",
         "score": 1.0,
         "coverHash": "6490dee2111d781c4675618af7de68b5ee3d5daedbe492501ac1e846b42859cf",
-        "verifiedAt": "2026-11-22T12:43:40.772624Z",
+        "verifiedAt": "2026-12-13T06:10:27.312504Z",
         "resolvedTitle": "The End of History and the Last Man",
         "resolvedAuthor": "Francis Fukuyama",
         "sourceDescription": "Tese sobre a democracia liberal como horizonte político após a Guerra Fria."
@@ -2923,7 +2923,7 @@
       "category": "Podcast",
       "title": "Francisco Louçã: já há espaço para alternativas na economia?",
       "authorOrMeta": "Perguntar Não Ofende",
-      "description": "Análise sobre a quebra da promessa de equilíbrio dos mercados após a crise, que reconcentrou a riqueza e trouxe protagonistas económicos.",
+      "description": "Análise sobre a promessa de equilíbrio dos mercados que se quebrou em 2008, gerando reconcentração de riqueza e protagonistas económicos.",
       "imageUrl": "/covers/podcast_francisco_lou____j__h__espa_o_para_alternativas_na_e_0216a811_b5f91607c58f.jpg",
       "link": "https://omny.fm/shows/perguntar-n-o-ofende/francisco-lou-j-h-espa-o-para-alternativas-na-economia",
       "externalId": "b296481f-f140-42b0-99bf-b50d0159a118",
@@ -2954,7 +2954,7 @@
         "resolvedAuthor": "Perguntar Não Ofende",
         "sourcePublishedAt": "2026-11-26T05:15:00Z",
         "sourceDescription": "Durante décadas, a economia dominante prometeu que os mercados encontrariam o equilíbrio e que as grandes crises pertenciam ao passado. Depois veio 2008, a riqueza voltou a concentrar-se e o poder económico ganhou novos protagonistas.",
-        "editorialDescription": "Análise sobre a quebra da promessa de equilíbrio dos mercados após a crise, que reconcentrou a riqueza e trouxe protagonistas económicos.",
+        "editorialDescription": "Análise sobre a promessa de equilíbrio dos mercados que se quebrou em 2008, gerando reconcentração de riqueza e protagonistas económicos.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "92ff0c814e355e968664e1d6d798d024b7fed1b67a6ef3d73f3521d0163c418f",
         "editorialDescriptionProvider": "groq"
@@ -3023,17 +3023,17 @@
       "priority": 3,
       "expiryDate": null,
       "createdAt": "2026-11-29T13:35:53.279609Z",
-      "status": "invalid",
+      "status": "queue",
       "sourceHint": "ai-catalogue-candidate",
       "externalId": "openlibrary:/works/OL17075811W",
-      "resolutionStatus": "rejected",
+      "resolutionStatus": "verified",
       "verification": {
         "status": "verified",
         "source": "openlibrary",
         "entityId": "openlibrary:/works/OL17075811W",
         "score": 1.0,
         "coverHash": "15b0329caa1be86e67e841f3ff470150c3229e3923516bdc4d503897e7230f85",
-        "verifiedAt": "2026-11-29T13:35:53.910660Z",
+        "verifiedAt": "2026-12-13T06:10:29.051145Z",
         "resolvedTitle": "Sapiens",
         "resolvedAuthor": "Yuval Noah Harari",
         "sourceDescription": "História da humanidade e das ficções partilhadas que sustentam Estados, economias e religiões."
@@ -3115,47 +3115,6 @@
       }
     },
     {
-      "id": "rss_highlight_30c0468ec3702c47",
-      "type": "highlight",
-      "category": "Destaque",
-      "title": "A longa noite fascista",
-      "authorOrMeta": "José António Rodrigues do Carmo",
-      "description": "Proponho que em futuras eleições os comentadores progressistas anunciem primeiro o resultado aceitável , e os cidadãos vão depois confirmar na urna.",
-      "imageUrl": "/covers/highlight_a_longa_noite_fascista_4974695c_17f512800b37.jpg",
-      "link": "https://observador.pt/opiniao/a-longa-noite-fascista/",
-      "externalId": "article:url:30c0468ec3702c47a861faeb",
-      "priority": 4,
-      "sourcePublishedAt": "2026-12-04T00:24:46Z",
-      "expiryDate": "2027-01-03T00:24:46Z",
-      "createdAt": "2026-12-04T05:23:39.434082Z",
-      "status": "queue",
-      "sourceHint": "trusted-rss",
-      "_discovery": {
-        "kind": "rss-highlight",
-        "feedUrl": "https://observador.pt/feed/",
-        "guid": "https://observador.pt/opiniao/a-longa-noite-fascista/",
-        "imageUrl": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A1082%3A1081%3Anowe%3A120%3A2%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F07%2F23154315%2Feugravata.jpg",
-        "categories": [
-          "Espanha",
-          "Europa",
-          "Mundo"
-        ]
-      },
-      "resolutionStatus": "verified",
-      "verification": {
-        "status": "verified",
-        "source": "news:observador.pt",
-        "entityId": "article:url:30c0468ec3702c47a861faeb",
-        "score": 1.0,
-        "coverHash": "dbfd26de49d0f15645541ab7527449fbfd9300d0c82c8aeb938569830b73a8cc",
-        "verifiedAt": "2026-12-04T05:23:39.736713Z",
-        "resolvedTitle": "A longa noite fascista",
-        "resolvedAuthor": "José António Rodrigues do Carmo",
-        "sourcePublishedAt": "2026-12-04T00:24:46Z",
-        "sourceDescription": "Proponho que em futuras eleições os comentadores progressistas anunciem primeiro o resultado aceitável , e os cidadãos vão depois confirmar na urna."
-      }
-    },
-    {
       "id": "ai_book_eded27d817d04cac",
       "type": "book",
       "category": "Livro",
@@ -3167,17 +3126,17 @@
       "priority": 3,
       "expiryDate": null,
       "createdAt": "2026-12-06T13:44:58.038231Z",
-      "status": "invalid",
+      "status": "queue",
       "sourceHint": "ai-catalogue-candidate",
       "externalId": "openlibrary:/works/OL43065435W",
-      "resolutionStatus": "rejected",
+      "resolutionStatus": "verified",
       "verification": {
         "status": "verified",
         "source": "openlibrary",
         "entityId": "openlibrary:/works/OL43065435W",
         "score": 1.0,
-        "coverHash": "53dc3317ca82b28ef13fbfd1c0459bdf5715a07337f364c4b4adbd94126ad392",
-        "verifiedAt": "2026-12-06T13:45:07.734401Z",
+        "coverHash": "62fce273d4c08c5eaef4e75538a1ddc0ed3094091fb3fb39e9a12ecd4850a575",
+        "verifiedAt": "2026-12-13T06:10:30.533230Z",
         "resolvedTitle": "Darkness at Noon",
         "resolvedAuthor": "Arthur Koestler",
         "sourceDescription": "Romance sobre revolução, expurgos e a lógica do poder totalitário a devorar os seus."
@@ -3386,11 +3345,7 @@
         "resolvedTitle": "A venda da TAP, a “jogatana” do PSD e o clã Lobo Antunes",
         "resolvedAuthor": "Fora do Baralho",
         "sourcePublishedAt": "2026-12-11T20:00:00Z",
-        "sourceDescription": "Análise sobre a discussão da venda da TAP e da “jogatona” do PSD, com referência ao clã Lobo Antunes, no episódio publicado a 11/12/2026.",
-        "editorialDescription": "Análise sobre a discussão da venda da TAP e da “jogatona” do PSD, com referência ao clã Lobo Antunes, no episódio publicado a 11/12/2026.",
-        "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "c7ffe1c5775768a3b9ff1cfa10d06fd9825e0e18664c1d2506106c6849c8baff",
-        "editorialDescriptionProvider": "kept"
+        "sourceDescription": "Análise sobre a discussão da venda da TAP e da “jogatona” do PSD, com referência ao clã Lobo Antunes, no episódio publicado a 11/12/2026."
       }
     },
     {
@@ -3433,8 +3388,89 @@
         "sourceDescription": "Numa semana de tensão entre o Governo e as oposições, Luís Montenegro procura recuperar a iniciativa política com uma reforma estrutural da Educação, enquanto o Presidente da República, António José Seguro, apresenta um pacto para a Saúde. Mas haverá condições para construir consensos num Parlamento cada vez mais dividido?",
         "editorialDescription": "Análise sobre a tensão entre governo e oposições, a reforma da Educação, o pacto para a Saúde e se há consenso num parlamento dividido.",
         "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "991b6fd10e17591da6b4eda2fbf3dd71a44f6df3f304e742c7bd0fd91f15b6f4",
-        "editorialDescriptionProvider": "groq"
+        "editorialSourceHash": "83e71919c55d20fa9b356dd75a5a69c3cf7ccb727a5aeac1319aa6ec2c64061f",
+        "editorialDescriptionProvider": "kept"
+      }
+    },
+    {
+      "id": "rss_highlight_562113626a63a36b",
+      "type": "highlight",
+      "category": "Destaque",
+      "title": "A irresponsabilidade de quem não lidera",
+      "authorOrMeta": "observador.pt",
+      "description": "Ao colocar-se nas mãos do PS, Luís Montenegro permitiu que os irmãos Dupondt do Parlamento se unissem e desvirtuassem o seu orçamento. Numa democracia, quem não lidera sujeita-se a ser manietado.",
+      "imageUrl": "/covers/highlight_a_irresponsabilidade_de_quem_n_o_lidera_29c066a9_fede218a3514.jpg",
+      "link": "https://observador.pt/opiniao/a-irresponsabilidade-de-quem-nao-lidera/",
+      "externalId": "article:url:562113626a63a36b617577c1",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-13T00:22:12Z",
+      "expiryDate": "2027-01-12T00:22:12Z",
+      "createdAt": "2026-12-13T06:10:50.495564Z",
+      "status": "queue",
+      "sourceHint": "trusted-rss",
+      "_discovery": {
+        "kind": "rss-highlight",
+        "feedUrl": "https://observador.pt/feed/",
+        "guid": "https://observador.pt/opiniao/a-irresponsabilidade-de-quem-nao-lidera/",
+        "imageUrl": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2224%3A2224%3Anowe%3A226%3A374%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F05%2F04170541%2Fandre-amaral.jpg",
+        "categories": [
+          "Luís Montenegro",
+          "Política"
+        ]
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "news-rss:observador.pt",
+        "entityId": "article:url:562113626a63a36b617577c1",
+        "score": 1.0,
+        "coverHash": "19d90940e35bc60cfba5065c45d97a56b2f61ef8c2ef6710ebe9d7fad315deb3",
+        "verifiedAt": "2026-12-13T06:10:51.949610Z",
+        "resolvedTitle": "A irresponsabilidade de quem não lidera",
+        "resolvedAuthor": "observador.pt",
+        "sourcePublishedAt": "2026-12-13T00:22:12Z",
+        "sourceDescription": "Ao colocar-se nas mãos do PS, Luís Montenegro permitiu que os irmãos Dupondt do Parlamento se unissem e desvirtuassem o seu orçamento. Numa democracia, quem não lidera sujeita-se a ser manietado."
+      }
+    },
+    {
+      "id": "rss_highlight_900779beae7d0042",
+      "type": "highlight",
+      "category": "Destaque",
+      "title": "A transição climática não se faz com taxas e taxinhas",
+      "authorOrMeta": "observador.pt",
+      "description": "O resultado é previsível: a eleição de líderes políticos que prometem rasgar compromissos assim que tomam posse, destruindo num minuto o que são anos de políticas mal desenhadas, como fez Donald Trump",
+      "imageUrl": "/covers/highlight_a_transi__o_clim_tica_n_o_se_faz_com_taxas_e_taxin_28965cf4_ac8c9b2fe394.jpg",
+      "link": "https://observador.pt/opiniao/a-transicao-climatica-nao-se-faz-com-taxas-e-taxinhas/",
+      "externalId": "article:url:900779beae7d004252bd713f",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-13T00:15:29Z",
+      "expiryDate": "2027-01-12T00:15:29Z",
+      "createdAt": "2026-12-13T06:10:50.496235Z",
+      "status": "queue",
+      "sourceHint": "trusted-rss",
+      "_discovery": {
+        "kind": "rss-highlight",
+        "feedUrl": "https://observador.pt/feed/",
+        "guid": "https://observador.pt/opiniao/a-transicao-climatica-nao-se-faz-com-taxas-e-taxinhas/",
+        "imageUrl": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A669%3A669%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F12%2F10131923%2FEu-observador.png",
+        "categories": [
+          "Clima",
+          "Céu e Terra",
+          "Ciência"
+        ]
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "news-rss:observador.pt",
+        "entityId": "article:url:900779beae7d004252bd713f",
+        "score": 1.0,
+        "coverHash": "3b4e6a369e26ebc8199085c5946355f965cfe3c019279009f50c3caf4d7bb7f4",
+        "verifiedAt": "2026-12-13T06:10:52.202990Z",
+        "resolvedTitle": "A transição climática não se faz com taxas e taxinhas",
+        "resolvedAuthor": "observador.pt",
+        "sourcePublishedAt": "2026-12-13T00:15:29Z",
+        "sourceDescription": "O resultado é previsível: a eleição de líderes políticos que prometem rasgar compromissos assim que tomam posse, destruindo num minuto o que são anos de políticas mal desenhadas, como fez Donald Trump"
       }
     }
   ],
@@ -6735,16 +6771,14 @@
   "readiness": {
     "postType": "sunday_standard",
     "strictCounts": {
-      "book": 0,
+      "book": 4,
       "podcast": 3,
       "movie": 4,
       "nostalgia": 4,
       "investigation": 0,
-      "highlight": 3
+      "highlight": 4
     },
-    "missingSlots": [
-      "q1/book"
-    ],
-    "fallbackRequired": true
+    "missingSlots": [],
+    "fallbackRequired": false
   }
 }

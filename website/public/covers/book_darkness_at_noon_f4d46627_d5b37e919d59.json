@@ -1,9 +1,9 @@
 {
   "cacheVersion": 2,
   "canonicalLink": "https://openlibrary.org/works/OL43065435W/Darkness_at_Noon",
-  "coverHash": "53dc3317ca82b28ef13fbfd1c0459bdf5715a07337f364c4b4adbd94126ad392",
+  "coverHash": "62fce273d4c08c5eaef4e75538a1ddc0ed3094091fb3fb39e9a12ecd4850a575",
   "coverSourceMime": "image/jpeg",
-  "coverSourceUrl": "https://covers.openlibrary.org/b/id/15351354-L.jpg",
+  "coverSourceUrl": "https://ia600603.us.archive.org/view_archive.php?archive=%2F25%2Fitems%2Fl_covers_0015%2Fl_covers_0015_37.zip&file=0015372727-L.jpg",
   "entityId": "openlibrary:/works/OL43065435W",
   "expiryDate": null,
   "height": 500,
@@ -16,6 +16,6 @@
   "title": "Darkness at Noon",
   "titleNormalized": "darkness at noon",
   "type": "book",
-  "verifiedAt": "2026-12-06T13:45:07.734401Z",
-  "width": 314
+  "verifiedAt": "2026-12-13T06:10:30.533230Z",
+  "width": 295
 }
