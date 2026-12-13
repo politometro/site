@@ -8,7 +8,11 @@
   "post_sha256": "0bef3b759b5301baa0d29648b4ddd8ef08b98806ae4346879d45e22d5d600011",
   "caption_sha256": "cb0d5d0da25958d506eb169a6ab838f97211b8b1d38c9ef6018e3e67130a6fec",
   "approval": {
-    "approved": false
+    "approved": true,
+    "draft_id": "draft_f449c3a5b233c2ddbeec",
+    "content_hash": "f449c3a5b233c2ddbeec5e0750b13fbf2efbd71623cf0584021c79ebb4e51c30",
+    "approved_by": "override manual por decisão do Luís de 2026-10-04: publicar mesmo sem aprovação no Discord",
+    "approved_at": "2026-12-13T10:00:37Z"
   },
   "q1": {
     "id": "ai_book_1f9709ef4431455c",
