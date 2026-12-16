@@ -2969,51 +2969,6 @@
       }
     },
     {
-      "id": "rss_highlight_85311b445b1e869c",
-      "type": "highlight",
-      "category": "Destaque",
-      "title": "Boas notícias: Franco não voltou, mas Sanchéz foi-se embora",
-      "authorOrMeta": "Rui Ramos",
-      "description": "Insistir na tese estapafúrdia do “saudosismo autoritário” serve apenas para estigmatizar os novos partidos, e para esconder os problemas económicos, sociais e civilizacionais que lhes deram origem.",
-      "imageUrl": "/covers/highlight_boas_not_cias__franco_n_o_voltou__mas_sanch_z_foi__90eb04ee_8464efa3a157.jpg",
-      "link": "https://observador.pt/opiniao/boas-noticias-franco-nao-voltou-mas-sanchez-foi-se-embora/",
-      "externalId": "article:url:85311b445b1e869cd96f9add",
-      "priority": 4,
-      "sourcePublishedAt": "2026-12-04T00:25:45Z",
-      "expiryDate": "2027-01-03T00:25:45Z",
-      "createdAt": "2026-12-04T05:23:39.433874Z",
-      "status": "queue",
-      "sourceHint": "trusted-rss",
-      "_discovery": {
-        "kind": "rss-highlight",
-        "feedUrl": "https://observador.pt/feed/",
-        "guid": "https://observador.pt/opiniao/boas-noticias-franco-nao-voltou-mas-sanchez-foi-se-embora/",
-        "imageUrl": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A1339%3A1339%3Anowe%3A855%3A83%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2023%2F12%2F22101231%2Fdventura-rui-ramos-25abril-2.jpg",
-        "categories": [
-          "Partido Popular",
-          "Espanha",
-          "Europa",
-          "Mundo",
-          "Vox",
-          "Partido Chega",
-          "Política"
-        ]
-      },
-      "resolutionStatus": "verified",
-      "verification": {
-        "status": "verified",
-        "source": "news:observador.pt",
-        "entityId": "article:url:85311b445b1e869cd96f9add",
-        "score": 1.0,
-        "coverHash": "c3c88e1067bf30c4c9358244633787511770f9fc3085eeb4dde685fa4e503e5d",
-        "verifiedAt": "2026-12-04T05:23:39.580433Z",
-        "resolvedTitle": "Boas notícias: Franco não voltou, mas Sanchéz foi-se embora",
-        "resolvedAuthor": "Rui Ramos",
-        "sourcePublishedAt": "2026-12-04T00:25:45Z",
-        "sourceDescription": "Insistir na tese estapafúrdia do “saudosismo autoritário” serve apenas para estigmatizar os novos partidos, e para esconder os problemas económicos, sociais e civilizacionais que lhes deram origem."
-      }
-    },
-    {
       "id": "ai_book_eded27d817d04cac",
       "type": "book",
       "category": "Livro",
@@ -3323,7 +3278,7 @@
       "sourcePublishedAt": "2026-12-13T23:45:00Z",
       "expiryDate": "2026-12-16T23:45:00Z",
       "createdAt": "2026-12-14T21:14:16.793944Z",
-      "status": "queue",
+      "status": "invalid",
       "sourceHint": "podcast-rss",
       "_discovery": {
         "kind": "rss",
@@ -3332,7 +3287,7 @@
         "imageUrl": "https://www.omnycontent.com/d/clips/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/de7dcae9-8f2f-4f0e-8f0e-ad9e00e05421/93cd6ccf-bd9e-43bd-a72a-b51f017f7f70/image.jpg?t=1797205483&size=Large",
         "show": "Isto É Gozar Com Quem Trabalha"
       },
-      "resolutionStatus": "verified",
+      "resolutionStatus": "rejected",
       "verification": {
         "status": "verified",
         "source": "podcast-rss",
@@ -3348,7 +3303,8 @@
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "fd77f3180dd223d8bfd6486c90b94d3b28b4262b103e678ad1bf541ef90e2093",
         "editorialDescriptionProvider": "groq"
-      }
+      },
+      "validationError": "CONTENT_TOO_CLOSE_TO_EXPIRY [Prendas de Natal para todos os gostos (até para políticos): as ideias de Margarida Brito Pais e Maria Ramos Silva]: Conteúdo expira em 2026-12-16T23:45:00Z; são necessárias pelo menos 24 horas para revisão e publicação."
     },
     {
       "id": "rss_podcast_7c73a9081d5fb82a",
@@ -3356,7 +3312,7 @@
       "category": "Podcast",
       "title": "José Luís Carneiro: o PS vai esperar que o poder lhe caia no colo?",
       "authorOrMeta": "Perguntar Não Ofende",
-      "description": "Análise sobre o PS liderar as sondagens, André Ventura ser visto como opositor e José Luís Carneiro evitar crises ao aprovar orçamentos.",
+      "description": "Análise sobre é prudência ou uma estratégia para regressar ao poder sem correr riscos?",
       "imageUrl": "/covers/podcast_jos__lu_s_carneiro__o_ps_vai_esperar_que_o_poder_lhe_054c9ab8_7c73a9081d5f.jpg",
       "link": "https://omny.fm/shows/perguntar-n-o-ofende/jos-lu-s-carneiro-o-ps-vai-esperar-que-o-poder-lhe-caia-no-colo",
       "externalId": "e1cc9cb6-20eb-441d-8a62-b52000acde7e",
@@ -3387,10 +3343,10 @@
         "resolvedAuthor": "Perguntar Não Ofende",
         "sourcePublishedAt": "2026-12-14T10:34:18Z",
         "sourceDescription": "O PS lidera as sondagens, mas é André Ventura quem os portugueses identificam como líder da oposição. Enquanto Luís Montenegro negoceia com o Chega, José Luís Carneiro viabiliza orçamentos e evita confrontos que possam precipitar uma crise política. É prudência ou uma estratégia para regressar ao poder sem correr riscos?",
-        "editorialDescription": "Análise sobre o PS liderar as sondagens, André Ventura ser visto como opositor e José Luís Carneiro evitar crises ao aprovar orçamentos.",
+        "editorialDescription": "Análise sobre é prudência ou uma estratégia para regressar ao poder sem correr riscos?",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "cfa323b51e9d88de8b22ef03e1f2a3a0e995f78de3fe40f16aa591861f791220",
-        "editorialDescriptionProvider": "groq"
+        "editorialDescriptionProvider": "extractive"
       }
     },
     {
@@ -3430,11 +3386,136 @@
         "resolvedTitle": "Há um vício que está a levar as pessoas a formar filas nas tabacarias: \"O poder político, que sabe que isto acontece, cala-se\"",
         "resolvedAuthor": "O Princípio da Incerteza",
         "sourcePublishedAt": "2026-12-14T08:26:44Z",
-        "sourceDescription": "",
+        "sourceDescription": "Análise sobre o episódio do podcast O Princípio da Incerteza, publicado em 2026, que examina o vício que gera filas nas tabacarias.",
         "editorialDescription": "Análise sobre o episódio do podcast O Princípio da Incerteza, publicado em 2026, que examina o vício que gera filas nas tabacarias.",
         "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "f6f26eda5c297ffb2a393f0b9866afca51e61e56cdd2ba31af361cbc239bcb44",
+        "editorialSourceHash": "6c18f659e78c325a61e623f26b4b092d21d43f47794ec8b358ca20e7bbeac1b3",
+        "editorialDescriptionProvider": "kept"
+      }
+    },
+    {
+      "id": "rss_podcast_aecbc42b259bb627",
+      "type": "podcast",
+      "category": "Podcast",
+      "title": "Um Governo sem maioria, uma oposição sem rumo e um Presidente à procura de soluções?",
+      "editorialTitle": "Um Governo sem maioria, uma oposição sem rumo e um Presidente à procura",
+      "authorOrMeta": "Expresso da Meia-Noite",
+      "description": "Análise sobre a tensão entre Governo e oposições, a reforma da Educação, o pacto para Saúde e falta de consensos num Parlamento dividido.",
+      "imageUrl": "/covers/podcast_um_governo_sem_maioria__uma_oposi__o_sem_rumo_e_um_p_f1e012a3_aecbc42b259b.jpg",
+      "link": "https://omny.fm/shows/expresso-expresso-da-meia-noite/um-governo-sem-maioria-uma-oposi-o-sem-rumo-e-um-presidente-procura-de-solu-es",
+      "externalId": "eb1b4d8b-7171-4fac-98b8-b51d01895ecf",
+      "sourceSeriesId": "1441662761",
+      "sourceSeriesTitle": "Expresso da Meia-Noite",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-12T06:00:00Z",
+      "expiryDate": "2026-12-22T06:00:00Z",
+      "createdAt": "2026-12-16T00:33:24.461939Z",
+      "status": "queue",
+      "sourceHint": "podcast-rss",
+      "_discovery": {
+        "kind": "rss",
+        "feedUrl": "https://www.omnycontent.com/d/playlist/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/b8c478d4-5e31-4e6d-9792-ad8e0107088b/5b3d16e1-d137-458f-a63d-ad8e01070899/podcast.rss",
+        "guid": "eb1b4d8b-7171-4fac-98b8-b51d01895ecf",
+        "imageUrl": "https://www.omnycontent.com/d/playlist/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/b8c478d4-5e31-4e6d-9792-ad8e0107088b/5b3d16e1-d137-458f-a63d-ad8e01070899/image.jpg?t=1673895095&size=Large",
+        "show": "Expresso da Meia-Noite"
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "podcast-rss",
+        "entityId": "eb1b4d8b-7171-4fac-98b8-b51d01895ecf",
+        "score": 1.0,
+        "coverHash": "d25f07b2ebaefd00f24309297ead43b57094731cf09fcc7da24ac2e4d14c5166",
+        "verifiedAt": "2026-12-12T19:54:49.071838Z",
+        "resolvedTitle": "Um Governo sem maioria, uma oposição sem rumo e um Presidente à procura de soluções?",
+        "resolvedAuthor": "Expresso da Meia-Noite",
+        "sourcePublishedAt": "2026-12-12T06:00:00Z",
+        "sourceDescription": "Numa semana de tensão entre o Governo e as oposições, Luís Montenegro procura recuperar a iniciativa política com uma reforma estrutural da Educação, enquanto o Presidente da República, António José Seguro, apresenta um pacto para a Saúde. Mas haverá condições para construir consensos num Parlamento cada vez mais dividido?",
+        "editorialDescription": "Análise sobre a tensão entre Governo e oposições, a reforma da Educação, o pacto para Saúde e falta de consensos num Parlamento dividido.",
+        "editorialDescriptionVersion": 1,
+        "editorialSourceHash": "991b6fd10e17591da6b4eda2fbf3dd71a44f6df3f304e742c7bd0fd91f15b6f4",
         "editorialDescriptionProvider": "groq"
+      }
+    },
+    {
+      "id": "rss_highlight_180b84d0dcf3f66e",
+      "type": "highlight",
+      "category": "Destaque",
+      "title": "Vamos então falar de reformas",
+      "authorOrMeta": "observador.pt",
+      "description": "Em democracia, só se fazem reformas com impacto se um partido político (ou uma coligação de partidos) explicar aos portugueses o que está mal",
+      "imageUrl": "/covers/highlight_vamos_ent_o_falar_de_reformas_acf56de6_4d17aad7ca03.jpg",
+      "link": "https://observador.pt/opiniao/vamos-entao-falar-de-reformas/",
+      "externalId": "article:url:180b84d0dcf3f66e49b0d25a",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-16T00:26:09Z",
+      "expiryDate": "2027-01-15T00:26:09Z",
+      "createdAt": "2026-12-16T00:33:46.367307Z",
+      "status": "queue",
+      "sourceHint": "trusted-rss",
+      "_discovery": {
+        "kind": "rss-highlight",
+        "feedUrl": "https://observador.pt/feed/",
+        "guid": "https://observador.pt/opiniao/vamos-entao-falar-de-reformas/",
+        "imageUrl": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2666%3A2665%3Anowe%3A0%3A503%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F05%2F04170547%2Fjoao-marques-de-almeida.jpg",
+        "categories": [
+          "Economia",
+          "Governo",
+          "Política"
+        ]
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "news-rss:observador.pt",
+        "entityId": "article:url:180b84d0dcf3f66e49b0d25a",
+        "score": 1.0,
+        "coverHash": "60137adce4e89e26259157d7cc49cdf1e2a461f9e034597c1cb49377d87c371c",
+        "verifiedAt": "2026-12-16T00:33:46.531377Z",
+        "resolvedTitle": "Vamos então falar de reformas",
+        "resolvedAuthor": "observador.pt",
+        "sourcePublishedAt": "2026-12-16T00:26:09Z",
+        "sourceDescription": "Em democracia, só se fazem reformas com impacto se um partido político (ou uma coligação de partidos) explicar aos portugueses o que está mal"
+      }
+    },
+    {
+      "id": "rss_highlight_9e84010d3da07f52",
+      "type": "highlight",
+      "category": "Destaque",
+      "title": "O erro de Guterres ao aplicar na ONU o que aprendeu cá...",
+      "authorOrMeta": "observador.pt",
+      "description": "Guterres ao despedir-se das Nações Unidas fecha o segundo mandato com uma narrativa pobre, muito comparável ao balanço negativo que o inspirou na renúncia ao governo",
+      "imageUrl": "/covers/highlight_o_erro_de_guterres_ao_aplicar_na_onu_o_que_aprende_f6154165_bda8ab1f593e.jpg",
+      "link": "https://observador.pt/opiniao/o-erro-de-guterres-ao-aplicar-na-onu-a-receita-do-que-aprendeu-em-portugal/",
+      "externalId": "article:url:9e84010d3da07f52b0cf6393",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-16T00:25:05Z",
+      "expiryDate": "2027-01-15T00:25:05Z",
+      "createdAt": "2026-12-16T00:33:46.367582Z",
+      "status": "queue",
+      "sourceHint": "trusted-rss",
+      "_discovery": {
+        "kind": "rss-highlight",
+        "feedUrl": "https://observador.pt/feed/",
+        "guid": "https://observador.pt/opiniao/o-erro-de-guterres-ao-aplicar-na-onu-a-receita-do-que-aprendeu-em-portugal/",
+        "imageUrl": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A738%3A738%3Anowe%3A0%3A139%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2023%2F11%2F13180628%2Ffoto-2-3.jpg",
+        "categories": [
+          "António Guterres",
+          "Política"
+        ]
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "news-rss:observador.pt",
+        "entityId": "article:url:9e84010d3da07f52b0cf6393",
+        "score": 1.0,
+        "coverHash": "3d05a613611219f535d2690ff9f1756e33976b842bc1f4ac448ae86bc24f9fcb",
+        "verifiedAt": "2026-12-16T00:33:46.667632Z",
+        "resolvedTitle": "O erro de Guterres ao aplicar na ONU o que aprendeu cá...",
+        "resolvedAuthor": "observador.pt",
+        "sourcePublishedAt": "2026-12-16T00:25:05Z",
+        "sourceDescription": "Guterres ao despedir-se das Nações Unidas fecha o segundo mandato com uma narrativa pobre, muito comparável ao balanço negativo que o inspirou na renúncia ao governo"
       }
     }
   ],
@@ -6889,7 +6970,7 @@
       "movie": 4,
       "nostalgia": 4,
       "investigation": 0,
-      "highlight": 3
+      "highlight": 4
     },
     "missingSlots": [],
     "fallbackRequired": false
