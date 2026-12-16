@@ -3400,7 +3400,7 @@
       "title": "Um Governo sem maioria, uma oposição sem rumo e um Presidente à procura de soluções?",
       "editorialTitle": "Um Governo sem maioria, uma oposição sem rumo e um Presidente à procura",
       "authorOrMeta": "Expresso da Meia-Noite",
-      "description": "Análise sobre a tensão entre Governo e oposições, a reforma da Educação, o pacto para Saúde e falta de consensos num Parlamento dividido.",
+      "description": "Análise sobre a tentativa de reformar a Educação e de propor um pacto de Saúde num contexto de crescente divisão parlamentar.",
       "imageUrl": "/covers/podcast_um_governo_sem_maioria__uma_oposi__o_sem_rumo_e_um_p_f1e012a3_aecbc42b259b.jpg",
       "link": "https://omny.fm/shows/expresso-expresso-da-meia-noite/um-governo-sem-maioria-uma-oposi-o-sem-rumo-e-um-presidente-procura-de-solu-es",
       "externalId": "eb1b4d8b-7171-4fac-98b8-b51d01895ecf",
@@ -3431,9 +3431,9 @@
         "resolvedAuthor": "Expresso da Meia-Noite",
         "sourcePublishedAt": "2026-12-12T06:00:00Z",
         "sourceDescription": "Numa semana de tensão entre o Governo e as oposições, Luís Montenegro procura recuperar a iniciativa política com uma reforma estrutural da Educação, enquanto o Presidente da República, António José Seguro, apresenta um pacto para a Saúde. Mas haverá condições para construir consensos num Parlamento cada vez mais dividido?",
-        "editorialDescription": "Análise sobre a tensão entre Governo e oposições, a reforma da Educação, o pacto para Saúde e falta de consensos num Parlamento dividido.",
+        "editorialDescription": "Análise sobre a tentativa de reformar a Educação e de propor um pacto de Saúde num contexto de crescente divisão parlamentar.",
         "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "991b6fd10e17591da6b4eda2fbf3dd71a44f6df3f304e742c7bd0fd91f15b6f4",
+        "editorialSourceHash": "83e71919c55d20fa9b356dd75a5a69c3cf7ccb727a5aeac1319aa6ec2c64061f",
         "editorialDescriptionProvider": "groq"
       }
     },
