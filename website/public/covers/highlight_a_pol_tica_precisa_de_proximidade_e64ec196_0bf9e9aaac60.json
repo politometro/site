@@ -1,0 +1,21 @@
+{
+  "cacheVersion": 2,
+  "canonicalLink": "https://www.rtp.pt/noticias/opiniao/felisbela-lopes/a-politica-precisa-de-proximidade_1786360",
+  "coverHash": "41ff1fed36fdcf6e96d3bdb6a2cd9f0b4a34aac64d089cc5857dd904e79b16a3",
+  "coverSourceMime": "image/webp",
+  "coverSourceUrl": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format",
+  "entityId": "article:url:46b7b72d04a580a4855da8f3",
+  "expiryDate": "2027-01-17T08:59:56Z",
+  "height": 196,
+  "isbn": "",
+  "resolvedAuthor": "www.rtp.pt",
+  "resolvedTitle": "A política precisa de proximidade",
+  "score": 1.0,
+  "source": "news-rss:www.rtp.pt",
+  "sourcePublishedAt": "2026-12-18T08:59:56Z",
+  "title": "A política precisa de proximidade",
+  "titleNormalized": "a politica precisa de proximidade",
+  "type": "highlight",
+  "verifiedAt": "2026-12-18T10:40:51.587903Z",
+  "width": 350
+}

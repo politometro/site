@@ -3218,7 +3218,7 @@
       "category": "Podcast",
       "title": "José Luís Carneiro: o PS vai esperar que o poder lhe caia no colo?",
       "authorOrMeta": "Perguntar Não Ofende",
-      "description": "Análise sobre é prudência ou uma estratégia para regressar ao poder sem correr riscos?",
+      "description": "Análise sobre o PS liderar as sondagens e evitar confrontos que poderiam precipitar uma crise política, sugerindo estratégia prudente.",
       "imageUrl": "/covers/podcast_jos__lu_s_carneiro__o_ps_vai_esperar_que_o_poder_lhe_054c9ab8_7c73a9081d5f.jpg",
       "link": "https://omny.fm/shows/perguntar-n-o-ofende/jos-lu-s-carneiro-o-ps-vai-esperar-que-o-poder-lhe-caia-no-colo",
       "externalId": "e1cc9cb6-20eb-441d-8a62-b52000acde7e",
@@ -3249,10 +3249,10 @@
         "resolvedAuthor": "Perguntar Não Ofende",
         "sourcePublishedAt": "2026-12-14T10:34:18Z",
         "sourceDescription": "O PS lidera as sondagens, mas é André Ventura quem os portugueses identificam como líder da oposição. Enquanto Luís Montenegro negoceia com o Chega, José Luís Carneiro viabiliza orçamentos e evita confrontos que possam precipitar uma crise política. É prudência ou uma estratégia para regressar ao poder sem correr riscos?",
-        "editorialDescription": "Análise sobre é prudência ou uma estratégia para regressar ao poder sem correr riscos?",
+        "editorialDescription": "Análise sobre o PS liderar as sondagens e evitar confrontos que poderiam precipitar uma crise política, sugerindo estratégia prudente.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "cfa323b51e9d88de8b22ef03e1f2a3a0e995f78de3fe40f16aa591861f791220",
-        "editorialDescriptionProvider": "extractive"
+        "editorialDescriptionProvider": "groq"
       }
     },
     {
@@ -3306,7 +3306,7 @@
       "title": "Um Governo sem maioria, uma oposição sem rumo e um Presidente à procura de soluções?",
       "editorialTitle": "Um Governo sem maioria, uma oposição sem rumo e um Presidente à procura",
       "authorOrMeta": "Expresso da Meia-Noite",
-      "description": "Análise sobre a tentativa de reforma estrutural da Educação e a proposta de pacto para a Saúde num Parlamento cada vez mais dividido.",
+      "description": "Análise sobre a tentativa de reformar a Educação e de propor um pacto de Saúde num contexto de crescente divisão parlamentar.",
       "imageUrl": "/covers/podcast_um_governo_sem_maioria__uma_oposi__o_sem_rumo_e_um_p_f1e012a3_aecbc42b259b.jpg",
       "link": "https://omny.fm/shows/expresso-expresso-da-meia-noite/um-governo-sem-maioria-uma-oposi-o-sem-rumo-e-um-presidente-procura-de-solu-es",
       "externalId": "eb1b4d8b-7171-4fac-98b8-b51d01895ecf",
@@ -3337,93 +3337,11 @@
         "resolvedAuthor": "Expresso da Meia-Noite",
         "sourcePublishedAt": "2026-12-12T06:00:00Z",
         "sourceDescription": "Numa semana de tensão entre o Governo e as oposições, Luís Montenegro procura recuperar a iniciativa política com uma reforma estrutural da Educação, enquanto o Presidente da República, António José Seguro, apresenta um pacto para a Saúde. Mas haverá condições para construir consensos num Parlamento cada vez mais dividido?",
-        "editorialDescription": "Análise sobre a tentativa de reforma estrutural da Educação e a proposta de pacto para a Saúde num Parlamento cada vez mais dividido.",
+        "editorialDescription": "Análise sobre a tentativa de reformar a Educação e de propor um pacto de Saúde num contexto de crescente divisão parlamentar.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "83e71919c55d20fa9b356dd75a5a69c3cf7ccb727a5aeac1319aa6ec2c64061f",
         "editorialDescriptionProvider": "groq"
       }
-    },
-    {
-      "id": "rss_highlight_180b84d0dcf3f66e",
-      "type": "highlight",
-      "category": "Destaque",
-      "title": "Vamos então falar de reformas",
-      "authorOrMeta": "João Marques de Almeida",
-      "description": "Em democracia, só se fazem reformas com impacto se um partido político (ou uma coligação de partidos) explicar aos portugueses o que está mal",
-      "imageUrl": "/covers/highlight_vamos_ent_o_falar_de_reformas_acf56de6_4d17aad7ca03.jpg",
-      "link": "https://observador.pt/opiniao/vamos-entao-falar-de-reformas/",
-      "externalId": "article:url:180b84d0dcf3f66e49b0d25a",
-      "priority": 4,
-      "sourcePublishedAt": "2026-12-16T00:26:09Z",
-      "expiryDate": "2027-01-15T00:26:09Z",
-      "createdAt": "2026-12-16T00:33:46.367307Z",
-      "status": "queue",
-      "sourceHint": "trusted-rss",
-      "_discovery": {
-        "kind": "rss-highlight",
-        "feedUrl": "https://observador.pt/feed/",
-        "guid": "https://observador.pt/opiniao/vamos-entao-falar-de-reformas/",
-        "imageUrl": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2666%3A2665%3Anowe%3A0%3A503%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F05%2F04170547%2Fjoao-marques-de-almeida.jpg",
-        "categories": [
-          "Economia",
-          "Governo",
-          "Política"
-        ]
-      },
-      "resolutionStatus": "verified",
-      "verification": {
-        "status": "verified",
-        "source": "news:observador.pt",
-        "entityId": "article:url:180b84d0dcf3f66e49b0d25a",
-        "score": 1.0,
-        "coverHash": "60137adce4e89e26259157d7cc49cdf1e2a461f9e034597c1cb49377d87c371c",
-        "verifiedAt": "2026-12-16T00:33:46.531377Z",
-        "resolvedTitle": "Vamos então falar de reformas",
-        "resolvedAuthor": "João Marques de Almeida",
-        "sourcePublishedAt": "2026-12-16T00:26:09Z",
-        "sourceDescription": "Em democracia, só se fazem reformas com impacto se um partido político (ou uma coligação de partidos) explicar aos portugueses o que está mal"
-      }
-    },
-    {
-      "id": "rss_highlight_9e84010d3da07f52",
-      "type": "highlight",
-      "category": "Destaque",
-      "title": "O erro de Guterres ao aplicar na ONU a receita do que aprendeu em Portugal…",
-      "authorOrMeta": "Dinis de Abreu",
-      "description": "Guterres ao despedir-se das Nações Unidas fecha o segundo mandato com uma narrativa pobre, muito comparável ao balanço negativo que o inspirou na renúncia ao governo",
-      "imageUrl": "/covers/highlight_o_erro_de_guterres_ao_aplicar_na_onu_a_receita_do__f124bdf0_bda8ab1f593e.jpg",
-      "link": "https://observador.pt/opiniao/o-erro-de-guterres-ao-aplicar-na-onu-a-receita-do-que-aprendeu-em-portugal/",
-      "externalId": "article:url:9e84010d3da07f52b0cf6393",
-      "priority": 4,
-      "sourcePublishedAt": "2026-12-16T00:25:05Z",
-      "expiryDate": "2027-01-15T00:25:05Z",
-      "createdAt": "2026-12-16T00:33:46.367582Z",
-      "status": "queue",
-      "sourceHint": "trusted-rss",
-      "_discovery": {
-        "kind": "rss-highlight",
-        "feedUrl": "https://observador.pt/feed/",
-        "guid": "https://observador.pt/opiniao/o-erro-de-guterres-ao-aplicar-na-onu-a-receita-do-que-aprendeu-em-portugal/",
-        "imageUrl": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A738%3A738%3Anowe%3A0%3A139%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2023%2F11%2F13180628%2Ffoto-2-3.jpg",
-        "categories": [
-          "António Guterres",
-          "Política"
-        ]
-      },
-      "resolutionStatus": "verified",
-      "verification": {
-        "status": "verified",
-        "source": "news:observador.pt",
-        "entityId": "article:url:9e84010d3da07f52b0cf6393",
-        "score": 0.8154,
-        "coverHash": "8fe68c2edf4cdc09e2d0d6bb2ecf1d154490e1488ec637f27bc216d58bc2b758",
-        "verifiedAt": "2026-12-17T11:06:11.172523Z",
-        "resolvedTitle": "O erro de Guterres ao aplicar na ONU a receita do que aprendeu em Portugal…",
-        "resolvedAuthor": "Dinis de Abreu",
-        "sourcePublishedAt": "2026-12-16T00:25:05Z",
-        "sourceDescription": "Guterres ao despedir-se das Nações Unidas fecha o segundo mandato com uma narrativa pobre, muito comparável ao balanço negativo que o inspirou na renúncia ao governo"
-      },
-      "editorialTitle": "O erro de Guterres ao aplicar na ONU a receita do que aprendeu"
     },
     {
       "id": "rss_highlight_f13ff85448f644bf",
@@ -3510,6 +3428,93 @@
         "resolvedAuthor": "observador.pt",
         "sourcePublishedAt": "2026-12-17T17:53:57Z",
         "sourceDescription": "O deputado Pedro Vaz justifica o afastamento da bancada parlamentar do PS, com a mudança de paradigma na política parlamentar."
+      }
+    },
+    {
+      "id": "rss_highlight_46b7b72d04a580a4",
+      "type": "highlight",
+      "category": "Destaque",
+      "title": "A política precisa de proximidade",
+      "authorOrMeta": "www.rtp.pt",
+      "description": "Artigo “A política precisa de proximidade”, publicado por www.rtp.pt em 18/12/2026.",
+      "imageUrl": "/covers/highlight_a_pol_tica_precisa_de_proximidade_e64ec196_0bf9e9aaac60.jpg",
+      "link": "https://www.rtp.pt/noticias/opiniao/felisbela-lopes/a-politica-precisa-de-proximidade_1786360",
+      "externalId": "article:url:46b7b72d04a580a4855da8f3",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-18T08:59:56Z",
+      "expiryDate": "2027-01-17T08:59:56Z",
+      "createdAt": "2026-12-18T10:40:51.211626Z",
+      "status": "queue",
+      "sourceHint": "trusted-rss",
+      "_discovery": {
+        "kind": "rss-highlight",
+        "feedUrl": "https://www.rtp.pt/noticias/rss",
+        "guid": "https://www.rtp.pt/noticias/opiniao/felisbela-lopes/a-politica-precisa-de-proximidade_1786360",
+        "imageUrl": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&q=50&auto=format",
+        "categories": [
+          "Felisbela Lopes"
+        ]
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "news-rss:www.rtp.pt",
+        "entityId": "article:url:46b7b72d04a580a4855da8f3",
+        "score": 1.0,
+        "coverHash": "41ff1fed36fdcf6e96d3bdb6a2cd9f0b4a34aac64d089cc5857dd904e79b16a3",
+        "verifiedAt": "2026-12-18T10:40:51.587903Z",
+        "resolvedTitle": "A política precisa de proximidade",
+        "resolvedAuthor": "www.rtp.pt",
+        "sourcePublishedAt": "2026-12-18T08:59:56Z",
+        "sourceDescription": ""
+      }
+    },
+    {
+      "id": "rss_highlight_7c25808cacd42a25",
+      "type": "highlight",
+      "category": "Destaque",
+      "title": "Brasil saúda investigação às tarifas impostas pelos EUA",
+      "authorOrMeta": "observador.pt",
+      "description": "Brasil saúda Organização Mundial do Comércio de avaliar as tarifas dos EUA sobre produtos brasileiros, considerando um passo importante para o cumprimento das regras do comércio internacional.",
+      "imageUrl": "/covers/highlight_brasil_sa_da_investiga__o__s_tarifas_impostas_pelo_4a70ff1d_93363ec3f459.jpg",
+      "link": "https://observador.pt/2026/12/18/brasil-sauda-decisao-da-omc-de-investigar-tarifas-adicionais-impostas-pelos-eua/",
+      "externalId": "article:url:7c25808cacd42a259ddbce5f",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-18T08:12:10Z",
+      "expiryDate": "2027-01-17T08:12:10Z",
+      "createdAt": "2026-12-18T10:40:51.295184Z",
+      "status": "queue",
+      "sourceHint": "trusted-rss",
+      "_discovery": {
+        "kind": "rss-highlight",
+        "feedUrl": "https://observador.pt/feed/",
+        "guid": "https://observador.pt/2026/12/18/brasil-sauda-decisao-da-omc-de-investigar-tarifas-adicionais-impostas-pelos-eua/",
+        "imageUrl": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2560:1440:nowe:0:90/q:70/plain/https://s3.observador.pt/wp-content/uploads/2020/01/29161412/24798198-scaled.jpg",
+        "categories": [
+          "Taxas Alfandegárias",
+          "Comércio Externo",
+          "Brasil",
+          "Mundo",
+          "Estados Unidos da América",
+          "América",
+          "Investigação",
+          "Observador",
+          "Comércio",
+          "Economia"
+        ]
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "news-rss:observador.pt",
+        "entityId": "article:url:7c25808cacd42a259ddbce5f",
+        "score": 1.0,
+        "coverHash": "470d83e4c1326456df07d4f7b5c6d977f66e83a4b8309c9ca65aaa7535c1e644",
+        "verifiedAt": "2026-12-18T10:40:51.738527Z",
+        "resolvedTitle": "Brasil saúda investigação às tarifas impostas pelos EUA",
+        "resolvedAuthor": "observador.pt",
+        "sourcePublishedAt": "2026-12-18T08:12:10Z",
+        "sourceDescription": "Brasil saúda Organização Mundial do Comércio de avaliar as tarifas dos EUA sobre produtos brasileiros, considerando um passo importante para o cumprimento das regras do comércio internacional."
       }
     }
   ],
