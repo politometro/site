@@ -2811,8 +2811,8 @@
         "verifiedAt": "2026-11-22T12:43:41.809453Z",
         "resolvedTitle": "12 Years a Slave",
         "resolvedAuthor": "Steve McQueen",
-        "sourceDescription": "12 Years a Slave (bra: 12 Anos de Escravidão; prt: 12 Anos Escravo) é um filme britânico-luxemburguês-estadunidense de 2013, do gênero drama histórico-biográfico, com roteiro de John Ridley baseado no livro autobiográfico Twelve Years a Slave, de Solomon Northup.",
-        "editorialDescription": "Drama sobre escravatura, liberdade e dignidade humana no século XIX americano."
+        "editorialDescription": "Drama sobre escravatura, liberdade e dignidade humana no século XIX americano.",
+        "sourceDescription": "12 Years a Slave (bra: 12 Anos de Escravidão; prt: 12 Anos Escravo) é um filme britânico-luxemburguês-estadunidense de 2013, do gênero drama histórico-biográfico, com roteiro de John Ridley baseado no livro autobiográfico Twelve Years a Slave, de Solomon Northup."
       }
     },
     {
@@ -3218,7 +3218,7 @@
       "category": "Podcast",
       "title": "José Luís Carneiro: o PS vai esperar que o poder lhe caia no colo?",
       "authorOrMeta": "Perguntar Não Ofende",
-      "description": "Análise sobre é prudência ou uma estratégia para regressar ao poder sem correr riscos?",
+      "description": "O PS lidera as sondagens, mas é André Ventura quem os portugueses identificam como líder da oposição. Enquanto Luís Montenegro negoceia com o Chega, José Luís Carneiro viabiliza orçamentos e evita confrontos que possam precipitar uma crise política. É prudência ou uma estratégia para regressar ao poder sem correr riscos?",
       "imageUrl": "/covers/podcast_jos__lu_s_carneiro__o_ps_vai_esperar_que_o_poder_lhe_054c9ab8_7c73a9081d5f.jpg",
       "link": "https://omny.fm/shows/perguntar-n-o-ofende/jos-lu-s-carneiro-o-ps-vai-esperar-que-o-poder-lhe-caia-no-colo",
       "externalId": "e1cc9cb6-20eb-441d-8a62-b52000acde7e",
@@ -3248,11 +3248,7 @@
         "resolvedTitle": "José Luís Carneiro: o PS vai esperar que o poder lhe caia no colo?",
         "resolvedAuthor": "Perguntar Não Ofende",
         "sourcePublishedAt": "2026-12-14T10:34:18Z",
-        "sourceDescription": "O PS lidera as sondagens, mas é André Ventura quem os portugueses identificam como líder da oposição. Enquanto Luís Montenegro negoceia com o Chega, José Luís Carneiro viabiliza orçamentos e evita confrontos que possam precipitar uma crise política. É prudência ou uma estratégia para regressar ao poder sem correr riscos?",
-        "editorialDescription": "Análise sobre é prudência ou uma estratégia para regressar ao poder sem correr riscos?",
-        "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "cfa323b51e9d88de8b22ef03e1f2a3a0e995f78de3fe40f16aa591861f791220",
-        "editorialDescriptionProvider": "extractive"
+        "sourceDescription": "O PS lidera as sondagens, mas é André Ventura quem os portugueses identificam como líder da oposição. Enquanto Luís Montenegro negoceia com o Chega, José Luís Carneiro viabiliza orçamentos e evita confrontos que possam precipitar uma crise política. É prudência ou uma estratégia para regressar ao poder sem correr riscos?"
       }
     },
     {
@@ -3351,7 +3347,7 @@
       "id": "rss_highlight_f38971975b795f29",
       "type": "highlight",
       "category": "Destaque",
-      "title": "Pedro Vaz: \"Dimensão da ofensa ultrapassa o razoável\" no parlamento",
+      "title": "Pedro Vaz: \"Dimensão da ofensa ultrapassa o razoável\"",
       "authorOrMeta": "Judite França, Ricardo Conceição, Judite França, Ricardo Conceição",
       "description": "O deputado Pedro Vaz justifica o afastamento da bancada parlamentar do PS, com a mudança de paradigma na política parlamentar.",
       "imageUrl": "/covers/highlight_pedro_vaz___dimens_o_da_ofensa_ultrapassa_o_razo_v_bccbee80_33bf3a20fcd4.jpg",
