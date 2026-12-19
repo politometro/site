@@ -3218,7 +3218,7 @@
       "category": "Podcast",
       "title": "José Luís Carneiro: o PS vai esperar que o poder lhe caia no colo?",
       "authorOrMeta": "Perguntar Não Ofende",
-      "description": "Análise sobre o PS liderar as sondagens enquanto se evita confrontos que poderiam desencadear crise política e se negociam orçamentos.",
+      "description": "Análise sobre é prudência ou uma estratégia para regressar ao poder sem correr riscos?",
       "imageUrl": "/covers/podcast_jos__lu_s_carneiro__o_ps_vai_esperar_que_o_poder_lhe_054c9ab8_7c73a9081d5f.jpg",
       "link": "https://omny.fm/shows/perguntar-n-o-ofende/jos-lu-s-carneiro-o-ps-vai-esperar-que-o-poder-lhe-caia-no-colo",
       "externalId": "e1cc9cb6-20eb-441d-8a62-b52000acde7e",
@@ -3249,10 +3249,10 @@
         "resolvedAuthor": "Perguntar Não Ofende",
         "sourcePublishedAt": "2026-12-14T10:34:18Z",
         "sourceDescription": "O PS lidera as sondagens, mas é André Ventura quem os portugueses identificam como líder da oposição. Enquanto Luís Montenegro negoceia com o Chega, José Luís Carneiro viabiliza orçamentos e evita confrontos que possam precipitar uma crise política. É prudência ou uma estratégia para regressar ao poder sem correr riscos?",
-        "editorialDescription": "Análise sobre o PS liderar as sondagens enquanto se evita confrontos que poderiam desencadear crise política e se negociam orçamentos.",
+        "editorialDescription": "Análise sobre é prudência ou uma estratégia para regressar ao poder sem correr riscos?",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "cfa323b51e9d88de8b22ef03e1f2a3a0e995f78de3fe40f16aa591861f791220",
-        "editorialDescriptionProvider": "groq"
+        "editorialDescriptionProvider": "extractive"
       }
     },
     {
@@ -3402,7 +3402,7 @@
       "sourcePublishedAt": "2026-12-18T08:59:56Z",
       "expiryDate": "2027-01-17T08:59:56Z",
       "createdAt": "2026-12-18T10:40:51.211626Z",
-      "status": "queue",
+      "status": "invalid",
       "sourceHint": "trusted-rss",
       "_discovery": {
         "kind": "rss-highlight",
@@ -3413,7 +3413,7 @@
           "Felisbela Lopes"
         ]
       },
-      "resolutionStatus": "verified",
+      "resolutionStatus": "rejected",
       "verification": {
         "status": "verified",
         "source": "news:www.rtp.pt",
@@ -3425,7 +3425,8 @@
         "resolvedAuthor": "Rádio e Televisão de Portugal",
         "sourcePublishedAt": "2026-12-18T08:59:56Z",
         "sourceDescription": "Artigo “A política precisa de proximidade”, publicado por www.rtp.pt em 18/12/2026."
-      }
+      },
+      "validationError": "SOURCE_MISMATCH [A política precisa de proximidade]: Editor indicado não corresponde ao domínio www.rtp.pt."
     },
     {
       "id": "rss_highlight_7c25808cacd42a25",
@@ -3441,7 +3442,7 @@
       "sourcePublishedAt": "2026-12-18T08:12:10Z",
       "expiryDate": "2027-01-17T08:12:10Z",
       "createdAt": "2026-12-18T10:40:51.295184Z",
-      "status": "queue",
+      "status": "invalid",
       "sourceHint": "trusted-rss",
       "_discovery": {
         "kind": "rss-highlight",
@@ -3461,7 +3462,7 @@
           "Economia"
         ]
       },
-      "resolutionStatus": "verified",
+      "resolutionStatus": "rejected",
       "verification": {
         "status": "verified",
         "source": "news-rss:observador.pt",
@@ -3473,7 +3474,8 @@
         "resolvedAuthor": "observador.pt",
         "sourcePublishedAt": "2026-12-18T08:12:10Z",
         "sourceDescription": "Brasil saúda Organização Mundial do Comércio de avaliar as tarifas dos EUA sobre produtos brasileiros, considerando um passo importante para o cumprimento das regras do comércio internacional."
-      }
+      },
+      "validationError": "HIGHLIGHT_TITLE_MISMATCH [Brasil saúda investigação às tarifas impostas pelos EUA]: Artigo 'Brasil saúda decisão da OMC de investigar tarifas adicionais impostas pelos EUA' não corresponde ao título candidato."
     },
     {
       "id": "rss_podcast_b6255c723586163a",
@@ -3515,8 +3517,8 @@
         "sourceDescription": "Entre cartas de renúncia, uma expulsão sem contraditório e a saída de Bruno Nunes, o Chega vive uma semana difícil, agravada pela ausência de André Ventura, a aguardar uma intervenção cirúrgica.",
         "editorialDescription": "Análise sobre a semana do Chega, com renúncias, expulsão sem contraditório, saída de Bruno Nunes e André Ventura ausente por cirurgia.",
         "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "258a138c5e907345db09cfd9a1bfabfacb6b8e1b4791e82f43bf3565f14adca1",
-        "editorialDescriptionProvider": "groq"
+        "editorialSourceHash": "1a62d4e0d35dd7349b08977ef6b768f6b8d7c3387e66c01a8e11a480e1369212",
+        "editorialDescriptionProvider": "kept"
       }
     }
   ],
@@ -6971,7 +6973,7 @@
       "movie": 4,
       "nostalgia": 4,
       "investigation": 0,
-      "highlight": 3
+      "highlight": 1
     },
     "missingSlots": [],
     "fallbackRequired": false
