@@ -3342,7 +3342,7 @@
       "title": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie de Pai Natal”",
       "editorialTitle": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie",
       "authorOrMeta": "Linhas Vermelhas",
-      "description": "Análise sobre a semana do Chega, com cartas de renúncia, expulsão sem contraditório, saída de Bruno Nunes e ausência de André Ventura.",
+      "description": "Análise sobre as cartas de renúncia, a expulsão sem contraditório, a saída de Bruno Nunes e a ausência de André Ventura por cirurgia.",
       "imageUrl": "/covers/podcast_cec_lia_meireles___o_chega_transformou_o_or_amento_d_8b8618ef_b6255c723586.jpg",
       "link": "https://omny.fm/shows/linhas-vermelhas/cec-lia-meireles-o-chega-transformou-o-or-amento-do-estado-numa-esp-cie-de-pai-natal",
       "externalId": "e428f62c-1a3a-4b71-b97c-b524015cb38f",
@@ -3373,7 +3373,7 @@
         "resolvedAuthor": "Linhas Vermelhas",
         "sourcePublishedAt": "2026-12-19T10:00:00Z",
         "sourceDescription": "Entre cartas de renúncia, uma expulsão sem contraditório e a saída de Bruno Nunes, o Chega vive uma semana difícil, agravada pela ausência de André Ventura, a aguardar uma intervenção cirúrgica.",
-        "editorialDescription": "Análise sobre a semana do Chega, com cartas de renúncia, expulsão sem contraditório, saída de Bruno Nunes e ausência de André Ventura.",
+        "editorialDescription": "Análise sobre as cartas de renúncia, a expulsão sem contraditório, a saída de Bruno Nunes e a ausência de André Ventura por cirurgia.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "1a62d4e0d35dd7349b08977ef6b768f6b8d7c3387e66c01a8e11a480e1369212",
         "editorialDescriptionProvider": "groq"
@@ -3419,8 +3419,8 @@
         "sourceDescription": "Dois AVC, uma longa recuperação e um Globo de Ouro depois, Nuno Markl regressou à televisão para falar com o amigo Ricardo Araújo Pereira, no Isto é Gozar Com Quem Trabalha. Nesta conversa em setembro, uma das mais ouvidas de 2026, o humorista e radialista recordou um ano difícil, marcado por dois AVC, e falou sobre algumas experiências com os profissionais…",
         "editorialDescription": "Análise sobre a conversa onde o entrevistado recorda ano difícil com AVC, recuperação prolongada e prémio ao regressar à televisão.",
         "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "6724951b3cc405fcd863d7f875f65c5128276d50c4dfbe2058a3d14a286fb9bd",
-        "editorialDescriptionProvider": "groq"
+        "editorialSourceHash": "c827a2c9c3781a32b5e86404cf8c48ded6194d24c1d471cbb2c7dc519d965799",
+        "editorialDescriptionProvider": "kept"
       }
     },
     {
