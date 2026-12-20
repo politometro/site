@@ -1,0 +1,21 @@
+{
+  "cacheVersion": 2,
+  "canonicalLink": "https://www.imdb.com/title/tt1070874/",
+  "coverHash": "f1432d0ed34858052baaeb2fd6cf50288c3706e8bc73a7c3bf56f03846b9f50c",
+  "coverSourceMime": "image/jpeg",
+  "coverSourceUrl": "https://m.media-amazon.com/images/M/MV5BZjY2ZGFlOTgtOGQ1MS00YWJhLWIyZjQtNWNmNTQ0YTk0MTZjXkEyXkFqcGc@._V1_.jpg",
+  "entityId": "imdb:tt1070874",
+  "expiryDate": null,
+  "height": 2222,
+  "isbn": "",
+  "resolvedAuthor": "Aaron Sorkin",
+  "resolvedTitle": "The Trial of the Chicago 7",
+  "score": 1.0,
+  "source": "wikidata+imdb",
+  "sourcePublishedAt": "",
+  "title": "The Trial of the Chicago 7",
+  "titleNormalized": "the trial of the chicago 7",
+  "type": "movie",
+  "verifiedAt": "2026-12-20T10:16:12.517782Z",
+  "width": 1500
+}
