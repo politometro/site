@@ -3155,50 +3155,6 @@
       "validationError": "CONTENT_TOO_CLOSE_TO_EXPIRY [Prendas de Natal para todos os gostos (até para políticos): as ideias de Margarida Brito Pais e Maria Ramos Silva]: Conteúdo expira em 2026-12-16T23:45:00Z; são necessárias pelo menos 24 horas para revisão e publicação."
     },
     {
-      "id": "rss_podcast_1591d3e043575502",
-      "type": "podcast",
-      "category": "Podcast",
-      "title": "Há um vício que está a levar as pessoas a formar filas nas tabacarias: \"O poder político, que sabe que isto acontece, cala-se\"",
-      "editorialTitle": "Há um vício que está a levar as pessoas a formar filas nas tabacarias: \"O poder",
-      "authorOrMeta": "O Princípio da Incerteza",
-      "description": "Análise sobre o episódio do podcast O Princípio da Incerteza, publicado em 2026, que examina o vício que gera filas nas tabacarias.",
-      "imageUrl": "/covers/podcast_h__um_v_cio_que_est__a_levar_as_pessoas_a_formar_fil_84b60930_1591d3e04357.jpg",
-      "link": "https://omny.fm/shows/o-principio-da-incerteza/h-um-v-cio-que-est-a-levar-as-pessoas-formar-filas-nas-tabacarias-o-poder-pol-tico-que-sabe-que-isto-acontece-cala-se",
-      "externalId": "327baa39-b3c9-45a7-b71f-b520008a03f6",
-      "sourceSeriesId": "1747493813",
-      "sourceSeriesTitle": "O Princípio da Incerteza",
-      "priority": 4,
-      "sourcePublishedAt": "2026-12-14T08:26:44Z",
-      "expiryDate": "2026-12-24T08:26:44Z",
-      "createdAt": "2026-12-14T21:14:17.819931Z",
-      "status": "queue",
-      "sourceHint": "podcast-rss",
-      "_discovery": {
-        "kind": "rss",
-        "feedUrl": "https://www.omnycontent.com/d/playlist/a5afba10-ff2d-4550-adff-add50110b76b/0c332b87-d9a7-4c87-91d9-b17700ac6495/ec76c17d-c60a-4aa5-8dde-b17700ac64c8/podcast.rss",
-        "guid": "327baa39-b3c9-45a7-b71f-b520008a03f6",
-        "imageUrl": "https://www.omnycontent.com/d/playlist/a5afba10-ff2d-4550-adff-add50110b76b/0c332b87-d9a7-4c87-91d9-b17700ac6495/ec76c17d-c60a-4aa5-8dde-b17700ac64c8/image.jpg?t=1793796255&size=Large",
-        "show": "O Princípio da Incerteza"
-      },
-      "resolutionStatus": "verified",
-      "verification": {
-        "status": "verified",
-        "source": "podcast-rss",
-        "entityId": "327baa39-b3c9-45a7-b71f-b520008a03f6",
-        "score": 1.0,
-        "coverHash": "2eb982e7424f0bfd1eae00b4b8f0d8f06a08f61febe8ee80ea39d816692fa8df",
-        "verifiedAt": "2026-12-14T21:14:21.605366Z",
-        "resolvedTitle": "Há um vício que está a levar as pessoas a formar filas nas tabacarias: \"O poder político, que sabe que isto acontece, cala-se\"",
-        "resolvedAuthor": "O Princípio da Incerteza",
-        "sourcePublishedAt": "2026-12-14T08:26:44Z",
-        "sourceDescription": "Análise sobre o episódio do podcast O Princípio da Incerteza, publicado em 2026, que examina o vício que gera filas nas tabacarias.",
-        "editorialDescription": "Análise sobre o episódio do podcast O Princípio da Incerteza, publicado em 2026, que examina o vício que gera filas nas tabacarias.",
-        "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "6c18f659e78c325a61e623f26b4b092d21d43f47794ec8b358ca20e7bbeac1b3",
-        "editorialDescriptionProvider": "kept"
-      }
-    },
-    {
       "id": "rss_highlight_f13ff85448f644bf",
       "type": "highlight",
       "category": "Destaque",
@@ -3342,7 +3298,7 @@
       "title": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie de Pai Natal”",
       "editorialTitle": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie",
       "authorOrMeta": "Linhas Vermelhas",
-      "description": "Análise sobre os temas e questões de cecília meireles: “o chega transformou o orçamento do estado numa espécie de pai natal.",
+      "description": "Análise sobre a semana difícil do Chega, com cartas de renúncia, expulsão sem contraditório, saída de um dirigente e ausência do líder.",
       "imageUrl": "/covers/podcast_cec_lia_meireles___o_chega_transformou_o_or_amento_d_8b8618ef_b6255c723586.jpg",
       "link": "https://omny.fm/shows/linhas-vermelhas/cec-lia-meireles-o-chega-transformou-o-or-amento-do-estado-numa-esp-cie-de-pai-natal",
       "externalId": "e428f62c-1a3a-4b71-b97c-b524015cb38f",
@@ -3373,10 +3329,10 @@
         "resolvedAuthor": "Linhas Vermelhas",
         "sourcePublishedAt": "2026-12-19T10:00:00Z",
         "sourceDescription": "Entre cartas de renúncia, uma expulsão sem contraditório e a saída de Bruno Nunes, o Chega vive uma semana difícil, agravada pela ausência de André Ventura, a aguardar uma intervenção cirúrgica.",
-        "editorialDescription": "Análise sobre os temas e questões de cecília meireles: “o chega transformou o orçamento do estado numa espécie de pai natal.",
+        "editorialDescription": "Análise sobre a semana difícil do Chega, com cartas de renúncia, expulsão sem contraditório, saída de um dirigente e ausência do líder.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "1a62d4e0d35dd7349b08977ef6b768f6b8d7c3387e66c01a8e11a480e1369212",
-        "editorialDescriptionProvider": "extractive"
+        "editorialDescriptionProvider": "groq"
       }
     },
     {
@@ -3386,7 +3342,7 @@
       "title": "As entrevistas mais ouvidas de 2026, com Nuno Markl: “Na rádio, disse ao Vasco [Palmeirim] ‘Acho que estou a andar melhor’. Ele respondeu ‘Não, pareces um coxo que me quer bater’”",
       "editorialTitle": "As entrevistas mais ouvidas de 2026",
       "authorOrMeta": "Isto É Gozar Com Quem Trabalha",
-      "description": "Análise sobre a recuperação longa após AVC, o regresso à televisão para discutir um ano difícil e experiências com profissionais.",
+      "description": "Análise sobre os temas e questões de as entrevistas mais ouvidas de 2026, com nuno markl: “na rádio, disse ao vasco [palmeirim] ‘acho que.",
       "imageUrl": "/covers/podcast_as_entrevistas_mais_ouvidas_de_2026__com_nuno_markl__c9c732de_5c4ce6c10eac.jpg",
       "link": "https://omny.fm/shows/isto-e-gozar-com-quem-trabalha/as-entrevistas-mais-ouvidas-de-2026-com-nuno-markl-na-r-dio-disse-ao-vasco-palmeirim-acho-que-estou-a-andar-melhor-ele-respondeu-n-o-pareces-um-coxo-que-me-quer-bater",
       "externalId": "ab6f3baa-4baa-4c1c-8176-b51b015d305c",
@@ -3417,10 +3373,10 @@
         "resolvedAuthor": "Isto É Gozar Com Quem Trabalha",
         "sourcePublishedAt": "2026-12-20T06:00:00Z",
         "sourceDescription": "Dois AVC, uma longa recuperação e um Globo de Ouro depois, Nuno Markl regressou à televisão para falar com o amigo Ricardo Araújo Pereira, no Isto é Gozar Com Quem Trabalha. Nesta conversa em setembro, uma das mais ouvidas de 2026, o humorista e radialista recordou um ano difícil, marcado por dois AVC, e falou sobre algumas experiências com os profissionais…",
-        "editorialDescription": "Análise sobre a recuperação longa após AVC, o regresso à televisão para discutir um ano difícil e experiências com profissionais.",
+        "editorialDescription": "Análise sobre os temas e questões de as entrevistas mais ouvidas de 2026, com nuno markl: “na rádio, disse ao vasco [palmeirim] ‘acho que.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "c827a2c9c3781a32b5e86404cf8c48ded6194d24c1d471cbb2c7dc519d965799",
-        "editorialDescriptionProvider": "groq"
+        "editorialDescriptionProvider": "extractive"
       }
     },
     {
@@ -3495,6 +3451,49 @@
         "resolvedAuthor": "observador.pt",
         "sourcePublishedAt": "2026-12-21T10:29:23Z",
         "sourceDescription": "Nuno Domingues, presidente da associação sindical da PJ, aponta a desobediência do repórter, enquanto o advogado Rogério Alves critica o exagero na algemagem e apreensão do material."
+      }
+    },
+    {
+      "id": "rss_podcast_c15973797a44d68c",
+      "type": "podcast",
+      "category": "Podcast",
+      "title": "Ventura cometeu \"uma violação gravíssima da nossa democracia\"",
+      "authorOrMeta": "O Princípio da Incerteza",
+      "description": "Análise sobre o episódio do podcast O Princípio da Incerteza, publicado a 21/12/2026, que discute a violação gravíssima da democracia.",
+      "imageUrl": "/covers/podcast_ventura_cometeu__uma_viola__o_grav_ssima_da_nossa_de_c377702e_c15973797a44.jpg",
+      "link": "https://omny.fm/shows/o-principio-da-incerteza/ventura-cometeu-uma-viola-o-grav-ssima-da-nossa-democracia",
+      "externalId": "9f51702a-15fb-4a8d-92b5-b52700ce007c",
+      "sourceSeriesId": "1747493813",
+      "sourceSeriesTitle": "O Princípio da Incerteza",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-21T12:34:23Z",
+      "expiryDate": "2026-12-31T12:34:23Z",
+      "createdAt": "2026-12-21T21:10:57.994927Z",
+      "status": "queue",
+      "sourceHint": "podcast-rss",
+      "_discovery": {
+        "kind": "rss",
+        "feedUrl": "https://www.omnycontent.com/d/playlist/a5afba10-ff2d-4550-adff-add50110b76b/0c332b87-d9a7-4c87-91d9-b17700ac6495/ec76c17d-c60a-4aa5-8dde-b17700ac64c8/podcast.rss",
+        "guid": "9f51702a-15fb-4a8d-92b5-b52700ce007c",
+        "imageUrl": "https://www.omnycontent.com/d/playlist/a5afba10-ff2d-4550-adff-add50110b76b/0c332b87-d9a7-4c87-91d9-b17700ac6495/ec76c17d-c60a-4aa5-8dde-b17700ac64c8/image.jpg?t=1793796255&size=Large",
+        "show": "O Princípio da Incerteza"
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "podcast-rss",
+        "entityId": "9f51702a-15fb-4a8d-92b5-b52700ce007c",
+        "score": 1.0,
+        "coverHash": "2eb982e7424f0bfd1eae00b4b8f0d8f06a08f61febe8ee80ea39d816692fa8df",
+        "verifiedAt": "2026-12-21T21:11:02.242011Z",
+        "resolvedTitle": "Ventura cometeu \"uma violação gravíssima da nossa democracia\"",
+        "resolvedAuthor": "O Princípio da Incerteza",
+        "sourcePublishedAt": "2026-12-21T12:34:23Z",
+        "sourceDescription": "",
+        "editorialDescription": "Análise sobre o episódio do podcast O Princípio da Incerteza, publicado a 21/12/2026, que discute a violação gravíssima da democracia.",
+        "editorialDescriptionVersion": 1,
+        "editorialSourceHash": "5b283877d40cf89d43bb3c6f6b8d2c22b171ede16991ba9a31671589a6edb377",
+        "editorialDescriptionProvider": "groq"
       }
     }
   ],
