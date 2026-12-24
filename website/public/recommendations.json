@@ -3255,7 +3255,7 @@
       "title": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie de Pai Natal”",
       "editorialTitle": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie",
       "authorOrMeta": "Linhas Vermelhas",
-      "description": "Análise sobre a semana difícil do Chega, cartas de renúncia, expulsão sem contraditório, saída de Bruno Nunes e ausência de André Ventura.",
+      "description": "Análise sobre a semana do Chega, com renúncias, expulsão sem contraditório e saída de um dirigente, enquanto o líder falta por cirurgia.",
       "imageUrl": "/covers/podcast_cec_lia_meireles___o_chega_transformou_o_or_amento_d_8b8618ef_b6255c723586.jpg",
       "link": "https://omny.fm/shows/linhas-vermelhas/cec-lia-meireles-o-chega-transformou-o-or-amento-do-estado-numa-esp-cie-de-pai-natal",
       "externalId": "e428f62c-1a3a-4b71-b97c-b524015cb38f",
@@ -3286,7 +3286,7 @@
         "resolvedAuthor": "Linhas Vermelhas",
         "sourcePublishedAt": "2026-12-19T10:00:00Z",
         "sourceDescription": "Entre cartas de renúncia, uma expulsão sem contraditório e a saída de Bruno Nunes, o Chega vive uma semana difícil, agravada pela ausência de André Ventura, a aguardar uma intervenção cirúrgica.",
-        "editorialDescription": "Análise sobre a semana difícil do Chega, cartas de renúncia, expulsão sem contraditório, saída de Bruno Nunes e ausência de André Ventura.",
+        "editorialDescription": "Análise sobre a semana do Chega, com renúncias, expulsão sem contraditório e saída de um dirigente, enquanto o líder falta por cirurgia.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "1a62d4e0d35dd7349b08977ef6b768f6b8d7c3387e66c01a8e11a480e1369212",
         "editorialDescriptionProvider": "groq"
@@ -3445,11 +3445,11 @@
         "resolvedTitle": "Rally DaCarlos",
         "resolvedAuthor": "Conteúdo do Batáguas",
         "sourcePublishedAt": "2026-12-22T19:06:32Z",
-        "sourceDescription": "Receitas revertem para Acreditar https://acreditar.org.pt Agradecimento - Standvirtual https://www.standvirtual.com",
+        "sourceDescription": "Análise sobre receitas que retornam ao projeto Acreditar e agradecimento ao Standvirtual.",
         "editorialDescription": "Análise sobre receitas que retornam ao projeto Acreditar e agradecimento ao Standvirtual.",
         "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "4b8e35406b095e9bc8668e91bd747c8ebb1f8f603c0d9c0e0bcd1ba4674c7f86",
-        "editorialDescriptionProvider": "groq"
+        "editorialSourceHash": "e9073ec826e5c65e71f87ebd5598ea31f93af84afca1740978e2aa4796647646",
+        "editorialDescriptionProvider": "kept"
       }
     },
     {
@@ -3457,7 +3457,7 @@
       "type": "highlight",
       "category": "Destaque",
       "title": "Trump perdeu o partido republicano e o MAGA",
-      "authorOrMeta": "observador.pt",
+      "authorOrMeta": "João Marques de Almeida",
       "description": "O resto do mandato de Trump será penoso. Será um político isolado, com muito poucos aliados, sem um partido e um movimento para liderar, e odiado por um novo Congresso de maioria democrata.",
       "imageUrl": "/covers/highlight_trump_perdeu_o_partido_republicano_e_o_maga_829598a1_10230b543e55.jpg",
       "link": "https://observador.pt/opiniao/trump-perdeu-o-partido-republicano-e-o-maga/",
@@ -3484,13 +3484,13 @@
       "resolutionStatus": "verified",
       "verification": {
         "status": "verified",
-        "source": "news-rss:observador.pt",
+        "source": "news:observador.pt",
         "entityId": "article:url:128202e9d11bad1b4818dd8f",
         "score": 1.0,
         "coverHash": "60137adce4e89e26259157d7cc49cdf1e2a461f9e034597c1cb49377d87c371c",
         "verifiedAt": "2026-12-23T11:40:28.736287Z",
         "resolvedTitle": "Trump perdeu o partido republicano e o MAGA",
-        "resolvedAuthor": "observador.pt",
+        "resolvedAuthor": "João Marques de Almeida",
         "sourcePublishedAt": "2026-12-23T08:31:34Z",
         "sourceDescription": "O resto do mandato de Trump será penoso. Será um político isolado, com muito poucos aliados, sem um partido e um movimento para liderar, e odiado por um novo Congresso de maioria democrata."
       }
@@ -3531,11 +3531,11 @@
         "resolvedTitle": "Decisão de Seguro promulgar OE com fiscalização evita crise?",
         "resolvedAuthor": "Fora do Baralho",
         "sourcePublishedAt": "2026-12-23T18:07:18Z",
-        "sourceDescription": "",
+        "sourceDescription": "Análise sobre o episódio do podcast Fora do Baralho, publicado em 23/12/2026.",
         "editorialDescription": "Análise sobre o episódio do podcast Fora do Baralho, publicado em 23/12/2026.",
         "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "2c72f73d1281c335d1c2db264a0241fbf8cd120177aeedf09715059e0bca6d16",
-        "editorialDescriptionProvider": "groq"
+        "editorialSourceHash": "69d0a123f8b32e0e4f113190e077dfb4061283c37685a3a51ae3af4c92b1c68d",
+        "editorialDescriptionProvider": "kept"
       }
     },
     {
