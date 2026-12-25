@@ -3255,7 +3255,7 @@
       "title": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie de Pai Natal”",
       "editorialTitle": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie",
       "authorOrMeta": "Linhas Vermelhas",
-      "description": "Análise sobre os temas e questões de cecília meireles: “o chega transformou o orçamento do estado numa espécie de pai natal.",
+      "description": "Análise sobre a semana difícil do Chega, com renúncias, expulsão sem contraditório, saída de dirigente e ausência do líder por cirurgia.",
       "imageUrl": "/covers/podcast_cec_lia_meireles___o_chega_transformou_o_or_amento_d_8b8618ef_b6255c723586.jpg",
       "link": "https://omny.fm/shows/linhas-vermelhas/cec-lia-meireles-o-chega-transformou-o-or-amento-do-estado-numa-esp-cie-de-pai-natal",
       "externalId": "e428f62c-1a3a-4b71-b97c-b524015cb38f",
@@ -3286,10 +3286,10 @@
         "resolvedAuthor": "Linhas Vermelhas",
         "sourcePublishedAt": "2026-12-19T10:00:00Z",
         "sourceDescription": "Entre cartas de renúncia, uma expulsão sem contraditório e a saída de Bruno Nunes, o Chega vive uma semana difícil, agravada pela ausência de André Ventura, a aguardar uma intervenção cirúrgica.",
-        "editorialDescription": "Análise sobre os temas e questões de cecília meireles: “o chega transformou o orçamento do estado numa espécie de pai natal.",
+        "editorialDescription": "Análise sobre a semana difícil do Chega, com renúncias, expulsão sem contraditório, saída de dirigente e ausência do líder por cirurgia.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "1a62d4e0d35dd7349b08977ef6b768f6b8d7c3387e66c01a8e11a480e1369212",
-        "editorialDescriptionProvider": "extractive"
+        "editorialDescriptionProvider": "groq"
       }
     },
     {
@@ -3577,11 +3577,11 @@
         "resolvedTitle": "2026: ano feio e deprimente serviu de travão ao Chega?",
         "resolvedAuthor": "Fora do Baralho",
         "sourcePublishedAt": "2026-12-25T06:00:00Z",
-        "sourceDescription": "",
+        "sourceDescription": "Análise sobre o episódio de 25/12/2026 do Fora do Baralho que discute como o ano feio e deprimente limitou o Chega.",
         "editorialDescription": "Análise sobre o episódio de 25/12/2026 do Fora do Baralho que discute como o ano feio e deprimente limitou o Chega.",
         "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "beb2ddb5993b32a524a15a237b1c195b6d98f51e0dacc90ff5e8614a3eea0d44",
-        "editorialDescriptionProvider": "groq"
+        "editorialSourceHash": "a8cf06fd6b24033e40e57e54f1cc2cbb830c194be4e4bbf82afbd819488d9711",
+        "editorialDescriptionProvider": "kept"
       }
     },
     {
