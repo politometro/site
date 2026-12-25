@@ -3255,7 +3255,7 @@
       "title": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie de Pai Natal”",
       "editorialTitle": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie",
       "authorOrMeta": "Linhas Vermelhas",
-      "description": "Análise sobre a semana difícil do partido, com cartas de renúncia, expulsão e saída de dirigente, enquanto o líder falta por cirurgia.",
+      "description": "Análise sobre os temas e questões de cecília meireles: “o chega transformou o orçamento do estado numa espécie de pai natal.",
       "imageUrl": "/covers/podcast_cec_lia_meireles___o_chega_transformou_o_or_amento_d_8b8618ef_b6255c723586.jpg",
       "link": "https://omny.fm/shows/linhas-vermelhas/cec-lia-meireles-o-chega-transformou-o-or-amento-do-estado-numa-esp-cie-de-pai-natal",
       "externalId": "e428f62c-1a3a-4b71-b97c-b524015cb38f",
@@ -3286,10 +3286,10 @@
         "resolvedAuthor": "Linhas Vermelhas",
         "sourcePublishedAt": "2026-12-19T10:00:00Z",
         "sourceDescription": "Entre cartas de renúncia, uma expulsão sem contraditório e a saída de Bruno Nunes, o Chega vive uma semana difícil, agravada pela ausência de André Ventura, a aguardar uma intervenção cirúrgica.",
-        "editorialDescription": "Análise sobre a semana difícil do partido, com cartas de renúncia, expulsão e saída de dirigente, enquanto o líder falta por cirurgia.",
+        "editorialDescription": "Análise sobre os temas e questões de cecília meireles: “o chega transformou o orçamento do estado numa espécie de pai natal.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "1a62d4e0d35dd7349b08977ef6b768f6b8d7c3387e66c01a8e11a480e1369212",
-        "editorialDescriptionProvider": "groq"
+        "editorialDescriptionProvider": "extractive"
       }
     },
     {
@@ -3496,49 +3496,6 @@
       }
     },
     {
-      "id": "rss_podcast_48cb6ff104584be3",
-      "type": "podcast",
-      "category": "Podcast",
-      "title": "Decisão de Seguro promulgar OE com fiscalização evita crise?",
-      "authorOrMeta": "Fora do Baralho",
-      "description": "Análise sobre o episódio do podcast Fora do Baralho, publicado em 23/12/2026.",
-      "imageUrl": "/covers/podcast_decis_o_de_seguro_promulgar_oe_com_fiscaliza__o_evit_a471ef92_48cb6ff10458.jpg",
-      "link": "https://omny.fm/shows/fora-do-baralho/decis-o-de-seguro-promulgar-oe-com-fiscaliza-o-evita-crise",
-      "externalId": "a9c6dfd6-55f2-4d65-ab92-b52901272c61",
-      "sourceSeriesId": "1597496780",
-      "sourceSeriesTitle": "Fora do Baralho",
-      "priority": 4,
-      "sourcePublishedAt": "2026-12-23T18:07:18Z",
-      "expiryDate": "2027-01-02T18:07:18Z",
-      "createdAt": "2026-12-23T19:10:30.667709Z",
-      "status": "queue",
-      "sourceHint": "podcast-rss",
-      "_discovery": {
-        "kind": "rss",
-        "feedUrl": "https://www.omnycontent.com/d/playlist/b04d3ae5-22c4-41b6-b20a-aa54000ba759/3a990b77-dc2e-4da3-bbda-ade8010d59b4/d7eefb28-832c-4a1f-bf41-ade8010f756f/podcast.rss",
-        "guid": "a9c6dfd6-55f2-4d65-ab92-b52901272c61",
-        "imageUrl": "https://www.omnycontent.com/d/playlist/b04d3ae5-22c4-41b6-b20a-aa54000ba759/3a990b77-dc2e-4da3-bbda-ade8010d59b4/d7eefb28-832c-4a1f-bf41-ade8010f756f/image.jpg?t=1784887028&size=Large",
-        "show": "Fora do Baralho"
-      },
-      "resolutionStatus": "verified",
-      "verification": {
-        "status": "verified",
-        "source": "podcast-rss",
-        "entityId": "a9c6dfd6-55f2-4d65-ab92-b52901272c61",
-        "score": 1.0,
-        "coverHash": "a074a909d4e82d307f82d800f201815ce01d5c0f70c6d574d909ff661a19e2d6",
-        "verifiedAt": "2026-12-23T19:10:33.846399Z",
-        "resolvedTitle": "Decisão de Seguro promulgar OE com fiscalização evita crise?",
-        "resolvedAuthor": "Fora do Baralho",
-        "sourcePublishedAt": "2026-12-23T18:07:18Z",
-        "sourceDescription": "Análise sobre o episódio do podcast Fora do Baralho, publicado em 23/12/2026.",
-        "editorialDescription": "Análise sobre o episódio do podcast Fora do Baralho, publicado em 23/12/2026.",
-        "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "69d0a123f8b32e0e4f113190e077dfb4061283c37685a3a51ae3af4c92b1c68d",
-        "editorialDescriptionProvider": "kept"
-      }
-    },
-    {
       "id": "rss_highlight_c664f67899ec6c8f",
       "type": "highlight",
       "category": "Destaque",
@@ -3552,7 +3509,7 @@
       "sourcePublishedAt": "2026-12-23T18:11:03Z",
       "expiryDate": "2027-01-22T18:11:03Z",
       "createdAt": "2026-12-23T19:10:45.191700Z",
-      "status": "queue",
+      "status": "invalid",
       "sourceHint": "trusted-rss",
       "_discovery": {
         "kind": "rss-highlight",
@@ -3569,7 +3526,7 @@
           "Sociedade"
         ]
       },
-      "resolutionStatus": "verified",
+      "resolutionStatus": "rejected",
       "verification": {
         "status": "verified",
         "source": "news-rss:observador.pt",
@@ -3581,6 +3538,91 @@
         "resolvedAuthor": "observador.pt",
         "sourcePublishedAt": "2026-12-23T18:11:03Z",
         "sourceDescription": "IGAS abriu uma investigação sobre a morte de uma mulher nas urgências do Hospital de São João, que entrou em \"paragem cardiorrespiratória\" depois de ter recebido pulseira amarela."
+      },
+      "validationError": "NEWS_NOT_ALLOWED [IGAS abre investigação a morte de mulher nas urgências]: Notícias correntes não são elegíveis para Destaque."
+    },
+    {
+      "id": "rss_podcast_971676d0d8a60467",
+      "type": "podcast",
+      "category": "Podcast",
+      "title": "2026: ano feio e deprimente serviu de travão ao Chega?",
+      "authorOrMeta": "Fora do Baralho",
+      "description": "Análise sobre o episódio de 25/12/2026 do Fora do Baralho que discute como o ano feio e deprimente limitou o Chega.",
+      "imageUrl": "/covers/podcast_2026__ano_feio_e_deprimente_serviu_de_trav_o_ao_cheg_fc1bb549_971676d0d8a6.jpg",
+      "link": "https://omny.fm/shows/fora-do-baralho/2026-ano-feio-e-deprimente-serviu-de-trav-o-ao-chega-1",
+      "externalId": "d443b368-9fba-4d92-9a98-b52801193d92",
+      "sourceSeriesId": "1597496780",
+      "sourceSeriesTitle": "Fora do Baralho",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-25T06:00:00Z",
+      "expiryDate": "2026-12-28T06:00:00Z",
+      "createdAt": "2026-12-25T11:40:29.151241Z",
+      "status": "queue",
+      "sourceHint": "podcast-rss",
+      "_discovery": {
+        "kind": "rss",
+        "feedUrl": "https://www.omnycontent.com/d/playlist/b04d3ae5-22c4-41b6-b20a-aa54000ba759/3a990b77-dc2e-4da3-bbda-ade8010d59b4/d7eefb28-832c-4a1f-bf41-ade8010f756f/podcast.rss",
+        "guid": "d443b368-9fba-4d92-9a98-b52801193d92",
+        "imageUrl": "https://www.omnycontent.com/d/playlist/b04d3ae5-22c4-41b6-b20a-aa54000ba759/3a990b77-dc2e-4da3-bbda-ade8010d59b4/d7eefb28-832c-4a1f-bf41-ade8010f756f/image.jpg?t=1784887028&size=Large",
+        "show": "Fora do Baralho"
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "podcast-rss",
+        "entityId": "d443b368-9fba-4d92-9a98-b52801193d92",
+        "score": 1.0,
+        "coverHash": "a074a909d4e82d307f82d800f201815ce01d5c0f70c6d574d909ff661a19e2d6",
+        "verifiedAt": "2026-12-25T11:40:33.964249Z",
+        "resolvedTitle": "2026: ano feio e deprimente serviu de travão ao Chega?",
+        "resolvedAuthor": "Fora do Baralho",
+        "sourcePublishedAt": "2026-12-25T06:00:00Z",
+        "sourceDescription": "",
+        "editorialDescription": "Análise sobre o episódio de 25/12/2026 do Fora do Baralho que discute como o ano feio e deprimente limitou o Chega.",
+        "editorialDescriptionVersion": 1,
+        "editorialSourceHash": "beb2ddb5993b32a524a15a237b1c195b6d98f51e0dacc90ff5e8614a3eea0d44",
+        "editorialDescriptionProvider": "groq"
+      }
+    },
+    {
+      "id": "rss_highlight_d67e92b5c7ab17cc",
+      "type": "highlight",
+      "category": "Destaque",
+      "title": "Aqui podia morar gente, mas o Estado não deixa",
+      "authorOrMeta": "observador.pt",
+      "description": "Que importa que determinadas exigências construtivas tornem uma habitação incomportável para uma família, desde que o legislador se possa congratular por ter elevados padrões de habitabilidade?",
+      "imageUrl": "/covers/highlight_aqui_podia_morar_gente__mas_o_estado_n_o_deixa_6b317ca2_bc8feac1ad66.jpg",
+      "link": "https://observador.pt/opiniao/aqui-podia-morar-gente-mas-o-estado-nao-deixa/",
+      "externalId": "article:url:d67e92b5c7ab17cc77657611",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-25T00:20:26Z",
+      "expiryDate": "2027-01-24T00:20:26Z",
+      "createdAt": "2026-12-25T11:40:48.909885Z",
+      "status": "queue",
+      "sourceHint": "trusted-rss",
+      "_discovery": {
+        "kind": "rss-highlight",
+        "feedUrl": "https://observador.pt/feed/",
+        "guid": "https://observador.pt/opiniao/aqui-podia-morar-gente-mas-o-estado-nao-deixa/",
+        "imageUrl": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A467%3A467%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2019%2F11%2F28202611%2Ftelmoazevedofernandes_467x467_acf_cropped.jpg",
+        "categories": [
+          "Oficina da Liberdade",
+          "Opinião",
+          "Observador"
+        ]
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "news-rss:observador.pt",
+        "entityId": "article:url:d67e92b5c7ab17cc77657611",
+        "score": 1.0,
+        "coverHash": "cf610227d99329d500167a86134512033238f0b95ccb2d7461b36f6681d4eb82",
+        "verifiedAt": "2026-12-25T11:40:49.031751Z",
+        "resolvedTitle": "Aqui podia morar gente, mas o Estado não deixa",
+        "resolvedAuthor": "observador.pt",
+        "sourcePublishedAt": "2026-12-25T00:20:26Z",
+        "sourceDescription": "Que importa que determinadas exigências construtivas tornem uma habitação incomportável para uma família, desde que o legislador se possa congratular por ter elevados padrões de habitabilidade?"
       }
     }
   ],
