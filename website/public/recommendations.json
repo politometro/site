@@ -3255,7 +3255,7 @@
       "title": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie de Pai Natal”",
       "editorialTitle": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie",
       "authorOrMeta": "Linhas Vermelhas",
-      "description": "Análise sobre a semana difícil do Chega, com renúncias, expulsão sem contraditório, saída de dirigente e ausência do líder por cirurgia.",
+      "description": "Análise sobre os temas e questões de cecília meireles: “o chega transformou o orçamento do estado numa espécie de pai natal.",
       "imageUrl": "/covers/podcast_cec_lia_meireles___o_chega_transformou_o_or_amento_d_8b8618ef_b6255c723586.jpg",
       "link": "https://omny.fm/shows/linhas-vermelhas/cec-lia-meireles-o-chega-transformou-o-or-amento-do-estado-numa-esp-cie-de-pai-natal",
       "externalId": "e428f62c-1a3a-4b71-b97c-b524015cb38f",
@@ -3286,10 +3286,10 @@
         "resolvedAuthor": "Linhas Vermelhas",
         "sourcePublishedAt": "2026-12-19T10:00:00Z",
         "sourceDescription": "Entre cartas de renúncia, uma expulsão sem contraditório e a saída de Bruno Nunes, o Chega vive uma semana difícil, agravada pela ausência de André Ventura, a aguardar uma intervenção cirúrgica.",
-        "editorialDescription": "Análise sobre a semana difícil do Chega, com renúncias, expulsão sem contraditório, saída de dirigente e ausência do líder por cirurgia.",
+        "editorialDescription": "Análise sobre os temas e questões de cecília meireles: “o chega transformou o orçamento do estado numa espécie de pai natal.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "1a62d4e0d35dd7349b08977ef6b768f6b8d7c3387e66c01a8e11a480e1369212",
-        "editorialDescriptionProvider": "groq"
+        "editorialDescriptionProvider": "extractive"
       }
     },
     {
@@ -3623,6 +3623,47 @@
         "resolvedAuthor": "observador.pt",
         "sourcePublishedAt": "2026-12-25T00:20:26Z",
         "sourceDescription": "Que importa que determinadas exigências construtivas tornem uma habitação incomportável para uma família, desde que o legislador se possa congratular por ter elevados padrões de habitabilidade?"
+      }
+    },
+    {
+      "id": "rss_highlight_dc5e7226a88e8bc2",
+      "type": "highlight",
+      "category": "Destaque",
+      "title": "O Ministério Público vai ser posto na ordem. E os arguidos?",
+      "authorOrMeta": "observador.pt",
+      "description": "Os arguidos poderosos podem ficar descansados com a reforma da Justiça engendrada por este Governo: em Portugal, mesmo quando alguma coisa muda, fica sempre tudo na mesma.",
+      "imageUrl": "/covers/highlight_o_minist_rio_p_blico_vai_ser_posto_na_ordem__e_os__77277f67_892d3fc1a5cc.jpg",
+      "link": "https://observador.pt/opiniao/o-ministerio-publico-vai-ser-posto-na-ordem-e-os-arguidos/",
+      "externalId": "article:url:dc5e7226a88e8bc2fafa6437",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-26T00:25:45Z",
+      "expiryDate": "2027-01-25T00:25:45Z",
+      "createdAt": "2026-12-26T11:08:19.819909Z",
+      "status": "queue",
+      "sourceHint": "trusted-rss",
+      "_discovery": {
+        "kind": "rss-highlight",
+        "feedUrl": "https://observador.pt/feed/",
+        "guid": "https://observador.pt/opiniao/o-ministerio-publico-vai-ser-posto-na-ordem-e-os-arguidos/",
+        "imageUrl": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2124%3A2124%3Anowe%3A955%3A75%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F04%2F23151538%2Fjporfirio-retratos-redacao-2026-01-81-scaled.jpg",
+        "categories": [
+          "Justiça",
+          "Governo",
+          "Política"
+        ]
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "news-rss:observador.pt",
+        "entityId": "article:url:dc5e7226a88e8bc2fafa6437",
+        "score": 1.0,
+        "coverHash": "85e297c2ebdb47b001411ff5f84b7d245dd00f373b84f0b1048d667a70c4dade",
+        "verifiedAt": "2026-12-26T11:08:21.241671Z",
+        "resolvedTitle": "O Ministério Público vai ser posto na ordem. E os arguidos?",
+        "resolvedAuthor": "observador.pt",
+        "sourcePublishedAt": "2026-12-26T00:25:45Z",
+        "sourceDescription": "Os arguidos poderosos podem ficar descansados com a reforma da Justiça engendrada por este Governo: em Portugal, mesmo quando alguma coisa muda, fica sempre tudo na mesma."
       }
     }
   ],
@@ -7227,7 +7268,7 @@
       "movie": 4,
       "nostalgia": 4,
       "investigation": 0,
-      "highlight": 3
+      "highlight": 4
     },
     "missingSlots": [],
     "fallbackRequired": false
