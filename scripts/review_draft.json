@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "draft_id": "draft_b6afd8ddc094c1520aff",
-  "content_hash": "b6afd8ddc094c1520aff5fb9db8d6d0b7e3d8662b62867fdeb8652e15d53780c",
+  "draft_id": "draft_8138abe8476e168d5d08",
+  "content_hash": "8138abe8476e168d5d08cc2a5c57c0cf8346062c9c92e33d8dfe6b8a48a8b27b",
   "post_type": "sunday_standard",
-  "created_at": "2026-12-26T19:50:27.163103+00:00",
+  "created_at": "2026-12-26T17:49:31.930940+00:00",
   "is_test": false,
-  "post_sha256": "c0d09f818f84d11ba15f91f46988db839a4fa9f0c508a750927997176a0b1ea2",
-  "caption_sha256": "dc4d4b709f8307d21633a2b589f596fa77b0013ae042c756fd9a3cc36cc99241",
+  "post_sha256": "e43ef79fd33cc84adc4fa3d7fd3a59bfc4422fa53ede05e39eb774045e676082",
+  "caption_sha256": "abf8cdf300347d72230c531692e680c45f346a46675d470e44d0934f50310065",
   "approval": {
     "approved": false
   },
@@ -45,7 +45,7 @@
     "category": "Podcast",
     "title": "Rally DaCarlos",
     "authorOrMeta": "Conteúdo do Batáguas",
-    "description": "Análise sobre uma corrida solidária na pista Moniz Pereira, com participantes disfarçados de Carlos e receitas para a Acreditar.",
+    "description": "Diogo Batáguas junta Carlos e disfarçados de Carlos numa corrida solidária na pista Moniz Pereira, com receitas para a Acreditar.",
     "imageUrl": "/covers/podcast_rally_dacarlos_573143be_540608977bcf.jpg",
     "link": "https://www.youtube.com/watch?v=3B4xc3BfW-o",
     "externalId": "https://www.youtube.com/watch?v=3B4xc3BfW-o",
@@ -75,7 +75,8 @@
       "resolvedTitle": "Rally DaCarlos",
       "resolvedAuthor": "Conteúdo do Batáguas",
       "sourcePublishedAt": "2026-12-22T19:06:32Z",
-      "sourceDescription": "Análise sobre uma corrida solidária na pista Moniz Pereira, com participantes disfarçados de Carlos e receitas para a Acreditar."
+      "sourceDescription": "Análise sobre receitas que retornam ao projeto Acreditar e agradecimento ao Standvirtual.",
+      "editorialDescription": "Diogo Batáguas junta Carlos e disfarçados de Carlos numa corrida solidária na pista Moniz Pereira, com receitas para a Acreditar."
     }
   },
   "q3": {
@@ -108,47 +109,45 @@
     }
   },
   "q4": {
-    "id": "rss_highlight_3118713b8188b765",
+    "id": "rss_highlight_dc5e7226a88e8bc2",
     "type": "highlight",
     "category": "Destaque",
-    "title": "Espanha começou a \"expulsar os invasores\" após as eleições?",
+    "title": "O Ministério Público vai ser posto na ordem. E os arguidos?",
     "authorOrMeta": "observador.pt",
-    "description": "Publicações alegam que imigrantes começaram a ser expulsos do país, depois da vitória dos partidos de direita nas eleições gerais do final de novembro. Mas é falso.",
-    "imageUrl": "/covers/highlight_espanha_come_ou_a__expulsar_os_invasores__ap_s_as__73454520_76fedf1fcd68.jpg",
-    "link": "https://observador.pt/factchecks/fact-check-espanha-comecou-a-expulsar-os-invasores-depois-da-vitoria-dos-partidos-de-direita-nas-eleicoes/",
-    "externalId": "article:url:3118713b8188b7659be71f57",
+    "description": "Os arguidos poderosos podem ficar descansados com a reforma da Justiça engendrada por este Governo: em Portugal, mesmo quando alguma coisa muda, fica sempre tudo na mesma.",
+    "imageUrl": "/covers/highlight_o_minist_rio_p_blico_vai_ser_posto_na_ordem__e_os__77277f67_892d3fc1a5cc.jpg",
+    "link": "https://observador.pt/opiniao/o-ministerio-publico-vai-ser-posto-na-ordem-e-os-arguidos/",
+    "externalId": "article:url:dc5e7226a88e8bc2fafa6437",
     "priority": 4,
-    "sourcePublishedAt": "2026-12-26T18:07:46Z",
-    "expiryDate": "2027-01-25T18:07:46Z",
-    "createdAt": "2026-12-26T19:50:14.040582Z",
+    "sourcePublishedAt": "2026-12-26T00:25:45Z",
+    "expiryDate": "2027-01-25T00:25:45Z",
+    "createdAt": "2026-12-26T11:08:19.819909Z",
     "status": "queue",
     "sourceHint": "trusted-rss",
     "_discovery": {
       "kind": "rss-highlight",
       "feedUrl": "https://observador.pt/feed/",
-      "guid": "https://observador.pt/factchecks/fact-check-espanha-comecou-a-expulsar-os-invasores-depois-da-vitoria-dos-partidos-de-direita-nas-eleicoes/",
-      "imageUrl": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2020/01/09142359/fact_check-errado.png",
+      "guid": "https://observador.pt/opiniao/o-ministerio-publico-vai-ser-posto-na-ordem-e-os-arguidos/",
+      "imageUrl": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2124%3A2124%3Anowe%3A955%3A75%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F04%2F23151538%2Fjporfirio-retratos-redacao-2026-01-81-scaled.jpg",
       "categories": [
-        "Fact Check",
-        "Observador",
-        "Espanha",
-        "Europa",
-        "Mundo",
-        "Imigração"
+        "Justiça",
+        "Governo",
+        "Política"
       ]
     },
     "resolutionStatus": "verified",
     "verification": {
       "status": "verified",
       "source": "news-rss:observador.pt",
-      "entityId": "article:url:3118713b8188b7659be71f57",
+      "entityId": "article:url:dc5e7226a88e8bc2fafa6437",
       "score": 1.0,
-      "coverHash": "33064a55d3fc33e4be7412acbe83679e52947471be506974c7185f650bc315e8",
-      "verifiedAt": "2026-12-26T19:50:14.181543Z",
-      "resolvedTitle": "Espanha começou a \"expulsar os invasores\" após as eleições?",
+      "coverHash": "85e297c2ebdb47b001411ff5f84b7d245dd00f373b84f0b1048d667a70c4dade",
+      "verifiedAt": "2026-12-26T11:08:21.241671Z",
+      "resolvedTitle": "O Ministério Público vai ser posto na ordem. E os arguidos?",
       "resolvedAuthor": "observador.pt",
-      "sourcePublishedAt": "2026-12-26T18:07:46Z",
-      "sourceDescription": "Publicações alegam que imigrantes começaram a ser expulsos do país, depois da vitória dos partidos de direita nas eleições gerais do final de novembro. Mas é falso."
+      "sourcePublishedAt": "2026-12-26T00:25:45Z",
+      "sourceDescription": "Os arguidos poderosos podem ficar descansados com a reforma da Justiça engendrada por este Governo: em Portugal, mesmo quando alguma coisa muda, fica sempre tudo na mesma."
     }
-  }
+  },
+  "review_request_id": "89ac210cc19f4deabf55bc7c313efe8a"
 }

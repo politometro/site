@@ -3255,7 +3255,7 @@
       "title": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie de Pai Natal”",
       "editorialTitle": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie",
       "authorOrMeta": "Linhas Vermelhas",
-      "description": "Análise sobre a semana do partido, com renúncias, expulsão sem contraditório e saída de um dirigente, enquanto o líder falta por cirurgia.",
+      "description": "Análise sobre as cartas de renúncia e a saída de Bruno Nunes, que marcam uma semana difícil ao Chega com André Ventura ausente.",
       "imageUrl": "/covers/podcast_cec_lia_meireles___o_chega_transformou_o_or_amento_d_8b8618ef_b6255c723586.jpg",
       "link": "https://omny.fm/shows/linhas-vermelhas/cec-lia-meireles-o-chega-transformou-o-or-amento-do-estado-numa-esp-cie-de-pai-natal",
       "externalId": "e428f62c-1a3a-4b71-b97c-b524015cb38f",
@@ -3286,7 +3286,7 @@
         "resolvedAuthor": "Linhas Vermelhas",
         "sourcePublishedAt": "2026-12-19T10:00:00Z",
         "sourceDescription": "Entre cartas de renúncia, uma expulsão sem contraditório e a saída de Bruno Nunes, o Chega vive uma semana difícil, agravada pela ausência de André Ventura, a aguardar uma intervenção cirúrgica.",
-        "editorialDescription": "Análise sobre a semana do partido, com renúncias, expulsão sem contraditório e saída de um dirigente, enquanto o líder falta por cirurgia.",
+        "editorialDescription": "Análise sobre as cartas de renúncia e a saída de Bruno Nunes, que marcam uma semana difícil ao Chega com André Ventura ausente.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "1a62d4e0d35dd7349b08977ef6b768f6b8d7c3387e66c01a8e11a480e1369212",
         "editorialDescriptionProvider": "groq"
@@ -3319,6 +3319,51 @@
         "resolvedAuthor": "Aaron Sorkin",
         "sourceDescription": "The Trial of the Chicago 7 (bra/prt: Os 7 de Chicago) é um filme americano de 2020, do gênero drama biográfico, escrito e dirigido por Aaron Sorkin. O longa-metragem é baseado no caso real do julgamento dos sete de Chicago, um grupo de ativistas e manifestantes acusado pelo governo estadunidense de conspiração e incitação a revolta durante protestos…",
         "editorialDescription": "Drama judicial sobre protesto, repressão e justiça política nos Estados Unidos."
+      }
+    },
+    {
+      "id": "rss_highlight_35b9537b993674ef",
+      "type": "highlight",
+      "category": "Destaque",
+      "title": "Jornalista CMTV detido: desobediência ou exagero da PJ?",
+      "authorOrMeta": "Paulo Ferreira, Carla Jorge de Carvalho",
+      "description": "Nuno Domingues, presidente da associação sindical da PJ, aponta a desobediência do repórter, enquanto o advogado Rogério Alves critica o exagero na algemagem e apreensão do material.",
+      "imageUrl": "/covers/highlight_jornalista_cmtv_detido__desobedi_ncia_ou_exagero_d_d14baf2c_89b9d0b27ec8.jpg",
+      "link": "https://observador.pt/programas/explicador/jornalista-cmtv-detido-desobediencia-ou-exagero-da-pj/",
+      "externalId": "article:url:35b9537b993674ef65502624",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-21T10:29:23Z",
+      "expiryDate": "2027-01-20T10:29:23Z",
+      "createdAt": "2026-12-21T12:02:16.039772Z",
+      "status": "queue",
+      "sourceHint": "trusted-rss",
+      "_discovery": {
+        "kind": "rss-highlight",
+        "feedUrl": "https://observador.pt/feed/",
+        "guid": "https://observador.pt/programas/explicador/jornalista-cmtv-detido-desobediencia-ou-exagero-da-pj/",
+        "imageUrl": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2019/09/24112758/770-podcast-explicador.png",
+        "categories": [
+          "Rádio Observador",
+          "Observador",
+          "Jornalismo",
+          "Media",
+          "Sociedade",
+          "Polícia Judiciária",
+          "Justiça"
+        ]
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "news:observador.pt",
+        "entityId": "article:url:35b9537b993674ef65502624",
+        "score": 1.0,
+        "coverHash": "69c715f18493dcc1891421583943a6c5757852d8ee50bc571632df21649d17ae",
+        "verifiedAt": "2026-12-21T12:02:16.322952Z",
+        "resolvedTitle": "Jornalista CMTV detido: desobediência ou exagero da PJ?",
+        "resolvedAuthor": "Paulo Ferreira, Carla Jorge de Carvalho",
+        "sourcePublishedAt": "2026-12-21T10:29:23Z",
+        "sourceDescription": "Nuno Domingues, presidente da associação sindical da PJ, aponta a desobediência do repórter, enquanto o advogado Rogério Alves critica o exagero na algemagem e apreensão do material."
       }
     },
     {
@@ -3370,7 +3415,7 @@
       "category": "Podcast",
       "title": "Rally DaCarlos",
       "authorOrMeta": "Conteúdo do Batáguas",
-      "description": "Análise sobre uma corrida solidária na pista Moniz Pereira, com participantes disfarçados de Carlos e receitas para a Acreditar.",
+      "description": "Diogo Batáguas junta Carlos e disfarçados de Carlos numa corrida solidária na pista Moniz Pereira, com receitas para a Acreditar.",
       "imageUrl": "/covers/podcast_rally_dacarlos_573143be_540608977bcf.jpg",
       "link": "https://www.youtube.com/watch?v=3B4xc3BfW-o",
       "externalId": "https://www.youtube.com/watch?v=3B4xc3BfW-o",
@@ -3400,7 +3445,11 @@
         "resolvedTitle": "Rally DaCarlos",
         "resolvedAuthor": "Conteúdo do Batáguas",
         "sourcePublishedAt": "2026-12-22T19:06:32Z",
-        "sourceDescription": "Análise sobre uma corrida solidária na pista Moniz Pereira, com participantes disfarçados de Carlos e receitas para a Acreditar."
+        "sourceDescription": "Análise sobre receitas que retornam ao projeto Acreditar e agradecimento ao Standvirtual.",
+        "editorialDescription": "Diogo Batáguas junta Carlos e disfarçados de Carlos numa corrida solidária na pista Moniz Pereira, com receitas para a Acreditar.",
+        "editorialDescriptionVersion": 1,
+        "editorialSourceHash": "e9073ec826e5c65e71f87ebd5598ea31f93af84afca1740978e2aa4796647646",
+        "editorialDescriptionProvider": "kept"
       }
     },
     {
@@ -3615,50 +3664,6 @@
         "resolvedAuthor": "observador.pt",
         "sourcePublishedAt": "2026-12-26T00:25:45Z",
         "sourceDescription": "Os arguidos poderosos podem ficar descansados com a reforma da Justiça engendrada por este Governo: em Portugal, mesmo quando alguma coisa muda, fica sempre tudo na mesma."
-      }
-    },
-    {
-      "id": "rss_highlight_3118713b8188b765",
-      "type": "highlight",
-      "category": "Destaque",
-      "title": "Espanha começou a \"expulsar os invasores\" após as eleições?",
-      "authorOrMeta": "observador.pt",
-      "description": "Publicações alegam que imigrantes começaram a ser expulsos do país, depois da vitória dos partidos de direita nas eleições gerais do final de novembro. Mas é falso.",
-      "imageUrl": "/covers/highlight_espanha_come_ou_a__expulsar_os_invasores__ap_s_as__73454520_76fedf1fcd68.jpg",
-      "link": "https://observador.pt/factchecks/fact-check-espanha-comecou-a-expulsar-os-invasores-depois-da-vitoria-dos-partidos-de-direita-nas-eleicoes/",
-      "externalId": "article:url:3118713b8188b7659be71f57",
-      "priority": 4,
-      "sourcePublishedAt": "2026-12-26T18:07:46Z",
-      "expiryDate": "2027-01-25T18:07:46Z",
-      "createdAt": "2026-12-26T19:50:14.040582Z",
-      "status": "queue",
-      "sourceHint": "trusted-rss",
-      "_discovery": {
-        "kind": "rss-highlight",
-        "feedUrl": "https://observador.pt/feed/",
-        "guid": "https://observador.pt/factchecks/fact-check-espanha-comecou-a-expulsar-os-invasores-depois-da-vitoria-dos-partidos-de-direita-nas-eleicoes/",
-        "imageUrl": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2020/01/09142359/fact_check-errado.png",
-        "categories": [
-          "Fact Check",
-          "Observador",
-          "Espanha",
-          "Europa",
-          "Mundo",
-          "Imigração"
-        ]
-      },
-      "resolutionStatus": "verified",
-      "verification": {
-        "status": "verified",
-        "source": "news-rss:observador.pt",
-        "entityId": "article:url:3118713b8188b7659be71f57",
-        "score": 1.0,
-        "coverHash": "33064a55d3fc33e4be7412acbe83679e52947471be506974c7185f650bc315e8",
-        "verifiedAt": "2026-12-26T19:50:14.181543Z",
-        "resolvedTitle": "Espanha começou a \"expulsar os invasores\" após as eleições?",
-        "resolvedAuthor": "observador.pt",
-        "sourcePublishedAt": "2026-12-26T18:07:46Z",
-        "sourceDescription": "Publicações alegam que imigrantes começaram a ser expulsos do país, depois da vitória dos partidos de direita nas eleições gerais do final de novembro. Mas é falso."
       }
     }
   ],
