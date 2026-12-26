@@ -3255,7 +3255,7 @@
       "title": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie de Pai Natal”",
       "editorialTitle": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie",
       "authorOrMeta": "Linhas Vermelhas",
-      "description": "Análise sobre os temas e questões de cecília meireles: “o chega transformou o orçamento do estado numa espécie de pai natal.",
+      "description": "Análise sobre cartas de renúncia, expulsão sem contraditório e saída de Bruno Nunes, agravando a semana difícil do Chega.",
       "imageUrl": "/covers/podcast_cec_lia_meireles___o_chega_transformou_o_or_amento_d_8b8618ef_b6255c723586.jpg",
       "link": "https://omny.fm/shows/linhas-vermelhas/cec-lia-meireles-o-chega-transformou-o-or-amento-do-estado-numa-esp-cie-de-pai-natal",
       "externalId": "e428f62c-1a3a-4b71-b97c-b524015cb38f",
@@ -3286,10 +3286,10 @@
         "resolvedAuthor": "Linhas Vermelhas",
         "sourcePublishedAt": "2026-12-19T10:00:00Z",
         "sourceDescription": "Entre cartas de renúncia, uma expulsão sem contraditório e a saída de Bruno Nunes, o Chega vive uma semana difícil, agravada pela ausência de André Ventura, a aguardar uma intervenção cirúrgica.",
-        "editorialDescription": "Análise sobre os temas e questões de cecília meireles: “o chega transformou o orçamento do estado numa espécie de pai natal.",
+        "editorialDescription": "Análise sobre cartas de renúncia, expulsão sem contraditório e saída de Bruno Nunes, agravando a semana difícil do Chega.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "1a62d4e0d35dd7349b08977ef6b768f6b8d7c3387e66c01a8e11a480e1369212",
-        "editorialDescriptionProvider": "extractive"
+        "editorialDescriptionProvider": "groq"
       }
     },
     {
@@ -3445,11 +3445,7 @@
         "resolvedTitle": "Rally DaCarlos",
         "resolvedAuthor": "Conteúdo do Batáguas",
         "sourcePublishedAt": "2026-12-22T19:06:32Z",
-        "sourceDescription": "Análise sobre receitas que retornam ao projeto Acreditar e agradecimento ao Standvirtual.",
-        "editorialDescription": "Análise sobre receitas que retornam ao projeto Acreditar e agradecimento ao Standvirtual.",
-        "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "e9073ec826e5c65e71f87ebd5598ea31f93af84afca1740978e2aa4796647646",
-        "editorialDescriptionProvider": "kept"
+        "sourceDescription": "Análise sobre receitas que retornam ao projeto Acreditar e agradecimento ao Standvirtual."
       }
     },
     {
@@ -3589,7 +3585,7 @@
       "type": "highlight",
       "category": "Destaque",
       "title": "Aqui podia morar gente, mas o Estado não deixa",
-      "authorOrMeta": "observador.pt",
+      "authorOrMeta": "Telmo Azevedo Fernandes",
       "description": "Que importa que determinadas exigências construtivas tornem uma habitação incomportável para uma família, desde que o legislador se possa congratular por ter elevados padrões de habitabilidade?",
       "imageUrl": "/covers/highlight_aqui_podia_morar_gente__mas_o_estado_n_o_deixa_6b317ca2_bc8feac1ad66.jpg",
       "link": "https://observador.pt/opiniao/aqui-podia-morar-gente-mas-o-estado-nao-deixa/",
@@ -3614,13 +3610,13 @@
       "resolutionStatus": "verified",
       "verification": {
         "status": "verified",
-        "source": "news-rss:observador.pt",
+        "source": "news:observador.pt",
         "entityId": "article:url:d67e92b5c7ab17cc77657611",
         "score": 1.0,
         "coverHash": "cf610227d99329d500167a86134512033238f0b95ccb2d7461b36f6681d4eb82",
         "verifiedAt": "2026-12-25T11:40:49.031751Z",
         "resolvedTitle": "Aqui podia morar gente, mas o Estado não deixa",
-        "resolvedAuthor": "observador.pt",
+        "resolvedAuthor": "Telmo Azevedo Fernandes",
         "sourcePublishedAt": "2026-12-25T00:20:26Z",
         "sourceDescription": "Que importa que determinadas exigências construtivas tornem uma habitação incomportável para uma família, desde que o legislador se possa congratular por ter elevados padrões de habitabilidade?"
       }
