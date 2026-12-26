@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "draft_id": "draft_2deaee1304d914201bd0",
-  "content_hash": "2deaee1304d914201bd07c0bc4e8eb25333ed8c88105ef482543a8565c74eaf4",
+  "draft_id": "draft_8138abe8476e168d5d08",
+  "content_hash": "8138abe8476e168d5d08cc2a5c57c0cf8346062c9c92e33d8dfe6b8a48a8b27b",
   "post_type": "sunday_standard",
-  "created_at": "2026-12-26T17:43:37.167873+00:00",
+  "created_at": "2026-12-26T17:49:31.930940+00:00",
   "is_test": false,
-  "post_sha256": "f4a8fb6d5647ebdbee9a3daad4578ede7d892bc8d3c7c6877998a1589d6b862c",
-  "caption_sha256": "015600b7ec660986cbbe8e2c13ad224c5b3cf8f4d263e3c111720d05f764d9db",
+  "post_sha256": "e43ef79fd33cc84adc4fa3d7fd3a59bfc4422fa53ede05e39eb774045e676082",
+  "caption_sha256": "abf8cdf300347d72230c531692e680c45f346a46675d470e44d0934f50310065",
   "approval": {
     "approved": false
   },
@@ -45,7 +45,7 @@
     "category": "Podcast",
     "title": "Rally DaCarlos",
     "authorOrMeta": "Conteúdo do Batáguas",
-    "description": "Análise sobre receitas que retornam ao projeto Acreditar e agradecimento ao Standvirtual.",
+    "description": "Diogo Batáguas junta Carlos e disfarçados de Carlos numa corrida solidária na pista Moniz Pereira, com receitas para a Acreditar.",
     "imageUrl": "/covers/podcast_rally_dacarlos_573143be_540608977bcf.jpg",
     "link": "https://www.youtube.com/watch?v=3B4xc3BfW-o",
     "externalId": "https://www.youtube.com/watch?v=3B4xc3BfW-o",
@@ -75,7 +75,8 @@
       "resolvedTitle": "Rally DaCarlos",
       "resolvedAuthor": "Conteúdo do Batáguas",
       "sourcePublishedAt": "2026-12-22T19:06:32Z",
-      "sourceDescription": "Análise sobre receitas que retornam ao projeto Acreditar e agradecimento ao Standvirtual."
+      "sourceDescription": "Análise sobre receitas que retornam ao projeto Acreditar e agradecimento ao Standvirtual.",
+      "editorialDescription": "Diogo Batáguas junta Carlos e disfarçados de Carlos numa corrida solidária na pista Moniz Pereira, com receitas para a Acreditar."
     }
   },
   "q3": {
@@ -147,5 +148,6 @@
       "sourcePublishedAt": "2026-12-26T00:25:45Z",
       "sourceDescription": "Os arguidos poderosos podem ficar descansados com a reforma da Justiça engendrada por este Governo: em Portugal, mesmo quando alguma coisa muda, fica sempre tudo na mesma."
     }
-  }
+  },
+  "review_request_id": "89ac210cc19f4deabf55bc7c313efe8a"
 }
