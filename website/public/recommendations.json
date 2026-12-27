@@ -3197,7 +3197,7 @@
       "title": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie de Pai Natal”",
       "editorialTitle": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie",
       "authorOrMeta": "Linhas Vermelhas",
-      "description": "Análise sobre renúncias, expulsão sem contraditório e saída de um dirigente, deixando o partido semana com o líder ausente por cirurgia.",
+      "description": "Análise sobre os temas e questões de cecília meireles: “o chega transformou o orçamento do estado numa espécie de pai natal.",
       "imageUrl": "/covers/podcast_cec_lia_meireles___o_chega_transformou_o_or_amento_d_8b8618ef_b6255c723586.jpg",
       "link": "https://omny.fm/shows/linhas-vermelhas/cec-lia-meireles-o-chega-transformou-o-or-amento-do-estado-numa-esp-cie-de-pai-natal",
       "externalId": "e428f62c-1a3a-4b71-b97c-b524015cb38f",
@@ -3228,10 +3228,10 @@
         "resolvedAuthor": "Linhas Vermelhas",
         "sourcePublishedAt": "2026-12-19T10:00:00Z",
         "sourceDescription": "Entre cartas de renúncia, uma expulsão sem contraditório e a saída de Bruno Nunes, o Chega vive uma semana difícil, agravada pela ausência de André Ventura, a aguardar uma intervenção cirúrgica.",
-        "editorialDescription": "Análise sobre renúncias, expulsão sem contraditório e saída de um dirigente, deixando o partido semana com o líder ausente por cirurgia.",
+        "editorialDescription": "Análise sobre os temas e questões de cecília meireles: “o chega transformou o orçamento do estado numa espécie de pai natal.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "1a62d4e0d35dd7349b08977ef6b768f6b8d7c3387e66c01a8e11a480e1369212",
-        "editorialDescriptionProvider": "groq"
+        "editorialDescriptionProvider": "extractive"
       }
     },
     {
@@ -3532,7 +3532,7 @@
       "title": "As entrevistas mais ouvidas de 2026, com Lua Afonso: “Quando eu era mais nova idolatrava o Ricardo Araújo Pereira. Depois cresci”",
       "editorialTitle": "As entrevistas mais ouvidas de 2026",
       "authorOrMeta": "Isto É Gozar Com Quem Trabalha",
-      "description": "Análise sobre os temas e questões de as entrevistas mais ouvidas de 2026.",
+      "description": "Análise sobre os temas e questões de as entrevistas mais ouvidas de 2026, com lua afonso: “quando eu era mais nova idolatrava o ricardo.",
       "imageUrl": "/covers/podcast_as_entrevistas_mais_ouvidas_de_2026__com_lua_afonso__cee9740e_169cf3db4a7b.jpg",
       "link": "https://omny.fm/shows/isto-e-gozar-com-quem-trabalha/as-entrevistas-mais-ouvidas-em-2026-com-lua-quando-eu-era-mais-nova-idolatrava-o-ricardo-ara-jo-pereira-depois-cresci",
       "externalId": "75d7ff55-f984-4ff4-b14f-b51b015d3dc4",
@@ -3563,9 +3563,9 @@
         "resolvedAuthor": "Isto É Gozar Com Quem Trabalha",
         "sourcePublishedAt": "2026-12-27T06:00:00Z",
         "sourceDescription": "Aos 18 anos, Lua Afonso tirava 20 a tudo, colecionava prémios, era bicampeã nacional juvenil de trail running e ia representar a Europa numa competição na NASA. A convidada de uma das entrevistas mais ouvidas de 2026 foi uma referência no discurso do 25 de Abril do presidente da Assembleia da República, José Pedro Aguiar-Branco.",
-        "editorialDescription": "Análise sobre os temas e questões de as entrevistas mais ouvidas de 2026.",
+        "editorialDescription": "Análise sobre os temas e questões de as entrevistas mais ouvidas de 2026, com lua afonso: “quando eu era mais nova idolatrava o ricardo.",
         "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "c63fe92c10c3efd8dc5c66d1b1ec8f5e94dad4e8fb3b3a42601ebf1a75060e76",
+        "editorialSourceHash": "2d7124e79ba895a9db4b79d25ee705d924c43b3beabde591bfd6da1f6ac56ab4",
         "editorialDescriptionProvider": "extractive"
       }
     },
@@ -3576,7 +3576,7 @@
       "title": "Como dar voz a quem ainda não vota. Oiça aqui o último episódio de “Fazer a Democracia Nossa”",
       "editorialTitle": "Como dar voz a quem ainda não vota. Oiça aqui o último episódio de “Fazer",
       "authorOrMeta": "Expresso da Meia-Noite",
-      "description": "Análise sobre a crise de confiança, a dificuldade dos partidos em renovar‑se e o debate entre mudança interna ou pressão civil.",
+      "description": "Análise sobre será possível transformar o sistema político por dentro ou será necessária uma maior pressão da sociedade civil?",
       "imageUrl": "/covers/podcast_como_dar_voz_a_quem_ainda_n_o_vota__oi_a_aqui_o__lti_28d82c32_75e5f6c92a94.jpg",
       "link": "https://omny.fm/shows/fazer-a-democracia-nossa-fundacao-calouste-gulbenkian-expresso/como-dar-voz-a-quem-ainda-n-o-vota",
       "externalId": "0ae43057-1c01-4775-bc1b-b51500d227c0",
@@ -3607,10 +3607,10 @@
         "resolvedAuthor": "Expresso da Meia-Noite",
         "sourcePublishedAt": "2026-12-23T06:00:00Z",
         "sourceDescription": "A democracia enfrenta uma crise de confiança, os partidos têm dificuldade em renovar-se e muitos cidadãos sentem que a sua voz não chega aos centros de decisão. Mas será possível transformar o sistema político por dentro ou será necessária uma maior pressão da sociedade civil?",
-        "editorialDescription": "Análise sobre a crise de confiança, a dificuldade dos partidos em renovar‑se e o debate entre mudança interna ou pressão civil.",
+        "editorialDescription": "Análise sobre será possível transformar o sistema político por dentro ou será necessária uma maior pressão da sociedade civil?",
         "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "ba89c83643098fca4af263b15aa4dbcc06d02cce9cc5e6e799f0c656880b19b9",
-        "editorialDescriptionProvider": "groq"
+        "editorialSourceHash": "206389fdea6a4c941df47454d7f1671bb8539b1bab17d363d2e3837ad507c269",
+        "editorialDescriptionProvider": "extractive"
       }
     },
     {
@@ -3641,6 +3641,46 @@
         "sourceDescription": "JFK (br JFK - A Pergunta Que Não Quer Calar; pt JFK) é um filme franco-estadunidense de 1991, do gênero drama histórico, dirigido por Oliver Stone e com roteiro baseado nos livros Crossfire: The Plot That Killed Kennedy, de Jim Marrs, e On the Trail of the Assasins, de Jim Garrison, sobre o assassinato do presidente John Kennedy.",
         "editorialDescription": "Thriller sobre o assassinato de Kennedy, teorias da conspiração e desconfiança institucional."
       }
+    },
+    {
+      "id": "rss_highlight_9fc2024c5c31ba76",
+      "type": "highlight",
+      "category": "Destaque",
+      "title": "Despromoção ao Championship mergulharia o Manchester United num \"abismo\" financeiro",
+      "authorOrMeta": "www.rtp.pt",
+      "description": "A eventual descida do Manchester United ao segundo escalão do futebol inglês provocaria um verdadeiro terramoto nas contas de Old Trafford, com perdas superiores a 400 milhões de euros em receitas comerciais, de transmissão televisiva e de bilheteira. Os dados constam numa análise aprofundada publicada pelo jornal britânico Daily Mail.",
+      "imageUrl": "/covers/highlight_despromo__o_ao_championship_mergulharia_o_manchest_adaa58d6_a1543b7eb73e.jpg",
+      "link": "https://www.rtp.pt/noticias/futebol-internacional/despromocao-ao-championship-mergulharia-o-manchester-united-num-abismo-financeiro_d1787925",
+      "externalId": "article:url:9fc2024c5c31ba76699c4a11",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-27T16:00:26Z",
+      "expiryDate": "2027-01-26T16:00:26Z",
+      "createdAt": "2026-12-27T18:09:27.871231Z",
+      "status": "queue",
+      "sourceHint": "trusted-rss",
+      "_discovery": {
+        "kind": "rss-highlight",
+        "feedUrl": "https://www.rtp.pt/noticias/rss",
+        "guid": "https://www.rtp.pt/noticias/futebol-internacional/despromocao-ao-championship-mergulharia-o-manchester-united-num-abismo-financeiro_d1787925",
+        "imageUrl": "https://cdn-images.rtp.pt/icm/noticias/images/8e/8e14041ee55b91f2decb655a38f8bad4.JPG?w=350&q=50&auto=format",
+        "categories": [
+          "Futebol Internacional"
+        ]
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "news-rss:www.rtp.pt",
+        "entityId": "article:url:9fc2024c5c31ba76699c4a11",
+        "score": 1.0,
+        "coverHash": "d33d97055c2a8ed0be6349091a350fbe328bb9216b8718364b65112dbb372f75",
+        "verifiedAt": "2026-12-27T18:09:28.599276Z",
+        "resolvedTitle": "Despromoção ao Championship mergulharia o Manchester United num \"abismo\" financeiro",
+        "resolvedAuthor": "www.rtp.pt",
+        "sourcePublishedAt": "2026-12-27T16:00:26Z",
+        "sourceDescription": "A eventual descida do Manchester United ao segundo escalão do futebol inglês provocaria um verdadeiro terramoto nas contas de Old Trafford, com perdas superiores a 400 milhões de euros em receitas comerciais, de transmissão televisiva e de bilheteira. Os dados constam numa análise aprofundada publicada pelo jornal britânico Daily Mail."
+      },
+      "editorialTitle": "Despromoção ao Championship mergulharia o Manchester United num"
     }
   ],
   "history": [
@@ -7395,7 +7435,7 @@
       "movie": 4,
       "nostalgia": 4,
       "investigation": 0,
-      "highlight": 3
+      "highlight": 4
     },
     "missingSlots": [],
     "fallbackRequired": false
