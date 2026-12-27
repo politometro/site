@@ -3197,7 +3197,7 @@
       "title": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie de Pai Natal”",
       "editorialTitle": "Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie",
       "authorOrMeta": "Linhas Vermelhas",
-      "description": "Análise sobre as cartas de renúncia e a saída de Bruno Nunes, que marcam uma semana difícil ao Chega com André Ventura ausente.",
+      "description": "Análise sobre renúncias, expulsão sem contraditório e saída de um dirigente, deixando o partido semana com o líder ausente por cirurgia.",
       "imageUrl": "/covers/podcast_cec_lia_meireles___o_chega_transformou_o_or_amento_d_8b8618ef_b6255c723586.jpg",
       "link": "https://omny.fm/shows/linhas-vermelhas/cec-lia-meireles-o-chega-transformou-o-or-amento-do-estado-numa-esp-cie-de-pai-natal",
       "externalId": "e428f62c-1a3a-4b71-b97c-b524015cb38f",
@@ -3228,7 +3228,7 @@
         "resolvedAuthor": "Linhas Vermelhas",
         "sourcePublishedAt": "2026-12-19T10:00:00Z",
         "sourceDescription": "Entre cartas de renúncia, uma expulsão sem contraditório e a saída de Bruno Nunes, o Chega vive uma semana difícil, agravada pela ausência de André Ventura, a aguardar uma intervenção cirúrgica.",
-        "editorialDescription": "Análise sobre as cartas de renúncia e a saída de Bruno Nunes, que marcam uma semana difícil ao Chega com André Ventura ausente.",
+        "editorialDescription": "Análise sobre renúncias, expulsão sem contraditório e saída de um dirigente, deixando o partido semana com o líder ausente por cirurgia.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "1a62d4e0d35dd7349b08977ef6b768f6b8d7c3387e66c01a8e11a480e1369212",
         "editorialDescriptionProvider": "groq"
@@ -3456,7 +3456,7 @@
       "sourcePublishedAt": "2026-12-25T06:00:00Z",
       "expiryDate": "2026-12-28T06:00:00Z",
       "createdAt": "2026-12-25T11:40:29.151241Z",
-      "status": "queue",
+      "status": "invalid",
       "sourceHint": "podcast-rss",
       "_discovery": {
         "kind": "rss",
@@ -3465,7 +3465,7 @@
         "imageUrl": "https://www.omnycontent.com/d/playlist/b04d3ae5-22c4-41b6-b20a-aa54000ba759/3a990b77-dc2e-4da3-bbda-ade8010d59b4/d7eefb28-832c-4a1f-bf41-ade8010f756f/image.jpg?t=1784887028&size=Large",
         "show": "Fora do Baralho"
       },
-      "resolutionStatus": "verified",
+      "resolutionStatus": "rejected",
       "verification": {
         "status": "verified",
         "source": "podcast-rss",
@@ -3481,7 +3481,8 @@
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "a8cf06fd6b24033e40e57e54f1cc2cbb830c194be4e4bbf82afbd819488d9711",
         "editorialDescriptionProvider": "kept"
-      }
+      },
+      "validationError": "CONTENT_TOO_CLOSE_TO_EXPIRY [2026: ano feio e deprimente serviu de travão ao Chega?]: Conteúdo expira em 2026-12-28T06:00:00Z; são necessárias pelo menos 24 horas para revisão e publicação."
     },
     {
       "id": "rss_highlight_d67e92b5c7ab17cc",
@@ -3522,6 +3523,123 @@
         "resolvedAuthor": "Telmo Azevedo Fernandes",
         "sourcePublishedAt": "2026-12-25T00:20:26Z",
         "sourceDescription": "Que importa que determinadas exigências construtivas tornem uma habitação incomportável para uma família, desde que o legislador se possa congratular por ter elevados padrões de habitabilidade?"
+      }
+    },
+    {
+      "id": "rss_podcast_169cf3db4a7b5890",
+      "type": "podcast",
+      "category": "Podcast",
+      "title": "As entrevistas mais ouvidas de 2026, com Lua Afonso: “Quando eu era mais nova idolatrava o Ricardo Araújo Pereira. Depois cresci”",
+      "editorialTitle": "As entrevistas mais ouvidas de 2026",
+      "authorOrMeta": "Isto É Gozar Com Quem Trabalha",
+      "description": "Análise sobre os temas e questões de as entrevistas mais ouvidas de 2026.",
+      "imageUrl": "/covers/podcast_as_entrevistas_mais_ouvidas_de_2026__com_lua_afonso__cee9740e_169cf3db4a7b.jpg",
+      "link": "https://omny.fm/shows/isto-e-gozar-com-quem-trabalha/as-entrevistas-mais-ouvidas-em-2026-com-lua-quando-eu-era-mais-nova-idolatrava-o-ricardo-ara-jo-pereira-depois-cresci",
+      "externalId": "75d7ff55-f984-4ff4-b14f-b51b015d3dc4",
+      "sourceSeriesId": "1585178009",
+      "sourceSeriesTitle": "Isto É Gozar Com Quem Trabalha",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-27T06:00:00Z",
+      "expiryDate": "2027-01-06T06:00:00Z",
+      "createdAt": "2026-12-27T11:17:30.738890Z",
+      "status": "queue",
+      "sourceHint": "podcast-rss",
+      "_discovery": {
+        "kind": "rss",
+        "feedUrl": "https://www.omnycontent.com/d/playlist/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/de7dcae9-8f2f-4f0e-8f0e-ad9e00e05421/a1d39605-c175-436c-8fc2-ad9e00e3c54b/podcast.rss",
+        "guid": "75d7ff55-f984-4ff4-b14f-b51b015d3dc4",
+        "imageUrl": "https://www.omnycontent.com/d/clips/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/de7dcae9-8f2f-4f0e-8f0e-ad9e00e05421/75d7ff55-f984-4ff4-b14f-b51b015d3dc4/image.jpg?t=1796851763&size=Large",
+        "show": "Isto É Gozar Com Quem Trabalha"
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "podcast-rss",
+        "entityId": "75d7ff55-f984-4ff4-b14f-b51b015d3dc4",
+        "score": 1.0,
+        "coverHash": "148ffc9cd600da84cd4d9ecc1a09c15530da1929f7a4155861caedfc96c6bb41",
+        "verifiedAt": "2026-12-27T11:17:33.727576Z",
+        "resolvedTitle": "As entrevistas mais ouvidas de 2026, com Lua Afonso: “Quando eu era mais nova idolatrava o Ricardo Araújo Pereira. Depois cresci”",
+        "resolvedAuthor": "Isto É Gozar Com Quem Trabalha",
+        "sourcePublishedAt": "2026-12-27T06:00:00Z",
+        "sourceDescription": "Aos 18 anos, Lua Afonso tirava 20 a tudo, colecionava prémios, era bicampeã nacional juvenil de trail running e ia representar a Europa numa competição na NASA. A convidada de uma das entrevistas mais ouvidas de 2026 foi uma referência no discurso do 25 de Abril do presidente da Assembleia da República, José Pedro Aguiar-Branco.",
+        "editorialDescription": "Análise sobre os temas e questões de as entrevistas mais ouvidas de 2026.",
+        "editorialDescriptionVersion": 1,
+        "editorialSourceHash": "c63fe92c10c3efd8dc5c66d1b1ec8f5e94dad4e8fb3b3a42601ebf1a75060e76",
+        "editorialDescriptionProvider": "extractive"
+      }
+    },
+    {
+      "id": "rss_podcast_75e5f6c92a942994",
+      "type": "podcast",
+      "category": "Podcast",
+      "title": "Como dar voz a quem ainda não vota. Oiça aqui o último episódio de “Fazer a Democracia Nossa”",
+      "editorialTitle": "Como dar voz a quem ainda não vota. Oiça aqui o último episódio de “Fazer",
+      "authorOrMeta": "Expresso da Meia-Noite",
+      "description": "Análise sobre a crise de confiança, a dificuldade dos partidos em renovar‑se e o debate entre mudança interna ou pressão civil.",
+      "imageUrl": "/covers/podcast_como_dar_voz_a_quem_ainda_n_o_vota__oi_a_aqui_o__lti_28d82c32_75e5f6c92a94.jpg",
+      "link": "https://omny.fm/shows/fazer-a-democracia-nossa-fundacao-calouste-gulbenkian-expresso/como-dar-voz-a-quem-ainda-n-o-vota",
+      "externalId": "0ae43057-1c01-4775-bc1b-b51500d227c0",
+      "sourceSeriesId": "1441662761",
+      "sourceSeriesTitle": "Expresso da Meia-Noite",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-23T06:00:00Z",
+      "expiryDate": "2027-01-02T06:00:00Z",
+      "createdAt": "2026-12-27T11:17:31.965201Z",
+      "status": "queue",
+      "sourceHint": "podcast-rss",
+      "_discovery": {
+        "kind": "rss",
+        "feedUrl": "https://www.omnycontent.com/d/playlist/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/b8c478d4-5e31-4e6d-9792-ad8e0107088b/5b3d16e1-d137-458f-a63d-ad8e01070899/podcast.rss",
+        "guid": "0ae43057-1c01-4775-bc1b-b51500d227c0",
+        "imageUrl": "https://www.omnycontent.com/d/clips/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/d7b0db93-7429-4840-b997-b4f100ec5e72/0ae43057-1c01-4775-bc1b-b51500d227c0/image.jpg?t=1796829101&size=Large",
+        "show": "Expresso da Meia-Noite"
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "podcast-rss",
+        "entityId": "0ae43057-1c01-4775-bc1b-b51500d227c0",
+        "score": 1.0,
+        "coverHash": "7e689d7fe456d015677736f08a0aed534568ba539f360425cd671734a8544fe3",
+        "verifiedAt": "2026-12-23T11:40:17.937661Z",
+        "resolvedTitle": "Como dar voz a quem ainda não vota. Oiça aqui o último episódio de “Fazer a Democracia Nossa”",
+        "resolvedAuthor": "Expresso da Meia-Noite",
+        "sourcePublishedAt": "2026-12-23T06:00:00Z",
+        "sourceDescription": "A democracia enfrenta uma crise de confiança, os partidos têm dificuldade em renovar-se e muitos cidadãos sentem que a sua voz não chega aos centros de decisão. Mas será possível transformar o sistema político por dentro ou será necessária uma maior pressão da sociedade civil?",
+        "editorialDescription": "Análise sobre a crise de confiança, a dificuldade dos partidos em renovar‑se e o debate entre mudança interna ou pressão civil.",
+        "editorialDescriptionVersion": 1,
+        "editorialSourceHash": "ba89c83643098fca4af263b15aa4dbcc06d02cce9cc5e6e799f0c656880b19b9",
+        "editorialDescriptionProvider": "groq"
+      }
+    },
+    {
+      "id": "ai_movie_f60005006df2464c",
+      "type": "movie",
+      "category": "Filme",
+      "title": "JFK",
+      "authorOrMeta": "Oliver Stone",
+      "description": "Thriller sobre o assassinato de Kennedy, teorias da conspiração e desconfiança institucional.",
+      "imageUrl": "/covers/movie_jfk_f26d93e8_c65284b5fefe.jpg",
+      "link": "https://www.imdb.com/title/tt0102138/",
+      "priority": 3,
+      "expiryDate": null,
+      "createdAt": "2026-12-27T11:18:04.788102Z",
+      "status": "queue",
+      "sourceHint": "ai-catalogue-candidate",
+      "externalId": "imdb:tt0102138",
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "wikidata+imdb",
+        "entityId": "imdb:tt0102138",
+        "score": 1.0,
+        "coverHash": "c19ee7d4d54a5a36258d5c3ab677e1c3284396831e93a40038bdf4beae42adfe",
+        "verifiedAt": "2026-12-27T11:18:05.947341Z",
+        "resolvedTitle": "JFK",
+        "resolvedAuthor": "Oliver Stone",
+        "sourceDescription": "JFK (br JFK - A Pergunta Que Não Quer Calar; pt JFK) é um filme franco-estadunidense de 1991, do gênero drama histórico, dirigido por Oliver Stone e com roteiro baseado nos livros Crossfire: The Plot That Killed Kennedy, de Jim Marrs, e On the Trail of the Assasins, de Jim Garrison, sobre o assassinato do presidente John Kennedy.",
+        "editorialDescription": "Thriller sobre o assassinato de Kennedy, teorias da conspiração e desconfiança institucional."
       }
     }
   ],
@@ -7272,12 +7390,12 @@
   "readiness": {
     "postType": "sunday_standard",
     "strictCounts": {
-      "book": 3,
+      "book": 2,
       "podcast": 3,
       "movie": 4,
       "nostalgia": 4,
       "investigation": 0,
-      "highlight": 4
+      "highlight": 3
     },
     "missingSlots": [],
     "fallbackRequired": false

@@ -1,0 +1,21 @@
+{
+  "cacheVersion": 2,
+  "canonicalLink": "https://www.imdb.com/title/tt0102138/",
+  "coverHash": "c19ee7d4d54a5a36258d5c3ab677e1c3284396831e93a40038bdf4beae42adfe",
+  "coverSourceMime": "image/jpeg",
+  "coverSourceUrl": "https://m.media-amazon.com/images/M/MV5BMDhhZTc0MWUtZmVjOS00YTNkLTk0YzgtNTNlNzY5ZWU4MTMyXkEyXkFqcGc@._V1_.jpg",
+  "entityId": "imdb:tt0102138",
+  "expiryDate": null,
+  "height": 1500,
+  "isbn": "",
+  "resolvedAuthor": "Oliver Stone",
+  "resolvedTitle": "JFK",
+  "score": 1.0,
+  "source": "wikidata+imdb",
+  "sourcePublishedAt": "",
+  "title": "JFK",
+  "titleNormalized": "jfk",
+  "type": "movie",
+  "verifiedAt": "2026-12-27T11:18:05.947341Z",
+  "width": 1018
+}
