@@ -2893,10 +2893,10 @@
       "priority": 3,
       "expiryDate": null,
       "createdAt": "2026-12-06T13:45:07.736735Z",
-      "status": "queue",
+      "status": "invalid",
       "sourceHint": "ai-catalogue-candidate",
       "externalId": "imdb:tt6294822",
-      "resolutionStatus": "verified",
+      "resolutionStatus": "rejected",
       "verification": {
         "status": "verified",
         "source": "wikidata+imdb",
@@ -2908,7 +2908,8 @@
         "resolvedAuthor": "Steven Spielberg",
         "sourceDescription": "The Post é um filme estadunidense de 2017 dos gêneros drama biográfico e suspense, dirigido por Steven Spielberg e estrelado por Meryl Streep, Tom Hanks, Sarah Paulson, Bob Odenkirk, Tracy Letts, Bradley Whitford, Bruce Greenwood e Matthew Rhys. A trilha sonora foi composta por John Williams, em sua 28ª colaboração com Spielberg.",
         "editorialDescription": "Drama sobre liberdade de imprensa e a publicação dos Papéis do Pentágono."
-      }
+      },
+      "validationError": "WIKIDATA_IMDB_MISMATCH [The Post]: Wikidata não confirma o par título/IMDb/realizador."
     },
     {
       "id": "rss_highlight_9337cf91ef84d264",
@@ -3207,7 +3208,7 @@
       "sourcePublishedAt": "2026-12-19T10:00:00Z",
       "expiryDate": "2026-12-29T10:00:00Z",
       "createdAt": "2026-12-19T10:11:07.707937Z",
-      "status": "queue",
+      "status": "invalid",
       "sourceHint": "podcast-rss",
       "_discovery": {
         "kind": "rss",
@@ -3216,7 +3217,7 @@
         "imageUrl": "https://www.omnycontent.com/d/programs/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/cbf1aa6f-be1d-4658-b049-ade500bf0699/image.jpg?t=1749544672&size=Large",
         "show": "Linhas Vermelhas"
       },
-      "resolutionStatus": "verified",
+      "resolutionStatus": "rejected",
       "verification": {
         "status": "verified",
         "source": "podcast-rss",
@@ -3232,7 +3233,8 @@
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "1a62d4e0d35dd7349b08977ef6b768f6b8d7c3387e66c01a8e11a480e1369212",
         "editorialDescriptionProvider": "extractive"
-      }
+      },
+      "validationError": "CONTENT_TOO_CLOSE_TO_EXPIRY [Cecília Meireles: “O Chega transformou o Orçamento do Estado numa espécie de Pai Natal”]: Conteúdo expira em 2026-12-29T10:00:00Z; são necessárias pelo menos 24 horas para revisão e publicação."
     },
     {
       "id": "ai_movie_619f55eadb544503",
@@ -3261,51 +3263,6 @@
         "resolvedAuthor": "Aaron Sorkin",
         "sourceDescription": "The Trial of the Chicago 7 (bra/prt: Os 7 de Chicago) é um filme americano de 2020, do gênero drama biográfico, escrito e dirigido por Aaron Sorkin. O longa-metragem é baseado no caso real do julgamento dos sete de Chicago, um grupo de ativistas e manifestantes acusado pelo governo estadunidense de conspiração e incitação a revolta durante protestos…",
         "editorialDescription": "Drama judicial sobre protesto, repressão e justiça política nos Estados Unidos."
-      }
-    },
-    {
-      "id": "rss_highlight_35b9537b993674ef",
-      "type": "highlight",
-      "category": "Destaque",
-      "title": "Jornalista CMTV detido: desobediência ou exagero da PJ?",
-      "authorOrMeta": "Paulo Ferreira, Carla Jorge de Carvalho",
-      "description": "Nuno Domingues, presidente da associação sindical da PJ, aponta a desobediência do repórter, enquanto o advogado Rogério Alves critica o exagero na algemagem e apreensão do material.",
-      "imageUrl": "/covers/highlight_jornalista_cmtv_detido__desobedi_ncia_ou_exagero_d_d14baf2c_89b9d0b27ec8.jpg",
-      "link": "https://observador.pt/programas/explicador/jornalista-cmtv-detido-desobediencia-ou-exagero-da-pj/",
-      "externalId": "article:url:35b9537b993674ef65502624",
-      "priority": 4,
-      "sourcePublishedAt": "2026-12-21T10:29:23Z",
-      "expiryDate": "2027-01-20T10:29:23Z",
-      "createdAt": "2026-12-21T12:02:16.039772Z",
-      "status": "queue",
-      "sourceHint": "trusted-rss",
-      "_discovery": {
-        "kind": "rss-highlight",
-        "feedUrl": "https://observador.pt/feed/",
-        "guid": "https://observador.pt/programas/explicador/jornalista-cmtv-detido-desobediencia-ou-exagero-da-pj/",
-        "imageUrl": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2019/09/24112758/770-podcast-explicador.png",
-        "categories": [
-          "Rádio Observador",
-          "Observador",
-          "Jornalismo",
-          "Media",
-          "Sociedade",
-          "Polícia Judiciária",
-          "Justiça"
-        ]
-      },
-      "resolutionStatus": "verified",
-      "verification": {
-        "status": "verified",
-        "source": "news:observador.pt",
-        "entityId": "article:url:35b9537b993674ef65502624",
-        "score": 1.0,
-        "coverHash": "69c715f18493dcc1891421583943a6c5757852d8ee50bc571632df21649d17ae",
-        "verifiedAt": "2026-12-21T12:02:16.322952Z",
-        "resolvedTitle": "Jornalista CMTV detido: desobediência ou exagero da PJ?",
-        "resolvedAuthor": "Paulo Ferreira, Carla Jorge de Carvalho",
-        "sourcePublishedAt": "2026-12-21T10:29:23Z",
-        "sourceDescription": "Nuno Domingues, presidente da associação sindical da PJ, aponta a desobediência do repórter, enquanto o advogado Rogério Alves critica o exagero na algemagem e apreensão do material."
       }
     },
     {
@@ -3576,7 +3533,7 @@
       "title": "Como dar voz a quem ainda não vota. Oiça aqui o último episódio de “Fazer a Democracia Nossa”",
       "editorialTitle": "Como dar voz a quem ainda não vota. Oiça aqui o último episódio de “Fazer",
       "authorOrMeta": "Expresso da Meia-Noite",
-      "description": "Análise sobre será possível transformar o sistema político por dentro ou será necessária uma maior pressão da sociedade civil?",
+      "description": "Análise sobre a crise na democracia, a dificuldade dos partidos em renovar‑se e se a mudança deve vir de dentro ou da pressão civil.",
       "imageUrl": "/covers/podcast_como_dar_voz_a_quem_ainda_n_o_vota__oi_a_aqui_o__lti_28d82c32_75e5f6c92a94.jpg",
       "link": "https://omny.fm/shows/fazer-a-democracia-nossa-fundacao-calouste-gulbenkian-expresso/como-dar-voz-a-quem-ainda-n-o-vota",
       "externalId": "0ae43057-1c01-4775-bc1b-b51500d227c0",
@@ -3607,10 +3564,10 @@
         "resolvedAuthor": "Expresso da Meia-Noite",
         "sourcePublishedAt": "2026-12-23T06:00:00Z",
         "sourceDescription": "A democracia enfrenta uma crise de confiança, os partidos têm dificuldade em renovar-se e muitos cidadãos sentem que a sua voz não chega aos centros de decisão. Mas será possível transformar o sistema político por dentro ou será necessária uma maior pressão da sociedade civil?",
-        "editorialDescription": "Análise sobre será possível transformar o sistema político por dentro ou será necessária uma maior pressão da sociedade civil?",
+        "editorialDescription": "Análise sobre a crise na democracia, a dificuldade dos partidos em renovar‑se e se a mudança deve vir de dentro ou da pressão civil.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "206389fdea6a4c941df47454d7f1671bb8539b1bab17d363d2e3837ad507c269",
-        "editorialDescriptionProvider": "extractive"
+        "editorialDescriptionProvider": "groq"
       }
     },
     {
@@ -3681,6 +3638,122 @@
         "sourceDescription": "A eventual descida do Manchester United ao segundo escalão do futebol inglês provocaria um verdadeiro terramoto nas contas de Old Trafford, com perdas superiores a 400 milhões de euros em receitas comerciais, de transmissão televisiva e de bilheteira. Os dados constam numa análise aprofundada publicada pelo jornal britânico Daily Mail."
       },
       "editorialTitle": "Despromoção ao Championship mergulharia o Manchester United num"
+    },
+    {
+      "id": "rss_podcast_aa9371b2cf72b30e",
+      "type": "podcast",
+      "category": "Podcast",
+      "title": "Dá para simplificar IVA e IRS em reforma comum? — Ouvintes",
+      "authorOrMeta": "Fora do Baralho",
+      "description": "Análise sobre o episódio do podcast Fora do Baralho publicado em 27/12/2026.",
+      "imageUrl": "/covers/podcast_d__para_simplificar_iva_e_irs_em_reforma_comum____ou_59df2753_aa9371b2cf72.jpg",
+      "link": "https://omny.fm/shows/fora-do-baralho/d-para-simplificar-iva-e-irs-em-reforma-comum-ouvintes",
+      "externalId": "c0feab4a-9e1a-4dc6-9fae-b52a006a2327",
+      "sourceSeriesId": "1597496780",
+      "sourceSeriesTitle": "Fora do Baralho",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-27T06:00:00Z",
+      "expiryDate": "2026-12-30T06:00:00Z",
+      "createdAt": "2026-12-28T13:27:17.582794Z",
+      "status": "queue",
+      "sourceHint": "podcast-rss",
+      "_discovery": {
+        "kind": "rss",
+        "feedUrl": "https://www.omnycontent.com/d/playlist/b04d3ae5-22c4-41b6-b20a-aa54000ba759/3a990b77-dc2e-4da3-bbda-ade8010d59b4/d7eefb28-832c-4a1f-bf41-ade8010f756f/podcast.rss",
+        "guid": "c0feab4a-9e1a-4dc6-9fae-b52a006a2327",
+        "imageUrl": "https://www.omnycontent.com/d/playlist/b04d3ae5-22c4-41b6-b20a-aa54000ba759/3a990b77-dc2e-4da3-bbda-ade8010d59b4/d7eefb28-832c-4a1f-bf41-ade8010f756f/image.jpg?t=1784887028&size=Large",
+        "show": "Fora do Baralho"
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "podcast-rss",
+        "entityId": "c0feab4a-9e1a-4dc6-9fae-b52a006a2327",
+        "score": 1.0,
+        "coverHash": "a074a909d4e82d307f82d800f201815ce01d5c0f70c6d574d909ff661a19e2d6",
+        "verifiedAt": "2026-12-27T11:17:39.387595Z",
+        "resolvedTitle": "Dá para simplificar IVA e IRS em reforma comum? — Ouvintes",
+        "resolvedAuthor": "Fora do Baralho",
+        "sourcePublishedAt": "2026-12-27T06:00:00Z",
+        "sourceDescription": "",
+        "editorialDescription": "Análise sobre o episódio do podcast Fora do Baralho publicado em 27/12/2026.",
+        "editorialDescriptionVersion": 1,
+        "editorialSourceHash": "ab82b85efc158568dcf59c609e1a8aef5cf7136fea9991b325aee81ebb96c45c",
+        "editorialDescriptionProvider": "groq"
+      }
+    },
+    {
+      "id": "rss_highlight_73b0dc3d4b3a8282",
+      "type": "highlight",
+      "category": "Destaque",
+      "title": "Presidente de Cuba desafiou os EUA e chamou cobarde a Trump?",
+      "authorOrMeta": "observador.pt",
+      "description": "Vídeos partilhados nas redes mostram Díaz-Canel a desafiar um agente desconhecido, a quem chama de cobarde, a ir a Havana sem demora. As imagens são falsas e manipulam clipes de um discurso de Maduro.",
+      "imageUrl": "/covers/highlight_presidente_de_cuba_desafiou_os_eua_e_chamou_cobard_abc9b8ae_0d11f261a646.jpg",
+      "link": "https://observador.pt/factchecks/fact-check-presidente-de-cuba-desafiou-as-forcas-militares-norte-americanas-a-entrar-em-havana-e-chamou-cobarde-a-donald-trump/",
+      "externalId": "article:url:73b0dc3d4b3a8282ae0e03ef",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-28T13:21:52Z",
+      "expiryDate": "2027-01-27T13:21:52Z",
+      "createdAt": "2026-12-28T13:27:30.746692Z",
+      "status": "queue",
+      "sourceHint": "trusted-rss",
+      "_discovery": {
+        "kind": "rss-highlight",
+        "feedUrl": "https://observador.pt/feed/",
+        "guid": "https://observador.pt/factchecks/fact-check-presidente-de-cuba-desafiou-as-forcas-militares-norte-americanas-a-entrar-em-havana-e-chamou-cobarde-a-donald-trump/",
+        "imageUrl": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2020/01/09142359/fact_check-errado.png",
+        "categories": [
+          "Fact Check",
+          "Observador",
+          "Cuba",
+          "América",
+          "Mundo",
+          "Venezuela"
+        ]
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "news-rss:observador.pt",
+        "entityId": "article:url:73b0dc3d4b3a8282ae0e03ef",
+        "score": 1.0,
+        "coverHash": "33064a55d3fc33e4be7412acbe83679e52947471be506974c7185f650bc315e8",
+        "verifiedAt": "2026-12-28T13:27:30.996252Z",
+        "resolvedTitle": "Presidente de Cuba desafiou os EUA e chamou cobarde a Trump?",
+        "resolvedAuthor": "observador.pt",
+        "sourcePublishedAt": "2026-12-28T13:21:52Z",
+        "sourceDescription": "Vídeos partilhados nas redes mostram Díaz-Canel a desafiar um agente desconhecido, a quem chama de cobarde, a ir a Havana sem demora. As imagens são falsas e manipulam clipes de um discurso de Maduro."
+      }
+    },
+    {
+      "id": "ai_movie_8d457db111724750",
+      "type": "movie",
+      "category": "Filme",
+      "title": "The Post",
+      "authorOrMeta": "Steven Spielberg",
+      "description": "Drama sobre liberdade de imprensa e a publicação dos Papéis do Pentágono.",
+      "imageUrl": "/covers/movie_the_post_28005d81_a55346c87902.jpg",
+      "link": "https://www.imdb.com/title/tt6294822/",
+      "priority": 3,
+      "expiryDate": null,
+      "createdAt": "2026-12-28T13:27:35.532199Z",
+      "status": "queue",
+      "sourceHint": "ai-catalogue-candidate",
+      "externalId": "imdb:tt6294822",
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "wikidata+imdb",
+        "entityId": "imdb:tt6294822",
+        "score": 1.0,
+        "coverHash": "a8bf34f2c49672fc94dd5539cde38d6e7df7b038ea8d237dd8d3a58eface0b24",
+        "verifiedAt": "2026-12-06T13:45:09.285738Z",
+        "resolvedTitle": "The Post",
+        "resolvedAuthor": "Steven Spielberg",
+        "editorialDescription": "Drama sobre liberdade de imprensa e a publicação dos Papéis do Pentágono.",
+        "sourceDescription": "The Post é um filme estadunidense de 2017 dos gêneros drama biográfico e suspense, dirigido por Steven Spielberg e estrelado por Meryl Streep, Tom Hanks, Sarah Paulson, Bob Odenkirk, Tracy Letts, Bradley Whitford, Bruce Greenwood e Matthew Rhys. A trilha sonora foi composta por John Williams, em sua 28ª colaboração com Spielberg."
+      }
     }
   ],
   "history": [
@@ -7431,7 +7504,7 @@
     "postType": "sunday_standard",
     "strictCounts": {
       "book": 2,
-      "podcast": 3,
+      "podcast": 2,
       "movie": 4,
       "nostalgia": 4,
       "investigation": 0,

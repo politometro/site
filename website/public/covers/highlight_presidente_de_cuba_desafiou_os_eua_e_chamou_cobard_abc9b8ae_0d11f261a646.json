@@ -1,0 +1,21 @@
+{
+  "cacheVersion": 2,
+  "canonicalLink": "https://observador.pt/factchecks/fact-check-presidente-de-cuba-desafiou-as-forcas-militares-norte-americanas-a-entrar-em-havana-e-chamou-cobarde-a-donald-trump/",
+  "coverHash": "33064a55d3fc33e4be7412acbe83679e52947471be506974c7185f650bc315e8",
+  "coverSourceMime": "image/png",
+  "coverSourceUrl": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2020/01/09142359/fact_check-errado.png",
+  "entityId": "article:url:73b0dc3d4b3a8282ae0e03ef",
+  "expiryDate": "2027-01-27T13:21:52Z",
+  "height": 403,
+  "isbn": "",
+  "resolvedAuthor": "observador.pt",
+  "resolvedTitle": "Presidente de Cuba desafiou os EUA e chamou cobarde a Trump?",
+  "score": 1.0,
+  "source": "news-rss:observador.pt",
+  "sourcePublishedAt": "2026-12-28T13:21:52Z",
+  "title": "Presidente de Cuba desafiou os EUA e chamou cobarde a Trump?",
+  "titleNormalized": "presidente de cuba desafiou os eua e chamou cobarde a trump",
+  "type": "highlight",
+  "verifiedAt": "2026-12-28T13:27:30.996252Z",
+  "width": 770
+}
