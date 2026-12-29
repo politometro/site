@@ -3489,7 +3489,7 @@
       "title": "As entrevistas mais ouvidas de 2026, com Lua Afonso: “Quando eu era mais nova idolatrava o Ricardo Araújo Pereira. Depois cresci”",
       "editorialTitle": "As entrevistas mais ouvidas de 2026",
       "authorOrMeta": "Isto É Gozar Com Quem Trabalha",
-      "description": "Análise sobre os temas e questões de as entrevistas mais ouvidas de 2026, com lua afonso: “quando eu era mais nova idolatrava o ricardo.",
+      "description": "Análise sobre a entrevista onde a atleta premiada e bicampeã de trail fala da missão na NASA e do impacto do discurso Revolução de Abril.",
       "imageUrl": "/covers/podcast_as_entrevistas_mais_ouvidas_de_2026__com_lua_afonso__cee9740e_169cf3db4a7b.jpg",
       "link": "https://omny.fm/shows/isto-e-gozar-com-quem-trabalha/as-entrevistas-mais-ouvidas-em-2026-com-lua-quando-eu-era-mais-nova-idolatrava-o-ricardo-ara-jo-pereira-depois-cresci",
       "externalId": "75d7ff55-f984-4ff4-b14f-b51b015d3dc4",
@@ -3520,10 +3520,10 @@
         "resolvedAuthor": "Isto É Gozar Com Quem Trabalha",
         "sourcePublishedAt": "2026-12-27T06:00:00Z",
         "sourceDescription": "Aos 18 anos, Lua Afonso tirava 20 a tudo, colecionava prémios, era bicampeã nacional juvenil de trail running e ia representar a Europa numa competição na NASA. A convidada de uma das entrevistas mais ouvidas de 2026 foi uma referência no discurso do 25 de Abril do presidente da Assembleia da República, José Pedro Aguiar-Branco.",
-        "editorialDescription": "Análise sobre os temas e questões de as entrevistas mais ouvidas de 2026, com lua afonso: “quando eu era mais nova idolatrava o ricardo.",
+        "editorialDescription": "Análise sobre a entrevista onde a atleta premiada e bicampeã de trail fala da missão na NASA e do impacto do discurso Revolução de Abril.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "2d7124e79ba895a9db4b79d25ee705d924c43b3beabde591bfd6da1f6ac56ab4",
-        "editorialDescriptionProvider": "extractive"
+        "editorialDescriptionProvider": "groq"
       }
     },
     {
@@ -3533,7 +3533,7 @@
       "title": "Como dar voz a quem ainda não vota. Oiça aqui o último episódio de “Fazer a Democracia Nossa”",
       "editorialTitle": "Como dar voz a quem ainda não vota. Oiça aqui o último episódio de “Fazer",
       "authorOrMeta": "Expresso da Meia-Noite",
-      "description": "Análise sobre a crise na democracia, a dificuldade dos partidos em renovar‑se e se a mudança deve vir de dentro ou da pressão civil.",
+      "description": "Análise sobre a crise de confiança, a dificuldade dos partidos em renovar‑se e se a mudança deve vir de dentro ou da pressão civil.",
       "imageUrl": "/covers/podcast_como_dar_voz_a_quem_ainda_n_o_vota__oi_a_aqui_o__lti_28d82c32_75e5f6c92a94.jpg",
       "link": "https://omny.fm/shows/fazer-a-democracia-nossa-fundacao-calouste-gulbenkian-expresso/como-dar-voz-a-quem-ainda-n-o-vota",
       "externalId": "0ae43057-1c01-4775-bc1b-b51500d227c0",
@@ -3564,7 +3564,7 @@
         "resolvedAuthor": "Expresso da Meia-Noite",
         "sourcePublishedAt": "2026-12-23T06:00:00Z",
         "sourceDescription": "A democracia enfrenta uma crise de confiança, os partidos têm dificuldade em renovar-se e muitos cidadãos sentem que a sua voz não chega aos centros de decisão. Mas será possível transformar o sistema político por dentro ou será necessária uma maior pressão da sociedade civil?",
-        "editorialDescription": "Análise sobre a crise na democracia, a dificuldade dos partidos em renovar‑se e se a mudança deve vir de dentro ou da pressão civil.",
+        "editorialDescription": "Análise sobre a crise de confiança, a dificuldade dos partidos em renovar‑se e se a mudança deve vir de dentro ou da pressão civil.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "206389fdea6a4c941df47454d7f1671bb8539b1bab17d363d2e3837ad507c269",
         "editorialDescriptionProvider": "groq"
@@ -3604,7 +3604,7 @@
       "type": "highlight",
       "category": "Destaque",
       "title": "Despromoção ao Championship mergulharia o Manchester United num \"abismo\" financeiro",
-      "authorOrMeta": "www.rtp.pt",
+      "authorOrMeta": "Rádio e Televisão de Portugal",
       "description": "A eventual descida do Manchester United ao segundo escalão do futebol inglês provocaria um verdadeiro terramoto nas contas de Old Trafford, com perdas superiores a 400 milhões de euros em receitas comerciais, de transmissão televisiva e de bilheteira. Os dados constam numa análise aprofundada publicada pelo jornal britânico Daily Mail.",
       "imageUrl": "/covers/highlight_despromo__o_ao_championship_mergulharia_o_manchest_adaa58d6_a1543b7eb73e.jpg",
       "link": "https://www.rtp.pt/noticias/futebol-internacional/despromocao-ao-championship-mergulharia-o-manchester-united-num-abismo-financeiro_d1787925",
@@ -3627,13 +3627,13 @@
       "resolutionStatus": "verified",
       "verification": {
         "status": "verified",
-        "source": "news-rss:www.rtp.pt",
+        "source": "news:www.rtp.pt",
         "entityId": "article:url:9fc2024c5c31ba76699c4a11",
         "score": 1.0,
         "coverHash": "d33d97055c2a8ed0be6349091a350fbe328bb9216b8718364b65112dbb372f75",
         "verifiedAt": "2026-12-27T18:09:28.599276Z",
         "resolvedTitle": "Despromoção ao Championship mergulharia o Manchester United num \"abismo\" financeiro",
-        "resolvedAuthor": "www.rtp.pt",
+        "resolvedAuthor": "Rádio e Televisão de Portugal",
         "sourcePublishedAt": "2026-12-27T16:00:26Z",
         "sourceDescription": "A eventual descida do Manchester United ao segundo escalão do futebol inglês provocaria um verdadeiro terramoto nas contas de Old Trafford, com perdas superiores a 400 milhões de euros em receitas comerciais, de transmissão televisiva e de bilheteira. Os dados constam numa análise aprofundada publicada pelo jornal britânico Daily Mail."
       },
@@ -3655,7 +3655,7 @@
       "sourcePublishedAt": "2026-12-27T06:00:00Z",
       "expiryDate": "2026-12-30T06:00:00Z",
       "createdAt": "2026-12-28T13:27:17.582794Z",
-      "status": "queue",
+      "status": "invalid",
       "sourceHint": "podcast-rss",
       "_discovery": {
         "kind": "rss",
@@ -3664,7 +3664,7 @@
         "imageUrl": "https://www.omnycontent.com/d/playlist/b04d3ae5-22c4-41b6-b20a-aa54000ba759/3a990b77-dc2e-4da3-bbda-ade8010d59b4/d7eefb28-832c-4a1f-bf41-ade8010f756f/image.jpg?t=1784887028&size=Large",
         "show": "Fora do Baralho"
       },
-      "resolutionStatus": "verified",
+      "resolutionStatus": "rejected",
       "verification": {
         "status": "verified",
         "source": "podcast-rss",
@@ -3680,7 +3680,8 @@
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "ab82b85efc158568dcf59c609e1a8aef5cf7136fea9991b325aee81ebb96c45c",
         "editorialDescriptionProvider": "groq"
-      }
+      },
+      "validationError": "CONTENT_TOO_CLOSE_TO_EXPIRY [Dá para simplificar IVA e IRS em reforma comum? — Ouvintes]: Conteúdo expira em 2026-12-30T06:00:00Z; são necessárias pelo menos 24 horas para revisão e publicação."
     },
     {
       "id": "rss_highlight_73b0dc3d4b3a8282",
@@ -3753,6 +3754,50 @@
         "resolvedAuthor": "Steven Spielberg",
         "editorialDescription": "Drama sobre liberdade de imprensa e a publicação dos Papéis do Pentágono.",
         "sourceDescription": "The Post é um filme estadunidense de 2017 dos gêneros drama biográfico e suspense, dirigido por Steven Spielberg e estrelado por Meryl Streep, Tom Hanks, Sarah Paulson, Bob Odenkirk, Tracy Letts, Bradley Whitford, Bruce Greenwood e Matthew Rhys. A trilha sonora foi composta por John Williams, em sua 28ª colaboração com Spielberg."
+      }
+    },
+    {
+      "id": "rss_podcast_b971d7ffbbfa416d",
+      "type": "podcast",
+      "category": "Podcast",
+      "title": "Daniel Oliveira: “A revolução não será televisionada, porque o poder mediático não está a perceber patavina do que está a acontecer”",
+      "editorialTitle": "Daniel Oliveira: “A revolução não será televisionada, porque o poder mediático",
+      "authorOrMeta": "Perguntar Não Ofende",
+      "description": "Análise sobre os temas e questões de daniel oliveira: “a revolução não será televisionada, porque o poder mediático.",
+      "imageUrl": "/covers/podcast_daniel_oliveira___a_revolu__o_n_o_ser__televisionada_e5f9066f_b971d7ffbbfa.jpg",
+      "link": "https://omny.fm/shows/expresso-expresso-da-manh/daniel-oliveira-a-revolu-o-n-o-ser-televisionada-porque-o-poder-medi-tico-n-o-est-a-perceber-patavina-do-que-est-a-acontecer",
+      "externalId": "3c5318fc-103f-42c2-8528-b52500e67911",
+      "sourceSeriesId": "1374367269",
+      "sourceSeriesTitle": "Perguntar Não Ofende",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-20T06:00:00Z",
+      "expiryDate": "2027-01-10T06:00:00Z",
+      "createdAt": "2026-12-29T12:51:23.935593Z",
+      "status": "queue",
+      "sourceHint": "podcast-rss",
+      "_discovery": {
+        "kind": "rss",
+        "feedUrl": "https://www.omnycontent.com/d/playlist/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/aedaaff4-4259-4f29-9e28-adcf0103ac6a/b9ad4462-e46a-4162-9cc4-adcf0103ac7c/podcast.rss",
+        "guid": "3c5318fc-103f-42c2-8528-b52500e67911",
+        "imageUrl": "https://www.omnycontent.com/d/programs/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/064a2199-5efd-4493-91fd-ad8e00d05623/image.jpg?t=1780903725&size=Large",
+        "show": "Perguntar Não Ofende"
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "podcast-rss",
+        "entityId": "3c5318fc-103f-42c2-8528-b52500e67911",
+        "score": 1.0,
+        "coverHash": "383236ce51ed6e70d0a9d8a2b3f5c9c33687b04ca358e895680802e5e6ec7055",
+        "verifiedAt": "2026-12-21T21:11:01.486403Z",
+        "resolvedTitle": "Daniel Oliveira: “A revolução não será televisionada, porque o poder mediático não está a perceber patavina do que está a acontecer”",
+        "resolvedAuthor": "Perguntar Não Ofende",
+        "sourcePublishedAt": "2026-12-20T06:00:00Z",
+        "sourceDescription": "Quando os jovens decidiram sair à rua em Portugal, Espanha, Itália, Albânia, Sérvia, Bélgica, estava o mundo inteiro a olhar para as manifestações em Paris e as imagens que chegavam eram sobretudo de violência, mas a fanfarra o que tocava era alegria, mesmo que pedindo uma revolução. Neste episódio, Paulo Baldaia conversa com Daniel Oliveira.",
+        "editorialDescription": "Análise sobre os temas e questões de daniel oliveira: “a revolução não será televisionada, porque o poder mediático.",
+        "editorialDescriptionVersion": 1,
+        "editorialSourceHash": "f6683572e136c06e31c814e3a8efa349c0e6525fde74844468a49d7b22d00dcd",
+        "editorialDescriptionProvider": "extractive"
       }
     }
   ],
