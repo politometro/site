@@ -3281,7 +3281,7 @@
       "sourcePublishedAt": "2026-12-21T12:34:23Z",
       "expiryDate": "2026-12-31T12:34:23Z",
       "createdAt": "2026-12-21T21:10:57.994927Z",
-      "status": "queue",
+      "status": "invalid",
       "sourceHint": "podcast-rss",
       "_discovery": {
         "kind": "rss",
@@ -3290,7 +3290,7 @@
         "imageUrl": "https://www.omnycontent.com/d/playlist/a5afba10-ff2d-4550-adff-add50110b76b/0c332b87-d9a7-4c87-91d9-b17700ac6495/ec76c17d-c60a-4aa5-8dde-b17700ac64c8/image.jpg?t=1793796255&size=Large",
         "show": "O Princípio da Incerteza"
       },
-      "resolutionStatus": "verified",
+      "resolutionStatus": "rejected",
       "verification": {
         "status": "verified",
         "source": "podcast-rss",
@@ -3306,7 +3306,8 @@
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "40ed2a2b6eb31e53d997fabc3eae3be9b27a0a11307e23021e3c8c61a25a5c7a",
         "editorialDescriptionProvider": "kept"
-      }
+      },
+      "validationError": "CONTENT_TOO_CLOSE_TO_EXPIRY [Ventura cometeu \"uma violação gravíssima da nossa democracia\"]: Conteúdo expira em 2026-12-31T12:34:23Z; são necessárias pelo menos 24 horas para revisão e publicação."
     },
     {
       "id": "rss_highlight_128202e9d11bad1b",
@@ -3489,7 +3490,7 @@
       "title": "As entrevistas mais ouvidas de 2026, com Lua Afonso: “Quando eu era mais nova idolatrava o Ricardo Araújo Pereira. Depois cresci”",
       "editorialTitle": "As entrevistas mais ouvidas de 2026",
       "authorOrMeta": "Isto É Gozar Com Quem Trabalha",
-      "description": "Análise sobre os temas e questões de as entrevistas mais ouvidas de 2026, com lua afonso: “quando eu era mais nova idolatrava o ricardo.",
+      "description": "Análise sobre a convidada que colecionava prémios, era campeã juvenil de trail e foi citada no discurso do Abril.",
       "imageUrl": "/covers/podcast_as_entrevistas_mais_ouvidas_de_2026__com_lua_afonso__cee9740e_169cf3db4a7b.jpg",
       "link": "https://omny.fm/shows/isto-e-gozar-com-quem-trabalha/as-entrevistas-mais-ouvidas-em-2026-com-lua-quando-eu-era-mais-nova-idolatrava-o-ricardo-ara-jo-pereira-depois-cresci",
       "externalId": "75d7ff55-f984-4ff4-b14f-b51b015d3dc4",
@@ -3520,10 +3521,10 @@
         "resolvedAuthor": "Isto É Gozar Com Quem Trabalha",
         "sourcePublishedAt": "2026-12-27T06:00:00Z",
         "sourceDescription": "Aos 18 anos, Lua Afonso tirava 20 a tudo, colecionava prémios, era bicampeã nacional juvenil de trail running e ia representar a Europa numa competição na NASA. A convidada de uma das entrevistas mais ouvidas de 2026 foi uma referência no discurso do 25 de Abril do presidente da Assembleia da República, José Pedro Aguiar-Branco.",
-        "editorialDescription": "Análise sobre os temas e questões de as entrevistas mais ouvidas de 2026, com lua afonso: “quando eu era mais nova idolatrava o ricardo.",
+        "editorialDescription": "Análise sobre a convidada que colecionava prémios, era campeã juvenil de trail e foi citada no discurso do Abril.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "2d7124e79ba895a9db4b79d25ee705d924c43b3beabde591bfd6da1f6ac56ab4",
-        "editorialDescriptionProvider": "extractive"
+        "editorialDescriptionProvider": "groq"
       }
     },
     {
@@ -3800,6 +3801,52 @@
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "b6479aa85d5605dd0d054f97b7ebaf70ce6cd1f6ccf98b144221552b8ed6ab4f",
         "editorialDescriptionProvider": "extractive"
+      }
+    },
+    {
+      "id": "rss_highlight_815285d96a843eee",
+      "type": "highlight",
+      "category": "Destaque",
+      "title": "Remodelar Governo é \"mudar treinador de equipa em baixo\"",
+      "authorOrMeta": "observador.pt",
+      "description": "Antigo secretário-geral do PSD, António Capucho, defende saída de Luís Neves do Executivo. Diz que seria inteligente tanto para o partido como para Montenegro olhar com atenção para estudo de Passos.",
+      "imageUrl": "/covers/highlight_remodelar_governo____mudar_treinador_de_equipa_em__350a615d_98ec31509bdd.jpg",
+      "link": "https://observador.pt/programas/explicador/remodelar-governo-e-mudar-treinador-de-equipa-em-baixo/",
+      "externalId": "article:url:815285d96a843eeea7167384",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-30T18:45:38Z",
+      "expiryDate": "2027-01-29T18:45:38Z",
+      "createdAt": "2026-12-30T19:45:38.495518Z",
+      "status": "queue",
+      "sourceHint": "trusted-rss",
+      "_discovery": {
+        "kind": "rss-highlight",
+        "feedUrl": "https://observador.pt/feed/",
+        "guid": "https://observador.pt/programas/explicador/remodelar-governo-e-mudar-treinador-de-equipa-em-baixo/",
+        "imageUrl": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2019/09/24112758/770-podcast-explicador.png",
+        "categories": [
+          "Rádio Observador",
+          "Observador",
+          "Governo",
+          "Política",
+          "PSD",
+          "Ministério Administração Interna",
+          "Luís Montenegro",
+          "Pedro Passos Coelho"
+        ]
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "news-rss:observador.pt",
+        "entityId": "article:url:815285d96a843eeea7167384",
+        "score": 1.0,
+        "coverHash": "69c715f18493dcc1891421583943a6c5757852d8ee50bc571632df21649d17ae",
+        "verifiedAt": "2026-12-30T19:45:38.637105Z",
+        "resolvedTitle": "Remodelar Governo é \"mudar treinador de equipa em baixo\"",
+        "resolvedAuthor": "observador.pt",
+        "sourcePublishedAt": "2026-12-30T18:45:38Z",
+        "sourceDescription": "Antigo secretário-geral do PSD, António Capucho, defende saída de Luís Neves do Executivo. Diz que seria inteligente tanto para o partido como para Montenegro olhar com atenção para estudo de Passos."
       }
     }
   ],
@@ -7551,11 +7598,11 @@
     "postType": "sunday_standard",
     "strictCounts": {
       "book": 2,
-      "podcast": 2,
+      "podcast": 1,
       "movie": 4,
       "nostalgia": 4,
       "investigation": 0,
-      "highlight": 2
+      "highlight": 3
     },
     "missingSlots": [],
     "fallbackRequired": false
