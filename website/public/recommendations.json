@@ -3489,7 +3489,7 @@
       "title": "As entrevistas mais ouvidas de 2026, com Lua Afonso: “Quando eu era mais nova idolatrava o Ricardo Araújo Pereira. Depois cresci”",
       "editorialTitle": "As entrevistas mais ouvidas de 2026",
       "authorOrMeta": "Isto É Gozar Com Quem Trabalha",
-      "description": "Análise sobre a entrevista onde a atleta premiada e bicampeã de trail fala da missão na NASA e do impacto do discurso Revolução de Abril.",
+      "description": "Análise sobre os temas e questões de as entrevistas mais ouvidas de 2026, com lua afonso: “quando eu era mais nova idolatrava o ricardo.",
       "imageUrl": "/covers/podcast_as_entrevistas_mais_ouvidas_de_2026__com_lua_afonso__cee9740e_169cf3db4a7b.jpg",
       "link": "https://omny.fm/shows/isto-e-gozar-com-quem-trabalha/as-entrevistas-mais-ouvidas-em-2026-com-lua-quando-eu-era-mais-nova-idolatrava-o-ricardo-ara-jo-pereira-depois-cresci",
       "externalId": "75d7ff55-f984-4ff4-b14f-b51b015d3dc4",
@@ -3520,10 +3520,10 @@
         "resolvedAuthor": "Isto É Gozar Com Quem Trabalha",
         "sourcePublishedAt": "2026-12-27T06:00:00Z",
         "sourceDescription": "Aos 18 anos, Lua Afonso tirava 20 a tudo, colecionava prémios, era bicampeã nacional juvenil de trail running e ia representar a Europa numa competição na NASA. A convidada de uma das entrevistas mais ouvidas de 2026 foi uma referência no discurso do 25 de Abril do presidente da Assembleia da República, José Pedro Aguiar-Branco.",
-        "editorialDescription": "Análise sobre a entrevista onde a atleta premiada e bicampeã de trail fala da missão na NASA e do impacto do discurso Revolução de Abril.",
+        "editorialDescription": "Análise sobre os temas e questões de as entrevistas mais ouvidas de 2026, com lua afonso: “quando eu era mais nova idolatrava o ricardo.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "2d7124e79ba895a9db4b79d25ee705d924c43b3beabde591bfd6da1f6ac56ab4",
-        "editorialDescriptionProvider": "groq"
+        "editorialDescriptionProvider": "extractive"
       }
     },
     {
@@ -3533,7 +3533,7 @@
       "title": "Como dar voz a quem ainda não vota. Oiça aqui o último episódio de “Fazer a Democracia Nossa”",
       "editorialTitle": "Como dar voz a quem ainda não vota. Oiça aqui o último episódio de “Fazer",
       "authorOrMeta": "Expresso da Meia-Noite",
-      "description": "Análise sobre a crise de confiança, a dificuldade dos partidos em renovar‑se e se a mudança deve vir de dentro ou da pressão civil.",
+      "description": "Análise sobre será possível transformar o sistema político por dentro ou será necessária uma maior pressão da sociedade civil?",
       "imageUrl": "/covers/podcast_como_dar_voz_a_quem_ainda_n_o_vota__oi_a_aqui_o__lti_28d82c32_75e5f6c92a94.jpg",
       "link": "https://omny.fm/shows/fazer-a-democracia-nossa-fundacao-calouste-gulbenkian-expresso/como-dar-voz-a-quem-ainda-n-o-vota",
       "externalId": "0ae43057-1c01-4775-bc1b-b51500d227c0",
@@ -3564,10 +3564,10 @@
         "resolvedAuthor": "Expresso da Meia-Noite",
         "sourcePublishedAt": "2026-12-23T06:00:00Z",
         "sourceDescription": "A democracia enfrenta uma crise de confiança, os partidos têm dificuldade em renovar-se e muitos cidadãos sentem que a sua voz não chega aos centros de decisão. Mas será possível transformar o sistema político por dentro ou será necessária uma maior pressão da sociedade civil?",
-        "editorialDescription": "Análise sobre a crise de confiança, a dificuldade dos partidos em renovar‑se e se a mudança deve vir de dentro ou da pressão civil.",
+        "editorialDescription": "Análise sobre será possível transformar o sistema político por dentro ou será necessária uma maior pressão da sociedade civil?",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "206389fdea6a4c941df47454d7f1671bb8539b1bab17d363d2e3837ad507c269",
-        "editorialDescriptionProvider": "groq"
+        "editorialDescriptionProvider": "extractive"
       }
     },
     {
@@ -3613,7 +3613,7 @@
       "sourcePublishedAt": "2026-12-27T16:00:26Z",
       "expiryDate": "2027-01-26T16:00:26Z",
       "createdAt": "2026-12-27T18:09:27.871231Z",
-      "status": "queue",
+      "status": "invalid",
       "sourceHint": "trusted-rss",
       "_discovery": {
         "kind": "rss-highlight",
@@ -3624,7 +3624,7 @@
           "Futebol Internacional"
         ]
       },
-      "resolutionStatus": "verified",
+      "resolutionStatus": "rejected",
       "verification": {
         "status": "verified",
         "source": "news:www.rtp.pt",
@@ -3637,7 +3637,8 @@
         "sourcePublishedAt": "2026-12-27T16:00:26Z",
         "sourceDescription": "A eventual descida do Manchester United ao segundo escalão do futebol inglês provocaria um verdadeiro terramoto nas contas de Old Trafford, com perdas superiores a 400 milhões de euros em receitas comerciais, de transmissão televisiva e de bilheteira. Os dados constam numa análise aprofundada publicada pelo jornal britânico Daily Mail."
       },
-      "editorialTitle": "Despromoção ao Championship mergulharia o Manchester United num"
+      "editorialTitle": "Despromoção ao Championship mergulharia o Manchester United num",
+      "validationError": "SOURCE_MISMATCH [Despromoção ao Championship mergulharia o Manchester United num \"abismo\" financeiro]: Editor indicado não corresponde ao domínio www.rtp.pt."
     },
     {
       "id": "rss_podcast_aa9371b2cf72b30e",
@@ -3697,7 +3698,7 @@
       "sourcePublishedAt": "2026-12-28T13:21:52Z",
       "expiryDate": "2027-01-27T13:21:52Z",
       "createdAt": "2026-12-28T13:27:30.746692Z",
-      "status": "queue",
+      "status": "invalid",
       "sourceHint": "trusted-rss",
       "_discovery": {
         "kind": "rss-highlight",
@@ -3713,7 +3714,7 @@
           "Venezuela"
         ]
       },
-      "resolutionStatus": "verified",
+      "resolutionStatus": "rejected",
       "verification": {
         "status": "verified",
         "source": "news-rss:observador.pt",
@@ -3725,7 +3726,8 @@
         "resolvedAuthor": "observador.pt",
         "sourcePublishedAt": "2026-12-28T13:21:52Z",
         "sourceDescription": "Vídeos partilhados nas redes mostram Díaz-Canel a desafiar um agente desconhecido, a quem chama de cobarde, a ir a Havana sem demora. As imagens são falsas e manipulam clipes de um discurso de Maduro."
-      }
+      },
+      "validationError": "HIGHLIGHT_TITLE_MISMATCH [Presidente de Cuba desafiou os EUA e chamou cobarde a Trump?]: Artigo 'Fact Check. Presidente de Cuba desafiou as forças militares norte-americanas a entrar em Havana e chamou cobarde a Donald Trump?' não corresponde ao título candidato."
     },
     {
       "id": "ai_movie_8d457db111724750",
@@ -3763,7 +3765,7 @@
       "title": "Daniel Oliveira: “A revolução não será televisionada, porque o poder mediático não está a perceber patavina do que está a acontecer”",
       "editorialTitle": "Daniel Oliveira: “A revolução não será televisionada, porque o poder mediático",
       "authorOrMeta": "Perguntar Não Ofende",
-      "description": "Análise sobre os temas e questões de daniel oliveira: “a revolução não será televisionada, porque o poder mediático.",
+      "description": "Análise sobre os temas e questões de daniel oliveira: “a revolução não será televisionada, porque o poder mediático não está a perceber.",
       "imageUrl": "/covers/podcast_daniel_oliveira___a_revolu__o_n_o_ser__televisionada_e5f9066f_b971d7ffbbfa.jpg",
       "link": "https://omny.fm/shows/expresso-expresso-da-manh/daniel-oliveira-a-revolu-o-n-o-ser-televisionada-porque-o-poder-medi-tico-n-o-est-a-perceber-patavina-do-que-est-a-acontecer",
       "externalId": "3c5318fc-103f-42c2-8528-b52500e67911",
@@ -3794,9 +3796,9 @@
         "resolvedAuthor": "Perguntar Não Ofende",
         "sourcePublishedAt": "2026-12-20T06:00:00Z",
         "sourceDescription": "Quando os jovens decidiram sair à rua em Portugal, Espanha, Itália, Albânia, Sérvia, Bélgica, estava o mundo inteiro a olhar para as manifestações em Paris e as imagens que chegavam eram sobretudo de violência, mas a fanfarra o que tocava era alegria, mesmo que pedindo uma revolução. Neste episódio, Paulo Baldaia conversa com Daniel Oliveira.",
-        "editorialDescription": "Análise sobre os temas e questões de daniel oliveira: “a revolução não será televisionada, porque o poder mediático.",
+        "editorialDescription": "Análise sobre os temas e questões de daniel oliveira: “a revolução não será televisionada, porque o poder mediático não está a perceber.",
         "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "f6683572e136c06e31c814e3a8efa349c0e6525fde74844468a49d7b22d00dcd",
+        "editorialSourceHash": "b6479aa85d5605dd0d054f97b7ebaf70ce6cd1f6ccf98b144221552b8ed6ab4f",
         "editorialDescriptionProvider": "extractive"
       }
     }
@@ -7553,7 +7555,7 @@
       "movie": 4,
       "nostalgia": 4,
       "investigation": 0,
-      "highlight": 4
+      "highlight": 2
     },
     "missingSlots": [],
     "fallbackRequired": false
