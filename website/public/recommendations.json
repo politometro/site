@@ -3490,7 +3490,7 @@
       "title": "As entrevistas mais ouvidas de 2026, com Lua Afonso: “Quando eu era mais nova idolatrava o Ricardo Araújo Pereira. Depois cresci”",
       "editorialTitle": "As entrevistas mais ouvidas de 2026",
       "authorOrMeta": "Isto É Gozar Com Quem Trabalha",
-      "description": "Análise sobre a convidada que colecionava prémios, era campeã juvenil de trail e foi citada no discurso do Abril.",
+      "description": "Análise sobre os temas e questões de as entrevistas mais ouvidas de 2026, com lua afonso: “quando eu era mais nova idolatrava o ricardo.",
       "imageUrl": "/covers/podcast_as_entrevistas_mais_ouvidas_de_2026__com_lua_afonso__cee9740e_169cf3db4a7b.jpg",
       "link": "https://omny.fm/shows/isto-e-gozar-com-quem-trabalha/as-entrevistas-mais-ouvidas-em-2026-com-lua-quando-eu-era-mais-nova-idolatrava-o-ricardo-ara-jo-pereira-depois-cresci",
       "externalId": "75d7ff55-f984-4ff4-b14f-b51b015d3dc4",
@@ -3521,10 +3521,10 @@
         "resolvedAuthor": "Isto É Gozar Com Quem Trabalha",
         "sourcePublishedAt": "2026-12-27T06:00:00Z",
         "sourceDescription": "Aos 18 anos, Lua Afonso tirava 20 a tudo, colecionava prémios, era bicampeã nacional juvenil de trail running e ia representar a Europa numa competição na NASA. A convidada de uma das entrevistas mais ouvidas de 2026 foi uma referência no discurso do 25 de Abril do presidente da Assembleia da República, José Pedro Aguiar-Branco.",
-        "editorialDescription": "Análise sobre a convidada que colecionava prémios, era campeã juvenil de trail e foi citada no discurso do Abril.",
+        "editorialDescription": "Análise sobre os temas e questões de as entrevistas mais ouvidas de 2026, com lua afonso: “quando eu era mais nova idolatrava o ricardo.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "2d7124e79ba895a9db4b79d25ee705d924c43b3beabde591bfd6da1f6ac56ab4",
-        "editorialDescriptionProvider": "groq"
+        "editorialDescriptionProvider": "extractive"
       }
     },
     {
@@ -3534,7 +3534,7 @@
       "title": "Como dar voz a quem ainda não vota. Oiça aqui o último episódio de “Fazer a Democracia Nossa”",
       "editorialTitle": "Como dar voz a quem ainda não vota. Oiça aqui o último episódio de “Fazer",
       "authorOrMeta": "Expresso da Meia-Noite",
-      "description": "Análise sobre será possível transformar o sistema político por dentro ou será necessária uma maior pressão da sociedade civil?",
+      "description": "Análise sobre a crise na democracia, a dificuldade dos partidos em renovar‑se e se a mudança deve vir de dentro ou da pressão civil.",
       "imageUrl": "/covers/podcast_como_dar_voz_a_quem_ainda_n_o_vota__oi_a_aqui_o__lti_28d82c32_75e5f6c92a94.jpg",
       "link": "https://omny.fm/shows/fazer-a-democracia-nossa-fundacao-calouste-gulbenkian-expresso/como-dar-voz-a-quem-ainda-n-o-vota",
       "externalId": "0ae43057-1c01-4775-bc1b-b51500d227c0",
@@ -3565,10 +3565,10 @@
         "resolvedAuthor": "Expresso da Meia-Noite",
         "sourcePublishedAt": "2026-12-23T06:00:00Z",
         "sourceDescription": "A democracia enfrenta uma crise de confiança, os partidos têm dificuldade em renovar-se e muitos cidadãos sentem que a sua voz não chega aos centros de decisão. Mas será possível transformar o sistema político por dentro ou será necessária uma maior pressão da sociedade civil?",
-        "editorialDescription": "Análise sobre será possível transformar o sistema político por dentro ou será necessária uma maior pressão da sociedade civil?",
+        "editorialDescription": "Análise sobre a crise na democracia, a dificuldade dos partidos em renovar‑se e se a mudança deve vir de dentro ou da pressão civil.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "206389fdea6a4c941df47454d7f1671bb8539b1bab17d363d2e3837ad507c269",
-        "editorialDescriptionProvider": "extractive"
+        "editorialDescriptionProvider": "groq"
       }
     },
     {
@@ -3766,7 +3766,7 @@
       "title": "Daniel Oliveira: “A revolução não será televisionada, porque o poder mediático não está a perceber patavina do que está a acontecer”",
       "editorialTitle": "Daniel Oliveira: “A revolução não será televisionada, porque o poder mediático",
       "authorOrMeta": "Perguntar Não Ofende",
-      "description": "Análise sobre os temas e questões de daniel oliveira: “a revolução não será televisionada, porque o poder mediático não está a perceber.",
+      "description": "Análise sobre protestos de jovens em Portugal, Espanha e Itália, contrastando violência em Paris com música alegre clamando revolução.",
       "imageUrl": "/covers/podcast_daniel_oliveira___a_revolu__o_n_o_ser__televisionada_e5f9066f_b971d7ffbbfa.jpg",
       "link": "https://omny.fm/shows/expresso-expresso-da-manh/daniel-oliveira-a-revolu-o-n-o-ser-televisionada-porque-o-poder-medi-tico-n-o-est-a-perceber-patavina-do-que-est-a-acontecer",
       "externalId": "3c5318fc-103f-42c2-8528-b52500e67911",
@@ -3797,10 +3797,10 @@
         "resolvedAuthor": "Perguntar Não Ofende",
         "sourcePublishedAt": "2026-12-20T06:00:00Z",
         "sourceDescription": "Quando os jovens decidiram sair à rua em Portugal, Espanha, Itália, Albânia, Sérvia, Bélgica, estava o mundo inteiro a olhar para as manifestações em Paris e as imagens que chegavam eram sobretudo de violência, mas a fanfarra o que tocava era alegria, mesmo que pedindo uma revolução. Neste episódio, Paulo Baldaia conversa com Daniel Oliveira.",
-        "editorialDescription": "Análise sobre os temas e questões de daniel oliveira: “a revolução não será televisionada, porque o poder mediático não está a perceber.",
+        "editorialDescription": "Análise sobre protestos de jovens em Portugal, Espanha e Itália, contrastando violência em Paris com música alegre clamando revolução.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "b6479aa85d5605dd0d054f97b7ebaf70ce6cd1f6ccf98b144221552b8ed6ab4f",
-        "editorialDescriptionProvider": "extractive"
+        "editorialDescriptionProvider": "groq"
       }
     },
     {
