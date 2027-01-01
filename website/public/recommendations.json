@@ -3544,7 +3544,7 @@
       "sourcePublishedAt": "2026-12-23T06:00:00Z",
       "expiryDate": "2027-01-02T06:00:00Z",
       "createdAt": "2026-12-27T11:17:31.965201Z",
-      "status": "queue",
+      "status": "invalid",
       "sourceHint": "podcast-rss",
       "_discovery": {
         "kind": "rss",
@@ -3553,7 +3553,7 @@
         "imageUrl": "https://www.omnycontent.com/d/clips/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/d7b0db93-7429-4840-b997-b4f100ec5e72/0ae43057-1c01-4775-bc1b-b51500d227c0/image.jpg?t=1796829101&size=Large",
         "show": "Expresso da Meia-Noite"
       },
-      "resolutionStatus": "verified",
+      "resolutionStatus": "rejected",
       "verification": {
         "status": "verified",
         "source": "podcast-rss",
@@ -3569,7 +3569,8 @@
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "206389fdea6a4c941df47454d7f1671bb8539b1bab17d363d2e3837ad507c269",
         "editorialDescriptionProvider": "groq"
-      }
+      },
+      "validationError": "CONTENT_TOO_CLOSE_TO_EXPIRY [Como dar voz a quem ainda não vota. Oiça aqui o último episódio de “Fazer a Democracia Nossa”]: Conteúdo expira em 2027-01-02T06:00:00Z; são necessárias pelo menos 24 horas para revisão e publicação."
     },
     {
       "id": "ai_movie_f60005006df2464c",
@@ -3766,7 +3767,7 @@
       "title": "Daniel Oliveira: “A revolução não será televisionada, porque o poder mediático não está a perceber patavina do que está a acontecer”",
       "editorialTitle": "Daniel Oliveira: “A revolução não será televisionada, porque o poder mediático",
       "authorOrMeta": "Perguntar Não Ofende",
-      "description": "Análise sobre protestos de jovens em Portugal, Espanha e Itália, contrastando violência em Paris com música alegre clamando revolução.",
+      "description": "Análise sobre jovens que protestaram em Portugal, Espanha e Itália, enquanto a mídia destacava a violência nas manifestações de Paris.",
       "imageUrl": "/covers/podcast_daniel_oliveira___a_revolu__o_n_o_ser__televisionada_e5f9066f_b971d7ffbbfa.jpg",
       "link": "https://omny.fm/shows/expresso-expresso-da-manh/daniel-oliveira-a-revolu-o-n-o-ser-televisionada-porque-o-poder-medi-tico-n-o-est-a-perceber-patavina-do-que-est-a-acontecer",
       "externalId": "3c5318fc-103f-42c2-8528-b52500e67911",
@@ -3797,7 +3798,7 @@
         "resolvedAuthor": "Perguntar Não Ofende",
         "sourcePublishedAt": "2026-12-20T06:00:00Z",
         "sourceDescription": "Quando os jovens decidiram sair à rua em Portugal, Espanha, Itália, Albânia, Sérvia, Bélgica, estava o mundo inteiro a olhar para as manifestações em Paris e as imagens que chegavam eram sobretudo de violência, mas a fanfarra o que tocava era alegria, mesmo que pedindo uma revolução. Neste episódio, Paulo Baldaia conversa com Daniel Oliveira.",
-        "editorialDescription": "Análise sobre protestos de jovens em Portugal, Espanha e Itália, contrastando violência em Paris com música alegre clamando revolução.",
+        "editorialDescription": "Análise sobre jovens que protestaram em Portugal, Espanha e Itália, enquanto a mídia destacava a violência nas manifestações de Paris.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "b6479aa85d5605dd0d054f97b7ebaf70ce6cd1f6ccf98b144221552b8ed6ab4f",
         "editorialDescriptionProvider": "groq"
@@ -3808,7 +3809,7 @@
       "type": "highlight",
       "category": "Destaque",
       "title": "Remodelar Governo é \"mudar treinador de equipa em baixo\"",
-      "authorOrMeta": "observador.pt",
+      "authorOrMeta": "Judite França, Ricardo Conceição, Judite França, Ricardo Conceição",
       "description": "Antigo secretário-geral do PSD, António Capucho, defende saída de Luís Neves do Executivo. Diz que seria inteligente tanto para o partido como para Montenegro olhar com atenção para estudo de Passos.",
       "imageUrl": "/covers/highlight_remodelar_governo____mudar_treinador_de_equipa_em__350a615d_98ec31509bdd.jpg",
       "link": "https://observador.pt/programas/explicador/remodelar-governo-e-mudar-treinador-de-equipa-em-baixo/",
@@ -3838,15 +3839,101 @@
       "resolutionStatus": "verified",
       "verification": {
         "status": "verified",
-        "source": "news-rss:observador.pt",
+        "source": "news:observador.pt",
         "entityId": "article:url:815285d96a843eeea7167384",
         "score": 1.0,
         "coverHash": "69c715f18493dcc1891421583943a6c5757852d8ee50bc571632df21649d17ae",
         "verifiedAt": "2026-12-30T19:45:38.637105Z",
         "resolvedTitle": "Remodelar Governo é \"mudar treinador de equipa em baixo\"",
-        "resolvedAuthor": "observador.pt",
+        "resolvedAuthor": "Judite França, Ricardo Conceição, Judite França, Ricardo Conceição",
         "sourcePublishedAt": "2026-12-30T18:45:38Z",
         "sourceDescription": "Antigo secretário-geral do PSD, António Capucho, defende saída de Luís Neves do Executivo. Diz que seria inteligente tanto para o partido como para Montenegro olhar com atenção para estudo de Passos."
+      }
+    },
+    {
+      "id": "rss_podcast_5c0a01575559d217",
+      "type": "podcast",
+      "category": "Podcast",
+      "title": "O Tinder do Olivier, o desastre de Guterres e Cuba",
+      "authorOrMeta": "Fora do Baralho",
+      "description": "Análise sobre o episódio do Fora do Baralho, lançado a 31 de dezembro de 2026, que aborda temas como Tinder, Guterres e Cuba.",
+      "imageUrl": "/covers/podcast_o_tinder_do_olivier__o_desastre_de_guterres_e_cuba_27920fb2_5c0a01575559.jpg",
+      "link": "https://omny.fm/shows/fora-do-baralho/o-tinder-do-olivier-o-desastre-de-guterres-e-cuba",
+      "externalId": "dad5972c-824d-4410-819d-b53100974da4",
+      "sourceSeriesId": "1597496780",
+      "sourceSeriesTitle": "Fora do Baralho",
+      "priority": 4,
+      "sourcePublishedAt": "2026-12-31T18:10:00Z",
+      "expiryDate": "2027-01-03T18:10:00Z",
+      "createdAt": "2027-01-01T12:58:57.011037Z",
+      "status": "queue",
+      "sourceHint": "podcast-rss",
+      "_discovery": {
+        "kind": "rss",
+        "feedUrl": "https://www.omnycontent.com/d/playlist/b04d3ae5-22c4-41b6-b20a-aa54000ba759/3a990b77-dc2e-4da3-bbda-ade8010d59b4/d7eefb28-832c-4a1f-bf41-ade8010f756f/podcast.rss",
+        "guid": "dad5972c-824d-4410-819d-b53100974da4",
+        "imageUrl": "https://www.omnycontent.com/d/playlist/b04d3ae5-22c4-41b6-b20a-aa54000ba759/3a990b77-dc2e-4da3-bbda-ade8010d59b4/d7eefb28-832c-4a1f-bf41-ade8010f756f/image.jpg?t=1784887028&size=Large",
+        "show": "Fora do Baralho"
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "podcast-rss",
+        "entityId": "dad5972c-824d-4410-819d-b53100974da4",
+        "score": 1.0,
+        "coverHash": "a074a909d4e82d307f82d800f201815ce01d5c0f70c6d574d909ff661a19e2d6",
+        "verifiedAt": "2027-01-01T12:58:59.007944Z",
+        "resolvedTitle": "O Tinder do Olivier, o desastre de Guterres e Cuba",
+        "resolvedAuthor": "Fora do Baralho",
+        "sourcePublishedAt": "2026-12-31T18:10:00Z",
+        "sourceDescription": "",
+        "editorialDescription": "Análise sobre o episódio do Fora do Baralho, lançado a 31 de dezembro de 2026, que aborda temas como Tinder, Guterres e Cuba.",
+        "editorialDescriptionVersion": 1,
+        "editorialSourceHash": "f2fe71b1a52a08e90ff7c00a189b0620000c184ff7a0ddcc838b0632510ebe82",
+        "editorialDescriptionProvider": "groq"
+      }
+    },
+    {
+      "id": "rss_podcast_1fd34ba5df2fddb7",
+      "type": "podcast",
+      "category": "Podcast",
+      "title": "2007 FOI HÁ 20 ANOS - QUERO LÁ SABER #63",
+      "authorOrMeta": "Conteúdo do Batáguas",
+      "description": "Análise sobre episódio “2007 FOI HÁ 20 ANOS - QUERO LÁ SABER #63” do podcast Conteúdo do Batáguas, publicado em 01/01/2027.",
+      "imageUrl": "/covers/podcast_2007_foi_h__20_anos___quero_l__saber__63_d5117352_1fd34ba5df2f.jpg",
+      "link": "https://www.youtube.com/watch?v=XwIBL-7s7sE",
+      "externalId": "https://www.youtube.com/watch?v=XwIBL-7s7sE",
+      "sourceSeriesId": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQ2IleutNd89c9F-LjrwwwQ",
+      "sourceSeriesTitle": "Conteúdo do Batáguas",
+      "priority": 4,
+      "sourcePublishedAt": "2027-01-01T00:00:37Z",
+      "expiryDate": "2027-01-22T00:00:37Z",
+      "createdAt": "2027-01-01T12:58:57.163916Z",
+      "status": "queue",
+      "sourceHint": "podcast-rss",
+      "_discovery": {
+        "kind": "rss",
+        "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQ2IleutNd89c9F-LjrwwwQ",
+        "guid": "https://www.youtube.com/watch?v=XwIBL-7s7sE",
+        "imageUrl": "https://www.youtube.com/v/XwIBL-7s7sE?version=3",
+        "show": "Conteúdo do Batáguas"
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "podcast-rss",
+        "entityId": "https://www.youtube.com/watch?v=XwIBL-7s7sE",
+        "score": 1.0,
+        "coverHash": "bb6e19833a41ed414f140e20cc762a058e531dd2a1eaa95a7f12c85dbbc2539d",
+        "verifiedAt": "2027-01-01T12:58:59.247128Z",
+        "resolvedTitle": "2007 FOI HÁ 20 ANOS - QUERO LÁ SABER #63",
+        "resolvedAuthor": "Conteúdo do Batáguas",
+        "sourcePublishedAt": "2027-01-01T00:00:37Z",
+        "sourceDescription": "",
+        "editorialDescription": "Análise sobre episódio “2007 FOI HÁ 20 ANOS - QUERO LÁ SABER #63” do podcast Conteúdo do Batáguas, publicado em 01/01/2027.",
+        "editorialDescriptionVersion": 1,
+        "editorialSourceHash": "8d43a5ee6f098d7d4a63471bc0cda06b8d297aa3fc42ec39d5505a672fabce0e",
+        "editorialDescriptionProvider": "extractive"
       }
     }
   ],
@@ -7598,13 +7685,15 @@
     "postType": "sunday_standard",
     "strictCounts": {
       "book": 2,
-      "podcast": 1,
+      "podcast": 0,
       "movie": 4,
       "nostalgia": 4,
       "investigation": 0,
       "highlight": 3
     },
-    "missingSlots": [],
-    "fallbackRequired": false
+    "missingSlots": [
+      "q2/podcast"
+    ],
+    "fallbackRequired": true
   }
 }
