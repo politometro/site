@@ -3490,7 +3490,7 @@
       "title": "As entrevistas mais ouvidas de 2026, com Lua Afonso: “Quando eu era mais nova idolatrava o Ricardo Araújo Pereira. Depois cresci”",
       "editorialTitle": "As entrevistas mais ouvidas de 2026",
       "authorOrMeta": "Isto É Gozar Com Quem Trabalha",
-      "description": "Análise sobre os temas e questões de as entrevistas mais ouvidas de 2026, com lua afonso: “quando eu era mais nova idolatrava o ricardo.",
+      "description": "Análise sobre a convidada que, aos 18, tirava 20 a tudo, colecionava prémios e ia representar a Europa numa competição na NASA.",
       "imageUrl": "/covers/podcast_as_entrevistas_mais_ouvidas_de_2026__com_lua_afonso__cee9740e_169cf3db4a7b.jpg",
       "link": "https://omny.fm/shows/isto-e-gozar-com-quem-trabalha/as-entrevistas-mais-ouvidas-em-2026-com-lua-quando-eu-era-mais-nova-idolatrava-o-ricardo-ara-jo-pereira-depois-cresci",
       "externalId": "75d7ff55-f984-4ff4-b14f-b51b015d3dc4",
@@ -3521,10 +3521,10 @@
         "resolvedAuthor": "Isto É Gozar Com Quem Trabalha",
         "sourcePublishedAt": "2026-12-27T06:00:00Z",
         "sourceDescription": "Aos 18 anos, Lua Afonso tirava 20 a tudo, colecionava prémios, era bicampeã nacional juvenil de trail running e ia representar a Europa numa competição na NASA. A convidada de uma das entrevistas mais ouvidas de 2026 foi uma referência no discurso do 25 de Abril do presidente da Assembleia da República, José Pedro Aguiar-Branco.",
-        "editorialDescription": "Análise sobre os temas e questões de as entrevistas mais ouvidas de 2026, com lua afonso: “quando eu era mais nova idolatrava o ricardo.",
+        "editorialDescription": "Análise sobre a convidada que, aos 18, tirava 20 a tudo, colecionava prémios e ia representar a Europa numa competição na NASA.",
         "editorialDescriptionVersion": 1,
         "editorialSourceHash": "2d7124e79ba895a9db4b79d25ee705d924c43b3beabde591bfd6da1f6ac56ab4",
-        "editorialDescriptionProvider": "extractive"
+        "editorialDescriptionProvider": "groq"
       }
     },
     {
@@ -3761,50 +3761,6 @@
       }
     },
     {
-      "id": "rss_podcast_b971d7ffbbfa416d",
-      "type": "podcast",
-      "category": "Podcast",
-      "title": "Daniel Oliveira: “A revolução não será televisionada, porque o poder mediático não está a perceber patavina do que está a acontecer”",
-      "editorialTitle": "Daniel Oliveira: “A revolução não será televisionada, porque o poder mediático",
-      "authorOrMeta": "Perguntar Não Ofende",
-      "description": "Análise sobre jovens que protestaram em Portugal, Espanha e Itália, enquanto a mídia destacava a violência nas manifestações de Paris.",
-      "imageUrl": "/covers/podcast_daniel_oliveira___a_revolu__o_n_o_ser__televisionada_e5f9066f_b971d7ffbbfa.jpg",
-      "link": "https://omny.fm/shows/expresso-expresso-da-manh/daniel-oliveira-a-revolu-o-n-o-ser-televisionada-porque-o-poder-medi-tico-n-o-est-a-perceber-patavina-do-que-est-a-acontecer",
-      "externalId": "3c5318fc-103f-42c2-8528-b52500e67911",
-      "sourceSeriesId": "1374367269",
-      "sourceSeriesTitle": "Perguntar Não Ofende",
-      "priority": 4,
-      "sourcePublishedAt": "2026-12-20T06:00:00Z",
-      "expiryDate": "2027-01-10T06:00:00Z",
-      "createdAt": "2026-12-29T12:51:23.935593Z",
-      "status": "queue",
-      "sourceHint": "podcast-rss",
-      "_discovery": {
-        "kind": "rss",
-        "feedUrl": "https://www.omnycontent.com/d/playlist/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/aedaaff4-4259-4f29-9e28-adcf0103ac6a/b9ad4462-e46a-4162-9cc4-adcf0103ac7c/podcast.rss",
-        "guid": "3c5318fc-103f-42c2-8528-b52500e67911",
-        "imageUrl": "https://www.omnycontent.com/d/programs/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/064a2199-5efd-4493-91fd-ad8e00d05623/image.jpg?t=1780903725&size=Large",
-        "show": "Perguntar Não Ofende"
-      },
-      "resolutionStatus": "verified",
-      "verification": {
-        "status": "verified",
-        "source": "podcast-rss",
-        "entityId": "3c5318fc-103f-42c2-8528-b52500e67911",
-        "score": 1.0,
-        "coverHash": "383236ce51ed6e70d0a9d8a2b3f5c9c33687b04ca358e895680802e5e6ec7055",
-        "verifiedAt": "2026-12-21T21:11:01.486403Z",
-        "resolvedTitle": "Daniel Oliveira: “A revolução não será televisionada, porque o poder mediático não está a perceber patavina do que está a acontecer”",
-        "resolvedAuthor": "Perguntar Não Ofende",
-        "sourcePublishedAt": "2026-12-20T06:00:00Z",
-        "sourceDescription": "Quando os jovens decidiram sair à rua em Portugal, Espanha, Itália, Albânia, Sérvia, Bélgica, estava o mundo inteiro a olhar para as manifestações em Paris e as imagens que chegavam eram sobretudo de violência, mas a fanfarra o que tocava era alegria, mesmo que pedindo uma revolução. Neste episódio, Paulo Baldaia conversa com Daniel Oliveira.",
-        "editorialDescription": "Análise sobre jovens que protestaram em Portugal, Espanha e Itália, enquanto a mídia destacava a violência nas manifestações de Paris.",
-        "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "b6479aa85d5605dd0d054f97b7ebaf70ce6cd1f6ccf98b144221552b8ed6ab4f",
-        "editorialDescriptionProvider": "groq"
-      }
-    },
-    {
       "id": "rss_highlight_815285d96a843eee",
       "type": "highlight",
       "category": "Destaque",
@@ -3886,11 +3842,11 @@
         "resolvedTitle": "O Tinder do Olivier, o desastre de Guterres e Cuba",
         "resolvedAuthor": "Fora do Baralho",
         "sourcePublishedAt": "2026-12-31T18:10:00Z",
-        "sourceDescription": "",
+        "sourceDescription": "Análise sobre o episódio do Fora do Baralho, lançado a 31 de dezembro de 2026, que aborda temas como Tinder, Guterres e Cuba.",
         "editorialDescription": "Análise sobre o episódio do Fora do Baralho, lançado a 31 de dezembro de 2026, que aborda temas como Tinder, Guterres e Cuba.",
         "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "f2fe71b1a52a08e90ff7c00a189b0620000c184ff7a0ddcc838b0632510ebe82",
-        "editorialDescriptionProvider": "groq"
+        "editorialSourceHash": "7eaf95cd573926d883d11c5e80a4d3c306b0a3b04081bb7bcfd1bb1910daa5c4",
+        "editorialDescriptionProvider": "kept"
       }
     },
     {
@@ -3929,11 +3885,55 @@
         "resolvedTitle": "2007 FOI HÁ 20 ANOS - QUERO LÁ SABER #63",
         "resolvedAuthor": "Conteúdo do Batáguas",
         "sourcePublishedAt": "2027-01-01T00:00:37Z",
-        "sourceDescription": "",
+        "sourceDescription": "Análise sobre episódio “2007 FOI HÁ 20 ANOS - QUERO LÁ SABER #63” do podcast Conteúdo do Batáguas, publicado em 01/01/2027.",
         "editorialDescription": "Análise sobre episódio “2007 FOI HÁ 20 ANOS - QUERO LÁ SABER #63” do podcast Conteúdo do Batáguas, publicado em 01/01/2027.",
         "editorialDescriptionVersion": 1,
-        "editorialSourceHash": "8d43a5ee6f098d7d4a63471bc0cda06b8d297aa3fc42ec39d5505a672fabce0e",
-        "editorialDescriptionProvider": "extractive"
+        "editorialSourceHash": "63ab3640d705b31f99b1e9828c2b8e1d857c5a9b54d509a413f730628082a9e9",
+        "editorialDescriptionProvider": "kept"
+      }
+    },
+    {
+      "id": "rss_podcast_c8ad4f0a9b0172e4",
+      "type": "podcast",
+      "category": "Podcast",
+      "title": "Bem-vindos a 2027: as palavras de Seguro que trazem, ou não, mais “assertividade”",
+      "editorialTitle": "Bem-vindos a 2027: as palavras de Seguro que trazem, ou não, mais",
+      "authorOrMeta": "Linhas Vermelhas",
+      "description": "Análise sobre o discurso de ano novo do presidente, com trivialidades e falta de ânimo, que questiona mudança de postura.",
+      "imageUrl": "/covers/podcast_bem_vindos_a_2027__as_palavras_de_seguro_que_trazem__21d75ea9_c8ad4f0a9b01.jpg",
+      "link": "https://omny.fm/shows/linhas-vermelhas/bem-vindos-a-2027-as-palavras-de-seguro-que-trazem-ou-n-o-mais-assertividade",
+      "externalId": "5569f605-cd82-40fc-90ac-b5320170d185",
+      "sourceSeriesId": "1596904063",
+      "sourceSeriesTitle": "Linhas Vermelhas",
+      "priority": 4,
+      "sourcePublishedAt": "2027-01-02T07:00:00Z",
+      "expiryDate": "2027-01-12T07:00:00Z",
+      "createdAt": "2027-01-02T11:38:31.497723Z",
+      "status": "queue",
+      "sourceHint": "podcast-rss",
+      "_discovery": {
+        "kind": "rss",
+        "feedUrl": "https://www.omnycontent.com/d/playlist/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/cbf1aa6f-be1d-4658-b049-ade500bf0699/4bde5a83-774d-4330-93c6-ade500c05d16/podcast.rss",
+        "guid": "5569f605-cd82-40fc-90ac-b5320170d185",
+        "imageUrl": "https://www.omnycontent.com/d/programs/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/cbf1aa6f-be1d-4658-b049-ade500bf0699/image.jpg?t=1749544672&size=Large",
+        "show": "Linhas Vermelhas"
+      },
+      "resolutionStatus": "verified",
+      "verification": {
+        "status": "verified",
+        "source": "podcast-rss",
+        "entityId": "5569f605-cd82-40fc-90ac-b5320170d185",
+        "score": 1.0,
+        "coverHash": "b71739261e7a2d7265372b4f6ab0d3bc5bd9f59a93e96f0881e10c52c816fe9f",
+        "verifiedAt": "2027-01-02T11:38:35.727353Z",
+        "resolvedTitle": "Bem-vindos a 2027: as palavras de Seguro que trazem, ou não, mais “assertividade”",
+        "resolvedAuthor": "Linhas Vermelhas",
+        "sourcePublishedAt": "2027-01-02T07:00:00Z",
+        "sourceDescription": "No Linhas Vermelhas em podcast, Miguel Prata Roque e Cecília Meireles partem para a análise das palavras e do tom da mensagem de ano novo do Presidente da República, António José Seguro. Terá Seguro modificado a sua postura? Um discurso repleto de “trivialidades”, mensagens de “circunstância” e “pouco animador, de acordo com a comentadora.",
+        "editorialDescription": "Análise sobre o discurso de ano novo do presidente, com trivialidades e falta de ânimo, que questiona mudança de postura.",
+        "editorialDescriptionVersion": 1,
+        "editorialSourceHash": "51c478c6d705a8df97a7226d5c488fb4f281a19d2b7f71e9a73f8a1e2c74e89f",
+        "editorialDescriptionProvider": "groq"
       }
     }
   ],
@@ -7685,15 +7685,13 @@
     "postType": "sunday_standard",
     "strictCounts": {
       "book": 2,
-      "podcast": 0,
+      "podcast": 1,
       "movie": 4,
       "nostalgia": 4,
       "investigation": 0,
       "highlight": 3
     },
-    "missingSlots": [
-      "q2/podcast"
-    ],
-    "fallbackRequired": true
+    "missingSlots": [],
+    "fallbackRequired": false
   }
 }
